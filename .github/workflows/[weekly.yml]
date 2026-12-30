@@ -1,0 +1,47 @@
+name: 論文マップの更新
+
+on:
+  schedule:
+    # 毎週日曜 6:23(日本時間)= 土曜 21:23(UTC)
+    - cron: "23 21 * * 6"
+  workflow_dispatch: {}   # 「Run workflow」ボタンで手動実行もできる
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ronbun-map
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: ライブラリのインストール
+        run: pip install -r requirements.txt
+
+      - name: 論文を集めて、関係を判定し、地図を作る
+        env:
+          ZOTERO_USER_ID: ${{ secrets.ZOTERO_USER_ID }}
+          ZOTERO_API_KEY: ${{ secrets.ZOTERO_API_KEY }}
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          S2_API_KEY: ${{ secrets.S2_API_KEY }}
+        run: python run.py
+
+      - name: 結果を保存(地図はGitHub Pagesに公開される)
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p data docs
+          git add data docs
+          git diff --cached --quiet || git commit -m "論文マップを更新 $(date -u +%Y-%m-%d)"
+          git push
