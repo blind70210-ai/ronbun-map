@@ -1,0 +1,629 @@
+{
+ "title": "論文マップ:指導案の事前設計支援",
+ "updated": "2026-12-30",
+ "nodes": [
+  {
+   "id": "doi:10.1007/s11423-014-9334-9",
+   "title": "Instructional designers as reflective practitioners: developing professional identity through reflection",
+   "short": "Tracey 2014\nInstructional designers as ref…",
+   "year": 2014,
+   "authors": [
+    "Monica W. Tracey",
+    "Alisa Hutchinson",
+    "Tamme Quinn Grzebyk"
+   ],
+   "venue": "Educational Technology Research and Development",
+   "status": "candidate",
+   "doi": "10.1007/s11423-014-9334-9",
+   "zotero_key": "X3EHH9X2",
+   "abstract": null,
+   "score": 6.4,
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": [
+     "instructional design"
+    ]
+   }
+  },
+  {
+   "id": "doi:10.1007/s11423-014-9335-8",
+   "title": "An implementation study of a TPACK-based instructional design model in a technology integration course",
+   "short": "Lee 2014\nAn implementation study of a T…",
+   "year": 2014,
+   "authors": [
+    "Chia-Jung Lee",
+    "ChanMin Kim"
+   ],
+   "venue": "Educational Technology Research and Development",
+   "status": "candidate",
+   "doi": "10.1007/s11423-014-9335-8",
+   "zotero_key": "UTBUGGFE",
+   "abstract": null,
+   "score": 6.5,
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": [
+     "instructional design"
+    ]
+   }
+  },
+  {
+   "id": "doi:10.1007/s11528-022-00830-w",
+   "title": "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration",
+   "short": "Meimei 2024\nPre-Service Teachers’ Instruct…",
+   "year": 2024,
+   "authors": [
+    "Xu Meimei",
+    "Stefaniak Jill"
+   ],
+   "venue": "TechTrends",
+   "status": "seed",
+   "doi": "10.1007/s11528-022-00830-w",
+   "zotero_key": "D7JXTHNI",
+   "abstract": null,
+   "score": null,
+   "why": null
+  },
+  {
+   "id": "doi:10.1016/s0742-051x(02)00102-6",
+   "title": "A US–Japan lesson study collaboration reveals critical lenses for examining practice",
+   "short": "Fernandez 2003\nA US–Japan lesson study collab…",
+   "year": 2003,
+   "authors": [
+    "Clea Fernandez",
+    "Joanna Cannon",
+    "Sonal Chokshi"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "status": "candidate",
+   "doi": "10.1016/s0742-051x(02)00102-6",
+   "zotero_key": "EIQ42PKI",
+   "abstract": null,
+   "score": 6.8,
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": [
+     "lesson study"
+    ]
+   }
+  },
+  {
+   "id": "doi:10.1080/1475939x.2011.610931",
+   "title": "Technology, pedagogy and education: reflections on the accomplishment of what teachers know, do and believe in a digital age",
+   "short": "Loveless 2011\nTechnology, pedagogy and educa…",
+   "year": 2011,
+   "authors": [
+    "Avril M. Loveless"
+   ],
+   "venue": "Technology Pedagogy and Education",
+   "status": "candidate",
+   "doi": "10.1080/1475939x.2011.610931",
+   "zotero_key": "CXFTZ6XS",
+   "abstract": "In 2004 Technology, Pedagogy and Education published a review of literature which framed current understandings of pedagogy and the implications for the use of ICT in learning and teaching in formal educational settings. This article revisits the topic in the light of more recent developments in understandings of pedagogy. It offers three theoretical frameworks for understanding what teachers know, do and believe when using digital media in their practice: pedagogy and design; pedagogy and ‘Person-Plus’; and pedagogical reasoning and ICT. Examples of pedagogy and ICT are then illustrated by selected examples of research and related to a model of teacher knowledge which acknowledges the interaction between context, tools for learning and teaching, and content. The conclusions draw attention to how an approach to pedagogy which is constructive, interactive and complex is accomplished through praxis, the core of teacher education.",
+   "score": 6.4,
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": [
+     "teacher education"
+    ]
+   }
+  },
+  {
+   "id": "doi:10.1080/15391523.2010.10782551",
+   "title": "Teacher Technology Change: How Knowledge, Confidence, Beliefs, and Culture Intersect",
+   "short": "Ertmer 2010\nTeacher Technology Change: How…",
+   "year": 2010,
+   "authors": [
+    "Peggy A. Ertmer",
+    "Anne Todd Ottenbreit-Leftwich"
+   ],
+   "venue": "Journal of Research on Technology in Education",
+   "status": "candidate",
+   "doi": "10.1080/15391523.2010.10782551",
+   "zotero_key": "PP7DGV3D",
+   "abstract": "Despite increases in computer access and technology training, technology is not being used to support the kinds of instruction believed to be most powerful. In this paper, we examine technology integration through the lens of the teacher as an agent of change: What are the necessary characteristics, or qualities, that enable teachers to leverage technology resources as meaningful pedagogical tools? To answer this question, we discuss the literature related to four variables of teacher change: knowledge, self-efficacy, pedagogical beliefs, and subject and school culture. Specifically, we propose that teachers’ mindsets must change to include the idea that “teaching is not effective without the appropriate use of information and communication technologies (ICT) resources to facilitate student learning.” Implications are discussed in terms of both teacher education and professional development programs.",
+   "score": 7.0,
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": [
+     "teacher education"
+    ]
+   }
+  },
+  {
+   "id": "doi:10.1177/002248702237394",
+   "title": "Learning from Japanese Approaches to Professional Development: The Case of Lesson Study",
+   "short": "Fernandez 2002\nLearning from Japanese Approac…",
+   "year": 2002,
+   "authors": [
+    "Clea Fernandez"
+   ],
+   "venue": "Journal of Teacher Education",
+   "status": "candidate",
+   "doi": "10.1177/002248702237394",
+   "zotero_key": "MD5USSIZ",
+   "abstract": "This article first describes the Japanese professional development practice of lesson study and its articulation within the Japanese educational system. Next, insights gained from an empirical study that explored the feasibility of lesson study in a U.S. setting are discussed. More specifically, challenges to lesson study practice are highlighted, with particular attention paid to the difficulties faced by American teachers in trying to adopt the research focus that is inherent in lesson study. The article concludes with reflections about what the study of lesson study can teach us about efforts to improve teaching, which, like lesson study, center on having teachers examine their practice or that of others.",
+   "score": 6.9,
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": [
+     "lesson study"
+    ]
+   }
+  },
+  {
+   "id": "doi:10.1177/003172170408500710",
+   "title": "Challenges to Importing Japanese Lesson Study: Concerns, Misconceptions, and Nuances",
+   "short": "Chokshi 2004\nChallenges to Importing Japane…",
+   "year": 2004,
+   "authors": [
+    "Sonal Chokshi",
+    "Clea Fernandez"
+   ],
+   "venue": "Phi Delta Kappan",
+   "status": "candidate",
+   "doi": "10.1177/003172170408500710",
+   "zotero_key": "HE5J36HD",
+   "abstract": "Lesson study is no longer foreign to teachers in the U.S., who are increasingly adopting the practice themselves. But, Ms. Chokshi and Ms. Fernandez are finding, they may lack the nuanced understanding that is necessary to use lesson study in the way that it was intended. RECENTLY, there has been a rapid proliferation of lesson study groups in the United States.1 Since deep knowledge about lesson study is rare in the U.S., it is likely that some of these groups have an incomplete understanding of this Japanese practice. Some may focus on structural aspects of the process of lesson study or may mimic its superficial features, while ignoring the underlying rationale for them.2 Our purpose here is to clarify some of the guiding principles behind the process of lesson study by identifying three categories of challenges that U.S. practitioners of lesson study may encounter at different developmental stages in their learning about the process. We wish to help lesson study practitioners focus on core principles and more coherently define the purpose of their lesson study work, so that they can move beyond its procedural aspects toward richer, more sustainable practice. Challenges to Launching Lesson Study: Common Concerns and Assumptions In this section, we describe cultural and logistical roadblocks that some individuals perceive when they first encounter lesson study. By addressing these concerns and false assumptions here, we hope to offer both a justification and a rationale for",
+   "score": 6.7,
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": [
+     "lesson study"
+    ]
+   }
+  },
+  {
+   "id": "doi:10.15077/jjet.43025",
+   "title": "日本におけるインストラクショナルデザイン研究の動向（2003-2018）",
+   "short": "暁子 2019\n日本におけるインストラクショナ…",
+   "year": 2019,
+   "authors": [
+    "高橋 暁子",
+    "杉浦 真由美",
+    "甲斐 晶子",
+    "冨永 敦子"
+   ],
+   "venue": "日本教育工学会論文誌",
+   "status": "seed",
+   "doi": "10.15077/jjet.43025",
+   "zotero_key": "GWJ96TCL",
+   "abstract": "本研究では，日本におけるインストラクショナルデザイン（ID）の先行研究をレビューし，研究動向を整理した．2003年から2018年までの教育工学領域の論文から72編のID 研究論文が抽出され，ここ10年の論文数は横ばいであった．そのうち61編が実践系の論文に位置づけられ，とくに「教育実践の改善および学習環境づくり」での活用が顕著であることが示された．教育現場における実践報告が多くの割合を占める一方で，実践研究と基盤的研究との往還やID 本来の趣旨である教育設計時の活用に関しての課題が明らかになった．",
+   "score": null,
+   "why": null
+  },
+  {
+   "id": "doi:10.15077/jsetstudy.2023.4_92",
+   "title": "日本におけるインストラクショナルデザイン研究のレビュー（2019-2022）",
+   "short": "奈保子 2023\n日本におけるインストラクショナ…",
+   "year": 2023,
+   "authors": [
+    "石川 奈保子",
+    "市川 尚",
+    "阿部 真由美",
+    "石田 百合子",
+    "市村 由起",
+    "甲斐 晶子",
+    "杉浦 真由美",
+    "根本 淳子",
+    "高橋 暁子"
+   ],
+   "venue": null,
+   "status": "seed",
+   "doi": "10.15077/jsetstudy.2023.4_92",
+   "zotero_key": "XHCMLXGV",
+   "abstract": null,
+   "score": null,
+   "why": null
+  },
+  {
+   "id": "doi:10.17763/haer.57.1.j463w79r56455411",
+   "title": "Knowledge and Teaching:Foundations of the New Reform",
+   "short": "Shulman 1987\nKnowledge and Teaching:Foundat…",
+   "year": 1987,
+   "authors": [
+    "Lee S. Shulman"
+   ],
+   "venue": "Harvard Educational Review",
+   "status": "candidate",
+   "doi": "10.17763/haer.57.1.j463w79r56455411",
+   "zotero_key": "XVG9UE5I",
+   "abstract": "Lee S. Shulman builds his foundation for teaching reform on an idea of teaching that emphasizes comprehension and reasoning, transformation and reflection. \"This emphasis is justified,\" he writes, \"by the resoluteness with which research and policy have so blatantly ignored those aspects of teaching in the past.\" To articulate and justify this conception, Shulman responds to four questions: What are the sources of the knowledge base for teaching? In what terms can these sources be conceptualized? What are the processes of pedagogical reasoning and action? and What are the implications for teaching policy and educational reform? The answers — informed by philosophy, psychology, and a growing body of casework based on young and experienced practitioners — go far beyond current reform assumptions and initiatives. The outcome for educational practitioners, scholars, and policymakers is a major redirection in how teaching is to be understood and teachers are to be trained and evaluated. This article was selected for the November 1986 special issue on \"Teachers, Teaching,and Teacher Education,\" but appears here because of the exigencies of publishing.",
+   "score": 7.0,
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": [
+     "teacher education"
+    ]
+   }
+  },
+  {
+   "id": "doi:10.3102/0013189x035003003",
+   "title": "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study",
+   "short": "Catherine 2006\nHow Should Research Contribute…",
+   "year": 2006,
+   "authors": [
+    "Lewis Catherine",
+    "Perry Rebecca",
+    "Murata Aki"
+   ],
+   "venue": "Educational Researcher",
+   "status": "seed",
+   "doi": "10.3102/0013189x035003003",
+   "zotero_key": "M2M7PVQU",
+   "abstract": "Lesson study, a Japanese form of professional development that centers on collaborative study of live classroom lessons, has spread rapidly in the United States since 1999. Drawing on examples of Japanese and U.S. lesson study, we propose that three types of research are needed if lesson study is to avoid the fate of so many other once-promising reforms that were discarded before being fully understood or well implemented. The proposed research includes development of a descriptive knowledge base; explication of the innovation’s mechanism; and iterative cycles of improvement research. We identify six changes in the structure and norms of educational research that would enhance the field’s capacity to study emerging innovations such as lesson study. These changes include rethinking the routes from educational research to educational improvement and recognizing a “local proof route”; building research methods and norms that will better enable us to learn from innovation practitioners; and increasing our capacity to learn across cultural boundaries.",
+   "score": null,
+   "why": null
+  },
+  {
+   "id": "doi:10.4324/9781410605917",
+   "title": "Computers, Teachers, Peers",
+   "short": "Linn 2000\nComputers, Teachers, Peers",
+   "year": 2000,
+   "authors": [
+    "Marcia C. Linn",
+    "Sherry Hsi"
+   ],
+   "venue": "Routledge eBooks",
+   "status": "candidate",
+   "doi": "10.4324/9781410605917",
+   "zotero_key": "WAINFAMX",
+   "abstract": "Linn and Hsi show how computers, teachers, and peers can serve as learning partners--helping students build on their ideas and become lifelong science learners. They invite everyone interested in improving science education to build on their experiences, share insights on the Internet, and create instruction. Computers, Teachers, Peers: * offers case studies to bring the ideas of students learning science to life. *Join Sasha, Chris, Pat, and Lee as they try to make sense of experiments using computers to display data in real time;* * provides principles to help teachers improve their instruction, use technology better, and inspire more students to love science. *Find out how to use visualization tools, online discussion, and more to make science relevant;* * gives researchers and instructional designers a model for effective research and curriculum design. *Linn and Hsi report that the partnership approach to research resulted in a 400% increase in student understanding of science;* * helps schools develop technology plans that continuously improve science instruction. *Find out how schools can design better ways to use technology for learning;* * describes a partnership inquiry process where science teachers, science education researchers, discipline specialists, and technologists consider each others' perspectives and jointly design instruction. *Boys and girls are equally successful in the resulting science courses;* and * features practical tools for learning and instruc",
+   "score": 6.7,
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": [
+     "instructional design"
+    ]
+   }
+  },
+  {
+   "id": "oa:W107967370",
+   "title": "Building our understanding of lesson study",
+   "short": "Wang-Iverson 2005\nBuilding our understanding of …",
+   "year": 2005,
+   "authors": [
+    "Patsy Wang-Iverson",
+    "Makoto Yoshida"
+   ],
+   "venue": null,
+   "status": "candidate",
+   "doi": null,
+   "zotero_key": "MEKCGSK7",
+   "abstract": null,
+   "score": 6.4,
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": [
+     "lesson study"
+    ]
+   }
+  },
+  {
+   "id": "oa:W1486731211",
+   "title": "Lesson study : a handbook of teacher-led instructional change",
+   "short": "Lewis 2002\nLesson study : a handbook of t…",
+   "year": 2002,
+   "authors": [
+    "Catherine Lewis"
+   ],
+   "venue": null,
+   "status": "candidate",
+   "doi": null,
+   "zotero_key": "7RNTHH5Z",
+   "abstract": null,
+   "score": 7.0,
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": [
+     "lesson study"
+    ]
+   }
+  },
+  {
+   "id": "oa:W163444420",
+   "title": "Learning from Japanese Lesson Study.",
+   "short": "Watanabe 2002\nLearning from Japanese Lesson …",
+   "year": 2002,
+   "authors": [
+    "Tad Watanabe"
+   ],
+   "venue": "Educational leadership",
+   "status": "candidate",
+   "doi": null,
+   "zotero_key": "SSGCEW5F",
+   "abstract": "Describes the use research lesson-study groups for teacher professional development in Japan, including activities associated with these groups, where they are held, what they do and do not do, and how U.S. teachers can emulate research lesson study.",
+   "score": 6.5,
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": [
+     "lesson study"
+    ]
+   }
+  },
+  {
+   "id": "oa:W21191411",
+   "title": "Instructional design as design problem solving: An iterative process",
+   "short": "Jonassen 2008\nInstructional design as design…",
+   "year": 2008,
+   "authors": [
+    "David H. Jonassen"
+   ],
+   "venue": "Educational Technology archive",
+   "status": "candidate",
+   "doi": null,
+   "zotero_key": "HSA5D4XP",
+   "abstract": "Design, including instructional design, is one of most complex and ill-structured kinds of problem solving. Historically, instructional design has been conceptualized as a linear set of phases (e.g., analysis, design, development, implementation, evaluation) that a designer progresses through. Silber (2007) has provided an alternative perspective on the instructional design process. He argues that instructional design, as it is practiced by experts, is moderately structured and heuristic, not procedural, comprised of thinking processes and guided by accepted principles. In this article, the author argues that design is ill-structured, and the primary thinking process that all designers (including experts and non-experts) employ is decision making that occurs in cycles. Decisions are driven less by accepted principles than they are by constraint satisfaction and beliefs, some of which are culturally accepted and others that are context specific. Unlike Silber, the author does not propose this process as a model of instructional design. Rather, he describes how design problems are typically solved and the implications of that process for designers and design education.",
+   "score": 6.5,
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": [
+     "instructional design"
+    ]
+   }
+  },
+  {
+   "id": "oa:W2992656178",
+   "title": "A Deeper Look at Lesson Study",
+   "short": "Lewis 2004\nA Deeper Look at Lesson Study",
+   "year": 2004,
+   "authors": [
+    "Catherine Lewis",
+    "Rebecca Perry",
+    "Jacqueline Hurd"
+   ],
+   "venue": "Educational leadership",
+   "status": "candidate",
+   "doi": null,
+   "zotero_key": "ICEAA5FI",
+   "abstract": "Lesson study requires teachers to discuss the essential concepts that the students need to learn, compare the concepts with curriculums and consider the present knowledge of students. The various examples and experiences of teachers performing lesson study are presented.",
+   "score": 6.7,
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": [
+     "lesson study"
+    ]
+   }
+  },
+  {
+   "id": "oa:W656624179",
+   "title": "Lesson study : a case study of a Japanese approach to improving instruction through school-based teacher development",
+   "short": "Yoshida 1999\nLesson study : a case study of…",
+   "year": 1999,
+   "authors": [
+    "Makoto Yoshida"
+   ],
+   "venue": null,
+   "status": "candidate",
+   "doi": null,
+   "zotero_key": "53DMJPGW",
+   "abstract": null,
+   "score": 6.6,
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": [
+     "lesson study"
+    ]
+   }
+  }
+ ],
+ "edges": [
+  {
+   "id": "doi:10.1007/s11528-022-00830-w > doi:10.1007/s11423-014-9334-9",
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1007/s11423-014-9334-9",
+   "label": null,
+   "label_ja": "関係未判定",
+   "label_source": null,
+   "reason": null,
+   "evidence": null,
+   "confidence": null,
+   "contexts": []
+  },
+  {
+   "id": "doi:10.1007/s11528-022-00830-w > doi:10.1007/s11423-014-9335-8",
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1007/s11423-014-9335-8",
+   "label": null,
+   "label_ja": "関係未判定",
+   "label_source": null,
+   "reason": null,
+   "evidence": null,
+   "confidence": null,
+   "contexts": []
+  },
+  {
+   "id": "doi:10.1007/s11528-022-00830-w > doi:10.1080/1475939x.2011.610931",
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1080/1475939x.2011.610931",
+   "label": null,
+   "label_ja": "関係未判定",
+   "label_source": null,
+   "reason": null,
+   "evidence": null,
+   "confidence": null,
+   "contexts": []
+  },
+  {
+   "id": "doi:10.1007/s11528-022-00830-w > doi:10.1080/15391523.2010.10782551",
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1080/15391523.2010.10782551",
+   "label": null,
+   "label_ja": "関係未判定",
+   "label_source": null,
+   "reason": null,
+   "evidence": null,
+   "confidence": null,
+   "contexts": []
+  },
+  {
+   "id": "doi:10.1007/s11528-022-00830-w > doi:10.17763/haer.57.1.j463w79r56455411",
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.17763/haer.57.1.j463w79r56455411",
+   "label": null,
+   "label_ja": "関係未判定",
+   "label_source": null,
+   "reason": null,
+   "evidence": null,
+   "confidence": null,
+   "contexts": []
+  },
+  {
+   "id": "doi:10.1007/s11528-022-00830-w > oa:W21191411",
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "oa:W21191411",
+   "label": null,
+   "label_ja": "関係未判定",
+   "label_source": null,
+   "reason": null,
+   "evidence": null,
+   "confidence": null,
+   "contexts": []
+  },
+  {
+   "id": "doi:10.3102/0013189x035003003 > doi:10.1016/s0742-051x(02)00102-6",
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "doi:10.1016/s0742-051x(02)00102-6",
+   "label": null,
+   "label_ja": "関係未判定",
+   "label_source": null,
+   "reason": null,
+   "evidence": null,
+   "confidence": null,
+   "contexts": []
+  },
+  {
+   "id": "doi:10.3102/0013189x035003003 > doi:10.1177/002248702237394",
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "doi:10.1177/002248702237394",
+   "label": null,
+   "label_ja": "関係未判定",
+   "label_source": null,
+   "reason": null,
+   "evidence": null,
+   "confidence": null,
+   "contexts": []
+  },
+  {
+   "id": "doi:10.3102/0013189x035003003 > doi:10.1177/003172170408500710",
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "doi:10.1177/003172170408500710",
+   "label": null,
+   "label_ja": "関係未判定",
+   "label_source": null,
+   "reason": null,
+   "evidence": null,
+   "confidence": null,
+   "contexts": []
+  },
+  {
+   "id": "doi:10.3102/0013189x035003003 > doi:10.4324/9781410605917",
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "doi:10.4324/9781410605917",
+   "label": null,
+   "label_ja": "関係未判定",
+   "label_source": null,
+   "reason": null,
+   "evidence": null,
+   "confidence": null,
+   "contexts": []
+  },
+  {
+   "id": "doi:10.3102/0013189x035003003 > oa:W107967370",
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "oa:W107967370",
+   "label": null,
+   "label_ja": "関係未判定",
+   "label_source": null,
+   "reason": null,
+   "evidence": null,
+   "confidence": null,
+   "contexts": []
+  },
+  {
+   "id": "doi:10.3102/0013189x035003003 > oa:W1486731211",
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "oa:W1486731211",
+   "label": null,
+   "label_ja": "関係未判定",
+   "label_source": null,
+   "reason": null,
+   "evidence": null,
+   "confidence": null,
+   "contexts": []
+  },
+  {
+   "id": "doi:10.3102/0013189x035003003 > oa:W163444420",
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "oa:W163444420",
+   "label": null,
+   "label_ja": "関係未判定",
+   "label_source": null,
+   "reason": null,
+   "evidence": null,
+   "confidence": null,
+   "contexts": []
+  },
+  {
+   "id": "doi:10.3102/0013189x035003003 > oa:W2992656178",
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "oa:W2992656178",
+   "label": null,
+   "label_ja": "関係未判定",
+   "label_source": null,
+   "reason": null,
+   "evidence": null,
+   "confidence": null,
+   "contexts": []
+  },
+  {
+   "id": "doi:10.3102/0013189x035003003 > oa:W656624179",
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "oa:W656624179",
+   "label": null,
+   "label_ja": "関係未判定",
+   "label_source": null,
+   "reason": null,
+   "evidence": null,
+   "confidence": null,
+   "contexts": []
+  }
+ ],
+ "status_names": {
+  "seed": "種",
+  "accepted": "採用",
+  "candidate": "候補(未判断)",
+  "rejected": "不採用",
+  "pool": "未提示"
+ }
+}

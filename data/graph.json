@@ -1,0 +1,2899 @@
+{
+ "edges": {
+  "doi:10.1007/s11528-022-00830-w > doi:10.1002/tl.111": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1002/tl.111"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1007/bf02299597": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1007/bf02299597"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1007/bf02300500": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1007/bf02300500"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1007/bf02818172": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1007/bf02818172"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1007/s10798-016-9371-2": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1007/s10798-016-9371-2"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1007/s11423-011-9230-5": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1007/s11423-011-9230-5"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1007/s11423-014-9334-9": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1007/s11423-014-9334-9"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1007/s11423-014-9335-8": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1007/s11423-014-9335-8"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1007/s11423-015-9369-6": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1007/s11423-015-9369-6"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1007/s11423-015-9421-6": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1007/s11423-015-9421-6"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1007/s11423-016-9469-y": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1007/s11423-016-9469-y"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1007/s11423-017-9544-z": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1007/s11423-017-9544-z"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1007/s11423-018-9596-8": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1007/s11423-018-9596-8"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1007/s11423-019-09687-y": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1007/s11423-019-09687-y"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1007/s11423-020-09735-y": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1007/s11423-020-09735-y"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1007/s11423-021-09964-9": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1007/s11423-021-09964-9"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1007/s11528-016-0078-8": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1007/s11528-016-0078-8"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1007/s11528-018-0302-9": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1007/s11528-018-0302-9"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1007/s11528-018-0368-4": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1007/s11528-018-0368-4"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1007/s11528-020-00539-8": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1007/s11528-020-00539-8"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1007/s12528-018-9170-8": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1007/s12528-018-9170-8"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1016/j.cogpsych.2013.12.004": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1016/j.cogpsych.2013.12.004"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1016/j.compedu.2012.05.014": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1016/j.compedu.2012.05.014"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1016/j.compedu.2013.12.010": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1016/j.compedu.2013.12.010"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1016/j.compedu.2014.11.010": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1016/j.compedu.2014.11.010"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1016/j.compedu.2016.05.009": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1016/j.compedu.2016.05.009"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1016/j.tsc.2017.10.001": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1016/j.tsc.2017.10.001"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1080/10508406.2013.778204": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1080/10508406.2013.778204"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1080/13540600903478433": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1080/13540600903478433"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1080/13540602.2019.1633294": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1080/13540602.2019.1633294"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1080/14759390400200183": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1080/14759390400200183"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1080/1475939x.2011.610931": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1080/1475939x.2011.610931"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1080/15391523.2010.10782551": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1080/15391523.2010.10782551"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1097/00006199-196807000-00014": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1097/00006199-196807000-00014"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1108/ijilt-09-2017-0084": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1108/ijilt-09-2017-0084"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1111/j.1467-8535.2008.00858.x": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1111/j.1467-8535.2008.00858.x"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1177/0735633116637191": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1177/0735633116637191"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1177/1609406917733847": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1177/1609406917733847"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1191/1478088706qp063oa": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1191/1478088706qp063oa"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1207/s15326985ep3904_2": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1207/s15326985ep3904_2"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1207/s15327809jls0202_2": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1207/s15327809jls0202_2"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1518/001872008x288385": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1518/001872008x288385"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.1596/1020-797x_12_1_29": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.1596/1020-797x_12_1_29"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.17763/haer.57.1.j463w79r56455411": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.17763/haer.57.1.j463w79r56455411"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.18848/lrnrbi/b65": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.18848/lrnrbi/b65"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.21606/drs.2012.122": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.21606/drs.2012.122"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.2190/0ew7-01wb-bkhl-qdyv": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.2190/0ew7-01wb-bkhl-qdyv"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.2190/ec.48.4.c": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.2190/ec.48.4.c"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.3102/00028312040004807": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.3102/00028312040004807"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.3102/0034654312457429": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.3102/0034654312457429"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.4324/9780203847527": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.4324/9780203847527"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.6018/red.412171": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.6018/red.412171"
+  },
+  "doi:10.1007/s11528-022-00830-w > doi:10.61468/jofdl.v21i2.311": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "doi:10.61468/jofdl.v21i2.311"
+  },
+  "doi:10.1007/s11528-022-00830-w > oa:W21191411": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "oa:W21191411"
+  },
+  "doi:10.1007/s11528-022-00830-w > oa:W2992303006": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "oa:W2992303006"
+  },
+  "doi:10.1007/s11528-022-00830-w > oa:W3047986512": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "oa:W3047986512"
+  },
+  "doi:10.1007/s11528-022-00830-w > oa:W339769029": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.1007/s11528-022-00830-w",
+   "target": "oa:W339769029"
+  },
+  "doi:10.3102/0013189x035003003 > doi:10.1016/s0742-051x(02)00102-6": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "doi:10.1016/s0742-051x(02)00102-6"
+  },
+  "doi:10.3102/0013189x035003003 > doi:10.1017/cbo9781139174299.008": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "doi:10.1017/cbo9781139174299.008"
+  },
+  "doi:10.3102/0013189x035003003 > doi:10.1023/a:1014616908334": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "doi:10.1023/a:1014616908334"
+  },
+  "doi:10.3102/0013189x035003003 > doi:10.1080/0022027032000148298": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "doi:10.1080/0022027032000148298"
+  },
+  "doi:10.3102/0013189x035003003 > doi:10.1080/0268093970120502": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "doi:10.1080/0268093970120502"
+  },
+  "doi:10.3102/0013189x035003003 > doi:10.1093/oso/9780195059731.001.0001": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "doi:10.1093/oso/9780195059731.001.0001"
+  },
+  "doi:10.3102/0013189x035003003 > doi:10.1177/002248702237394": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "doi:10.1177/002248702237394"
+  },
+  "doi:10.3102/0013189x035003003 > doi:10.1177/003172170308400814": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "doi:10.1177/003172170308400814"
+  },
+  "doi:10.3102/0013189x035003003 > doi:10.1177/003172170408500710": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "doi:10.1177/003172170408500710"
+  },
+  "doi:10.3102/0013189x035003003 > doi:10.1177/016146810110300603": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "doi:10.1177/016146810110300603"
+  },
+  "doi:10.3102/0013189x035003003 > doi:10.1207/s1532690xci1802_01": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "doi:10.1207/s1532690xci1802_01"
+  },
+  "doi:10.3102/0013189x035003003 > doi:10.1207/s1532690xci2202_2": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "doi:10.1207/s1532690xci2202_2"
+  },
+  "doi:10.3102/0013189x035003003 > doi:10.1207/s15327809jls1301_1": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "doi:10.1207/s15327809jls1301_1"
+  },
+  "doi:10.3102/0013189x035003003 > doi:10.1207/s15327809jls1301_6": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "doi:10.1207/s15327809jls1301_6"
+  },
+  "doi:10.3102/0013189x035003003 > doi:10.17226/10289": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "doi:10.17226/10289"
+  },
+  "doi:10.3102/0013189x035003003 > doi:10.17226/10622": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "doi:10.17226/10622"
+  },
+  "doi:10.3102/0013189x035003003 > doi:10.2307/1166090": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "doi:10.2307/1166090"
+  },
+  "doi:10.3102/0013189x035003003 > doi:10.3102/0013189x029002004": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "doi:10.3102/0013189x029002004"
+  },
+  "doi:10.3102/0013189x035003003 > doi:10.3102/0013189x031005003": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "doi:10.3102/0013189x031005003"
+  },
+  "doi:10.3102/0013189x035003003 > doi:10.3102/0013189x031008004": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "doi:10.3102/0013189x031008004"
+  },
+  "doi:10.3102/0013189x035003003 > doi:10.3102/0013189x032001003": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "doi:10.3102/0013189x032001003"
+  },
+  "doi:10.3102/0013189x035003003 > doi:10.3102/0013189x032001005": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "doi:10.3102/0013189x032001005"
+  },
+  "doi:10.3102/0013189x035003003 > doi:10.3102/0013189x032001009": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "doi:10.3102/0013189x032001009"
+  },
+  "doi:10.3102/0013189x035003003 > doi:10.3102/0013189x032001021": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "doi:10.3102/0013189x032001021"
+  },
+  "doi:10.3102/0013189x035003003 > doi:10.3102/0013189x032001025": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "doi:10.3102/0013189x032001025"
+  },
+  "doi:10.3102/0013189x035003003 > doi:10.3102/0013189x032006013": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "doi:10.3102/0013189x032006013"
+  },
+  "doi:10.3102/0013189x035003003 > doi:10.3102/0013189x032009003": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "doi:10.3102/0013189x032009003"
+  },
+  "doi:10.3102/0013189x035003003 > doi:10.3102/01623737012003311": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "doi:10.3102/01623737012003311"
+  },
+  "doi:10.3102/0013189x035003003 > doi:10.4324/9780203986561": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "doi:10.4324/9780203986561"
+  },
+  "doi:10.3102/0013189x035003003 > doi:10.4324/9781410605917": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "doi:10.4324/9781410605917"
+  },
+  "doi:10.3102/0013189x035003003 > oa:W107967370": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "oa:W107967370"
+  },
+  "doi:10.3102/0013189x035003003 > oa:W1486731211": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "oa:W1486731211"
+  },
+  "doi:10.3102/0013189x035003003 > oa:W163444420": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "oa:W163444420"
+  },
+  "doi:10.3102/0013189x035003003 > oa:W2992656178": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "oa:W2992656178"
+  },
+  "doi:10.3102/0013189x035003003 > oa:W656624179": {
+   "contexts": [],
+   "intents": [],
+   "source": "doi:10.3102/0013189x035003003",
+   "target": "oa:W656624179"
+  }
+ },
+ "meta": {
+  "last_run": "2026-12-30T10:32:49Z",
+  "updated_at": "2026-12-30T10:32:49Z"
+ },
+ "papers": {
+  "doi:10.1002/tl.111": {
+   "abstract": "To design is to solve problems. The author describes a model of problem solving through design that can be used to restructure courses, programs of study, or entire institutions.",
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Wayne A. Nelson"
+   ],
+   "cited_by_count": 52,
+   "doi": "10.1002/tl.111",
+   "openalex_id": "W2027548671",
+   "score": 4.1,
+   "status": "pool",
+   "title": "Problem Solving Through Design",
+   "venue": "New Directions for Teaching and Learning",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2003
+  },
+  "doi:10.1007/bf02299597": {
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Peggy A. Ertmer"
+   ],
+   "cited_by_count": 3794,
+   "doi": "10.1007/bf02299597",
+   "openalex_id": "W1968529788",
+   "score": 5.0,
+   "status": "pool",
+   "title": "Addressing first- and second-order barriers to change: Strategies for technology integration",
+   "venue": "Educational Technology Research and Development",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 1999
+  },
+  "doi:10.1007/bf02300500": {
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "David H. Jonassen"
+   ],
+   "cited_by_count": 3118,
+   "doi": "10.1007/bf02300500",
+   "openalex_id": "W2015599431",
+   "score": 5.0,
+   "status": "pool",
+   "title": "Toward a design theory of problem solving",
+   "venue": "Educational Technology Research and Development",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2000
+  },
+  "doi:10.1007/bf02818172": {
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "David H. Jonassen",
+    "Chad S. Carr",
+    "Hsiu‐Ping Yueh"
+   ],
+   "cited_by_count": 787,
+   "doi": "10.1007/bf02818172",
+   "openalex_id": "W2148948848",
+   "score": 4.9,
+   "status": "pool",
+   "title": "Computers as mindtools for engaging learners in critical thinking",
+   "venue": "TechTrends",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 1998
+  },
+  "doi:10.1007/s10798-016-9371-2": {
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "John Baaki",
+    "Monica W. Tracey",
+    "Alisa Hutchinson"
+   ],
+   "cited_by_count": 26,
+   "doi": "10.1007/s10798-016-9371-2",
+   "openalex_id": "W2412953103",
+   "score": 4.0,
+   "status": "pool",
+   "title": "Give us something to react to and make it rich: designers reflecting-in-action with external representations",
+   "venue": "International Journal of Technology and Design Education",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2016
+  },
+  "doi:10.1007/s11423-011-9230-5": {
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "David H. Jonassen"
+   ],
+   "cited_by_count": 248,
+   "doi": "10.1007/s11423-011-9230-5",
+   "openalex_id": "W2048262735",
+   "score": 4.6,
+   "status": "pool",
+   "title": "Designing for decision making",
+   "venue": "Educational Technology Research and Development",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2012
+  },
+  "doi:10.1007/s11423-014-9334-9": {
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Monica W. Tracey",
+    "Alisa Hutchinson",
+    "Tamme Quinn Grzebyk"
+   ],
+   "cited_by_count": 133,
+   "doi": "10.1007/s11423-014-9334-9",
+   "openalex_id": "W2038381573",
+   "pushed_at": "2026-12-30T10:32:46Z",
+   "score": 6.4,
+   "status": "candidate",
+   "title": "Instructional designers as reflective practitioners: developing professional identity through reflection",
+   "venue": "Educational Technology Research and Development",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": [
+     "instructional design"
+    ]
+   },
+   "work_type": "article",
+   "year": 2014,
+   "zotero_key": "X3EHH9X2"
+  },
+  "doi:10.1007/s11423-014-9335-8": {
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Chia-Jung Lee",
+    "ChanMin Kim"
+   ],
+   "cited_by_count": 201,
+   "doi": "10.1007/s11423-014-9335-8",
+   "openalex_id": "W2032943649",
+   "pushed_at": "2026-12-30T10:32:46Z",
+   "score": 6.5,
+   "status": "candidate",
+   "title": "An implementation study of a TPACK-based instructional design model in a technology integration course",
+   "venue": "Educational Technology Research and Development",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": [
+     "instructional design"
+    ]
+   },
+   "work_type": "article",
+   "year": 2014,
+   "zotero_key": "UTBUGGFE"
+  },
+  "doi:10.1007/s11423-015-9369-6": {
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Susan M. Land",
+    "Heather Toomey Zimmerman"
+   ],
+   "cited_by_count": 127,
+   "doi": "10.1007/s11423-015-9369-6",
+   "openalex_id": "W2163860273",
+   "score": 4.4,
+   "status": "pool",
+   "title": "Socio-technical dimensions of an outdoor mobile learning environment: a three-phase design-based research investigation",
+   "venue": "Educational Technology Research and Development",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2015
+  },
+  "doi:10.1007/s11423-015-9421-6": {
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Jennifer M. Brill"
+   ],
+   "cited_by_count": 53,
+   "doi": "10.1007/s11423-015-9421-6",
+   "openalex_id": "W2289777704",
+   "score": 6.2,
+   "status": "pool",
+   "title": "Investigating peer review as a systemic pedagogy for developing the design knowledge, skills, and dispositions of novice instructional design students",
+   "venue": "Educational Technology Research and Development",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": [
+     "instructional design"
+    ]
+   },
+   "work_type": "article",
+   "year": 2016
+  },
+  "doi:10.1007/s11423-016-9469-y": {
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Sue Bennett",
+    "Shirley Agostinho",
+    "Lori Lockyer"
+   ],
+   "cited_by_count": 215,
+   "doi": "10.1007/s11423-016-9469-y",
+   "openalex_id": "W2498192152",
+   "score": 4.6,
+   "status": "pool",
+   "title": "The process of designing for learning: understanding university teachers’ design work",
+   "venue": "Educational Technology Research and Development",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2016
+  },
+  "doi:10.1007/s11423-017-9544-z": {
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Chia-Jung Lee",
+    "ChanMin Kim"
+   ],
+   "cited_by_count": 59,
+   "doi": "10.1007/s11423-017-9544-z",
+   "openalex_id": "W2766494419",
+   "score": 6.2,
+   "status": "pool",
+   "title": "A technological pedagogical content knowledge based instructional design model: a third version implementation study in a technology integration course",
+   "venue": "Educational Technology Research and Development",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": [
+     "instructional design"
+    ]
+   },
+   "work_type": "article",
+   "year": 2017
+  },
+  "doi:10.1007/s11423-018-9596-8": {
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Mete Akcaoğlu",
+    "Lucy Santos Green"
+   ],
+   "cited_by_count": 66,
+   "doi": "10.1007/s11423-018-9596-8",
+   "openalex_id": "W2800884260",
+   "score": 4.2,
+   "status": "pool",
+   "title": "Teaching systems thinking through game design",
+   "venue": "Educational Technology Research and Development",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2018
+  },
+  "doi:10.1007/s11423-019-09687-y": {
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Brent Hoard",
+    "Jill Erin Stefaniak",
+    "John Baaki",
+    "Darryl C. Draper"
+   ],
+   "cited_by_count": 35,
+   "doi": "10.1007/s11423-019-09687-y",
+   "openalex_id": "W2961441176",
+   "score": 6.0,
+   "status": "pool",
+   "title": "The influence of multimedia development knowledge and workplace pressures on the design decisions of the instructional designer",
+   "venue": "Educational Technology Research and Development",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": [
+     "instructional design"
+    ]
+   },
+   "work_type": "article",
+   "year": 2019
+  },
+  "doi:10.1007/s11423-020-09735-y": {
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Theodore J. Kopcha",
+    "Kalianne L. Neumann",
+    "Anne Todd Ottenbreit-Leftwich",
+    "Elizabeth Pitman"
+   ],
+   "cited_by_count": 160,
+   "doi": "10.1007/s11423-020-09735-y",
+   "openalex_id": "W3001856507",
+   "score": 4.5,
+   "status": "pool",
+   "title": "Process over product: the next evolution of our quest for technology integration",
+   "venue": "Educational Technology Research and Development",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2020
+  },
+  "doi:10.1007/s11423-021-09964-9": {
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Jill Erin Stefaniak",
+    "Tian Luo",
+    "Meimei Xu"
+   ],
+   "cited_by_count": 41,
+   "doi": "10.1007/s11423-021-09964-9",
+   "openalex_id": "W3128823725",
+   "score": 4.1,
+   "status": "pool",
+   "title": "Fostering pedagogical reasoning and dynamic decision-making practices: a conceptual framework to support learning design in a digital age",
+   "venue": "Educational Technology Research and Development",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2021
+  },
+  "doi:10.1007/s11528-016-0078-8": {
+   "abstract": "The collaborative design of technology-enhanced learning is seen as a practical and effective professional development strategy, especially because teachers learn from each other as they share and apply knowledge. But how teacher design team participants draw on and develop their knowledge has not yet been investigated. This qualitative investigation explored the nature and content of teacher conversations while designing technology-enhanced learning for early literacy. To do so, four sub-studies were undertaken, each focusing on different aspects of design talk within six teams of teachers. Findings indicate that non-supported design team engagement is unlikely to yield professional development; basic process support can enable in-depth conversations; subject matter support is used and affects design-decisions; visualization of classroom enactment triggers the use of teachers’ existing integrated technological pedagogical content knowledge; and individual teacher contributions vary in type. Implications for teacher design team members and facilitators are discussed.",
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Susan E. McKenney",
+    "Ferry Boschman",
+    "Jules M. Pieters",
+    "Joke M. Voogt"
+   ],
+   "cited_by_count": 58,
+   "doi": "10.1007/s11528-016-0078-8",
+   "openalex_id": "W2396319279",
+   "score": 4.2,
+   "status": "pool",
+   "title": "Collaborative Design of Technology-Enhanced Learning: What can We Learn from Teacher Talk?",
+   "venue": "TechTrends",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2016
+  },
+  "doi:10.1007/s11528-018-0302-9": {
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Jason K. McDonald",
+    "Peter Jacob Rich",
+    "Nicholas Burr Gubler"
+   ],
+   "cited_by_count": 20,
+   "doi": "10.1007/s11528-018-0302-9",
+   "openalex_id": "W2805876104",
+   "score": 5.9,
+   "status": "pool",
+   "title": "The Perceived Value of Informal, Peer Critique in the Instructional Design Studio",
+   "venue": "TechTrends",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": [
+     "instructional design"
+    ]
+   },
+   "work_type": "article",
+   "year": 2018
+  },
+  "doi:10.1007/s11528-018-0368-4": {
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Tian Luo",
+    "John Baaki"
+   ],
+   "cited_by_count": 12,
+   "doi": "10.1007/s11528-018-0368-4",
+   "openalex_id": "W2910583853",
+   "score": 5.7,
+   "status": "pool",
+   "title": "Graduate Students Using Concept Mapping to Visualize Instructional Design Processes",
+   "venue": "TechTrends",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": [
+     "instructional design"
+    ]
+   },
+   "work_type": "article",
+   "year": 2019
+  },
+  "doi:10.1007/s11528-020-00539-8": {
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Jill Erin Stefaniak",
+    "Meimei Xu"
+   ],
+   "cited_by_count": 79,
+   "doi": "10.1007/s11528-020-00539-8",
+   "openalex_id": "W3047629247",
+   "score": 6.3,
+   "status": "pool",
+   "title": "An Examination of the Systemic Reach of Instructional Design Models: a Systematic Review",
+   "venue": "TechTrends",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": [
+     "instructional design"
+    ]
+   },
+   "work_type": "review",
+   "year": 2020
+  },
+  "doi:10.1007/s11528-022-00830-w": {
+   "added_at": "2026-12-30T10:32:40Z",
+   "authors": [
+    "Xu Meimei",
+    "Stefaniak Jill"
+   ],
+   "cited_by_count": 15,
+   "doi": "10.1007/s11528-022-00830-w",
+   "note_hash": "bb422a02977029f36ade72d276ee6041828ccf19",
+   "oa_checked": true,
+   "oa_refs": [
+    "W21191411",
+    "W339769029",
+    "W1632179460",
+    "W1968529788",
+    "W1978685446",
+    "W1979290264",
+    "W2002004756",
+    "W2010961314",
+    "W2015599431",
+    "W2022041506",
+    "W2027548671",
+    "W2032943649",
+    "W2038381573",
+    "W2048262735",
+    "W2072199993",
+    "W2094897075",
+    "W2104647037",
+    "W2116470496",
+    "W2129845462",
+    "W2130744162",
+    "W2132687596",
+    "W2135503425",
+    "W2138911420",
+    "W2146691185",
+    "W2148886952",
+    "W2148948848",
+    "W2153000380",
+    "W2161588039",
+    "W2162966020",
+    "W2163860273",
+    "W2168389316",
+    "W2169613734",
+    "W2289777704",
+    "W2318023491",
+    "W2342411991",
+    "W2396319279",
+    "W2405100988",
+    "W2412953103",
+    "W2498192152",
+    "W2762286072",
+    "W2763766763",
+    "W2766494419",
+    "W2774119033",
+    "W2779787016",
+    "W2791923055",
+    "W2800884260",
+    "W2805876104",
+    "W2910583853",
+    "W2949126359",
+    "W2961441176",
+    "W2992303006",
+    "W3001856507",
+    "W3047629247",
+    "W3047986512",
+    "W3091989843",
+    "W3128823725",
+    "W4234043690"
+   ],
+   "openalex_id": "W4318050012",
+   "refs_count": 57,
+   "refs_fetched": true,
+   "status": "seed",
+   "title": "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration",
+   "venue": "TechTrends",
+   "work_type": "article",
+   "year": 2024,
+   "zotero_key": "D7JXTHNI"
+  },
+  "doi:10.1007/s12528-018-9170-8": {
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Victoria Lynn Lowell",
+    "Iryna Ashby"
+   ],
+   "cited_by_count": 54,
+   "doi": "10.1007/s12528-018-9170-8",
+   "openalex_id": "W2791923055",
+   "score": 6.2,
+   "status": "pool",
+   "title": "Supporting the development of collaboration and feedback skills in instructional designers",
+   "venue": "Journal of Computing in Higher Education",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": [
+     "instructional design"
+    ]
+   },
+   "work_type": "article",
+   "year": 2018
+  },
+  "doi:10.1016/j.cogpsych.2013.12.004": {
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Patrick Shafto",
+    "Noah D. Goodman",
+    "Thomas L. Griffiths"
+   ],
+   "cited_by_count": 350,
+   "doi": "10.1016/j.cogpsych.2013.12.004",
+   "openalex_id": "W2148886952",
+   "score": 4.7,
+   "status": "pool",
+   "title": "A rational account of pedagogical reasoning: Teaching by, and learning from, examples",
+   "venue": "Cognitive Psychology",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2014
+  },
+  "doi:10.1016/j.compedu.2012.05.014": {
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Theodore J. Kopcha"
+   ],
+   "cited_by_count": 955,
+   "doi": "10.1016/j.compedu.2012.05.014",
+   "openalex_id": "W2129845462",
+   "score": 5.0,
+   "status": "pool",
+   "title": "Teachers' perceptions of the barriers to technology integration and practices with technology under situated professional development",
+   "venue": "Computers & Education",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2012
+  },
+  "doi:10.1016/j.compedu.2013.12.010": {
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Fengfeng Ke"
+   ],
+   "cited_by_count": 455,
+   "doi": "10.1016/j.compedu.2013.12.010",
+   "openalex_id": "W2094897075",
+   "score": 4.8,
+   "status": "pool",
+   "title": "An implementation of design-based learning through creating educational computer games: A case study on mathematics learning during design and computing",
+   "venue": "Computers & Education",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2014
+  },
+  "doi:10.1016/j.compedu.2014.11.010": {
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Ferry Boschman",
+    "Susan E. McKenney",
+    "Joke M. Voogt"
+   ],
+   "cited_by_count": 154,
+   "doi": "10.1016/j.compedu.2014.11.010",
+   "openalex_id": "W1978685446",
+   "score": 4.5,
+   "status": "pool",
+   "title": "Exploring teachers' use of TPACK in design talk: The collaborative design of technology-rich early literacy activities",
+   "venue": "Computers & Education",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2014
+  },
+  "doi:10.1016/j.compedu.2016.05.009": {
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Maaike Christine Heitink",
+    "Joke M. Voogt",
+    "Liesbet Verplanken",
+    "Johan van Braak",
+    "Petra Fisser"
+   ],
+   "cited_by_count": 282,
+   "doi": "10.1016/j.compedu.2016.05.009",
+   "openalex_id": "W2405100988",
+   "score": 4.6,
+   "status": "pool",
+   "title": "Teachers’ professional reasoning about their pedagogical use of technology",
+   "venue": "Computers & Education",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2016
+  },
+  "doi:10.1016/j.tsc.2017.10.001": {
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Danah Henriksen",
+    "Carmen Richardson",
+    "Rohit Mehta"
+   ],
+   "cited_by_count": 764,
+   "doi": "10.1016/j.tsc.2017.10.001",
+   "openalex_id": "W2762286072",
+   "score": 4.9,
+   "status": "pool",
+   "title": "Design thinking: A creative approach to educational problems of practice",
+   "venue": "Thinking Skills and Creativity",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2017
+  },
+  "doi:10.1016/s0742-051x(02)00102-6": {
+   "added_at": "2026-12-30T10:32:45Z",
+   "authors": [
+    "Clea Fernandez",
+    "Joanna Cannon",
+    "Sonal Chokshi"
+   ],
+   "cited_by_count": 513,
+   "doi": "10.1016/s0742-051x(02)00102-6",
+   "openalex_id": "W2038377836",
+   "pushed_at": "2026-12-30T10:32:46Z",
+   "score": 6.8,
+   "status": "candidate",
+   "title": "A US–Japan lesson study collaboration reveals critical lenses for examining practice",
+   "venue": "Teaching and Teacher Education",
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": [
+     "lesson study"
+    ]
+   },
+   "work_type": "article",
+   "year": 2003,
+   "zotero_key": "EIQ42PKI"
+  },
+  "doi:10.1017/cbo9781139174299.008": {
+   "abstract": "This chapter proposes a sociocultural approach that involves observation of development in three planes of analysis corresponding to personal, interpersonal, and community processes. I refer to developmental processes corresponding with these three planes of analysis as apprenticeship, guided participation, and participatory appropriation, in turn. These are inseparable, mutually constituting planes comprising activities that can become the focus of analysis at different times, but with the others necessarily remaining in the background of the analysis. I argue that children take part in the activities of their community, engaging with other children and with adults in routine and tacit as well as explicit collaboration (both in each others' presence and in otherwise socially structured activities) and in the process of participation become prepared for later participation in related events. Developmental research has commonly limited attention to either the individual or the environment – for example, examining how adults teach children or how children construct reality, with an emphasis on either separate individuals or independent environmental elements as the basic units of analysis. Even when both the individual and the environment are considered, they are often regarded as separate entities rather than being mutually defined and interdependent in ways that preclude their separation as units or elements (Dewey & Bentley, 1949; Pepper, 1942; Rogoff, 1982, 1992). Vygotsky'",
+   "added_at": "2026-12-30T10:32:45Z",
+   "authors": [
+    "Barbara Rogoff"
+   ],
+   "cited_by_count": 2549,
+   "doi": "10.1017/cbo9781139174299.008",
+   "openalex_id": "W1906057136",
+   "score": 5.0,
+   "status": "pool",
+   "title": "Observing sociocultural activity on three planes: participatory appropriation, guided participation, and apprenticeship",
+   "venue": "Cambridge University Press eBooks",
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": []
+   },
+   "work_type": "book-chapter",
+   "year": 1995
+  },
+  "doi:10.1023/a:1014616908334": {
+   "added_at": "2026-12-30T10:32:45Z",
+   "authors": [
+    "Milbrey Wallin McLaughlin",
+    "Dana L. Mitra"
+   ],
+   "cited_by_count": 365,
+   "doi": "10.1023/a:1014616908334",
+   "openalex_id": "W131708948",
+   "score": 4.7,
+   "status": "pool",
+   "title": "Theory-based Change and Change-based Theory: Going Deeper, Going Broader",
+   "venue": "Journal of Educational Change",
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2001
+  },
+  "doi:10.1080/0022027032000148298": {
+   "abstract": "We explore our efforts to create a conceptual framework to describe and analyse the challenges around preparing teachers to create, sustain, and educate in a ‘community of learners’. In particular, we offer a new frame for conceptualizing teacher learning and development within communities and contexts. This conception allows us to understand the variety of ways in which teachers respond in the process of learning to teach in the manner described by the ‘Fostering a Community of Learners’ (FCL) programme. The model illustrates the ongoing interaction among individual student and teacher learning, institutional or programme learning, and the characteristics of the policy environment critical to the success of theory‐intensive reform efforts such as FCL.",
+   "added_at": "2026-12-30T10:32:45Z",
+   "authors": [
+    "Lee S. Shulman",
+    "Judith H. Shulman"
+   ],
+   "cited_by_count": 1422,
+   "doi": "10.1080/0022027032000148298",
+   "openalex_id": "W2137520444",
+   "score": 5.0,
+   "status": "pool",
+   "title": "How and what teachers learn: a shifting perspective",
+   "venue": "Journal of Curriculum Studies",
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2004
+  },
+  "doi:10.1080/0268093970120502": {
+   "abstract": "Available evidence suggests that Japanese elementary science education has shifted, in recent decades, away from lecture‐style, rote ‘teaching as telling’ toward ‘teaching for understanding’. How has this change been accomplished? Drawing on our ongoing study of innovations in Japanese elementary science instruction, we describe three features of the Japanese system that may facilitate planned change. First, we describe Japan's broad national goals for elementary education and the alignment of textbooks with these goals. We point out that Japan's national goals focus on the whole child (social, ethical and intellectual development), a breadth which, we speculate, may reduce the kind of pendulum swings between goals of academic and social development that have plagued some other countries’ educational policies. In addition, we note that the national goals are abstract and are translated into classroom practice through the collaborative work of teachers. Second, we describe three routes through which the national goals are translated into classroom practice: research lessons, teachers’ research groups, and national elementary schools. Finally, we speculate on some elements of the educational context (for example, collaborative habits and norms, beliefs about the pace and nature of change, and the practice of self‐critical reflection) that may support planned educational change in Japan.",
+   "added_at": "2026-12-30T10:32:45Z",
+   "authors": [
+    "Catherine Lewis",
+    "Ineko Tsuchida"
+   ],
+   "cited_by_count": 212,
+   "doi": "10.1080/0268093970120502",
+   "openalex_id": "W2077984624",
+   "score": 4.6,
+   "status": "pool",
+   "title": "Planned educational change in Japan: the case of elementary science instruction",
+   "venue": "Journal of Education Policy",
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 1997
+  },
+  "doi:10.1080/10508406.2013.778204": {
+   "abstract": "Design research is strongly associated with the learning sciences community, and in the 2 decades since its conception it has become broadly accepted. Yet within and without the learning sciences there remains confusion about how to do design research, with most scholarship on the approach describing what it is rather than how to do it. This article describes a technique for mapping conjectures through a learning environment design, distinguishing conjectures about how the design should function from theoretical conjectures that explain how that function produces intended outcomes.",
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "William A. Sandoval"
+   ],
+   "cited_by_count": 1173,
+   "doi": "10.1080/10508406.2013.778204",
+   "openalex_id": "W2022041506",
+   "score": 5.0,
+   "status": "pool",
+   "title": "Conjecture Mapping: An Approach to Systematic Educational Design Research",
+   "venue": "Journal of the Learning Sciences",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2013
+  },
+  "doi:10.1080/13540600903478433": {
+   "abstract": "Beginning teachers are entering the profession with increasing confidence in their ability to use digital technologies which has the potential to change the way teachers of the future make pedagogical decisions. This paper explores how pedagogical reasoning and action might occur in the digital age, comparing Schulman’s 1987 model with the reality for a small sample of digitally able beginning teachers as part of the emerging generation of teachers. The latter were examined through a multiple case study during their first year of teaching as they made decisions about using digital technologies within their teaching practice which gave an insight into pedagogical reasoning and action through the use of open‐ended interviews and observation. The conclusion drawn is that while the pedagogical reasoning and action model remains relevant, it was based on an assumption that teaching involves knowledge being passed from a teacher to their students, which was found to restrict innovation by digitally able teachers. A broader interpretation of knowledge and teaching within this model building on emerging learning theory could help reform practice once again, providing a framework for teachers in the digital age.",
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Louise Starkey"
+   ],
+   "cited_by_count": 183,
+   "doi": "10.1080/13540600903478433",
+   "openalex_id": "W2138911420",
+   "score": 4.5,
+   "status": "pool",
+   "title": "Teachers’ pedagogical reasoning and action in the digital age",
+   "venue": "Teachers and Teaching",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2010
+  },
+  "doi:10.1080/13540602.2019.1633294": {
+   "abstract": "Much of the debate about that which comprises teachers’ professional knowledge has been important in the academic literature but does not necessarily reflect the reality of how they think as they construct the knowledge that underpins their practice. Typically, teachers are not encouraged to spend time talking about teaching in ways that are theoretically robust, or to unpack their teaching in order to show others what they know, how and why. Because they are busy ‘doing teaching’ they are not commonly afforded opportunities to ‘unpack’ their practice to explore and articulate the reasoning underpinning what they do. This paper argues that the essence of teachers’ professional knowledge is bound up in the teaching procedures they employ and that knowledge is accessible and demonstrable through the pedagogical reasoning that underpins their decision-making, actions and intents; all of which come to the fore when their pedagogical reasoning is examined. If teaching is to be more highly valued, it is important to more closely examine the nature of teachers’ pedagogical reasoning as it offers a window into the complex and sophisticated knowledge of practice that influences what they do, how and why.",
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "John Loughran"
+   ],
+   "cited_by_count": 345,
+   "doi": "10.1080/13540602.2019.1633294",
+   "openalex_id": "W2949126359",
+   "score": 4.7,
+   "status": "pool",
+   "title": "Pedagogical reasoning: the foundation of the professional knowledge of teaching",
+   "venue": "Teachers and Teaching",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2019
+  },
+  "doi:10.1080/14759390400200183": {
+   "abstract": "This article reviews research on pedagogies associated with the use of information and communications technology (ICT) in primary and secondary schools. We propose a framework for examining pedagogical practices based on an analysis of the nature of pedagogy as revealed in the literature. In the light of this framework we discuss empirical evidence of the use of different types of ICT in different subjects and phases of education. We identify pedagogical issues associated with ICT use and their implications for teachers' pedagogical reasoning and practices. The evidence suggests that new affordances provided by ICT-based learning environments require teachers to undertake more complex pedagogical reasoning than before in their planning and teaching that incorporates knowledge of specific affordances and how these relate to their subject-based teaching objectives as well as the knowledge they have always needed to plan for their students' learning. In addition the research shows that teachers' beliefs about the value of ICT for learning and the nature of successful learning environments are important in teachers' pedagogical reasoning",
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Mary E. Webb",
+    "Margaret Cox"
+   ],
+   "cited_by_count": 563,
+   "doi": "10.1080/14759390400200183",
+   "openalex_id": "W2002004756",
+   "score": 4.8,
+   "status": "pool",
+   "title": "A review of pedagogy related to information and communications technology",
+   "venue": "Technology Pedagogy and Education",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2004
+  },
+  "doi:10.1080/1475939x.2011.610931": {
+   "abstract": "In 2004 Technology, Pedagogy and Education published a review of literature which framed current understandings of pedagogy and the implications for the use of ICT in learning and teaching in formal educational settings. This article revisits the topic in the light of more recent developments in understandings of pedagogy. It offers three theoretical frameworks for understanding what teachers know, do and believe when using digital media in their practice: pedagogy and design; pedagogy and ‘Person-Plus’; and pedagogical reasoning and ICT. Examples of pedagogy and ICT are then illustrated by selected examples of research and related to a model of teacher knowledge which acknowledges the interaction between context, tools for learning and teaching, and content. The conclusions draw attention to how an approach to pedagogy which is constructive, interactive and complex is accomplished through praxis, the core of teacher education.",
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Avril M. Loveless"
+   ],
+   "cited_by_count": 142,
+   "doi": "10.1080/1475939x.2011.610931",
+   "openalex_id": "W2072199993",
+   "pushed_at": "2026-12-30T10:32:46Z",
+   "score": 6.4,
+   "status": "candidate",
+   "title": "Technology, pedagogy and education: reflections on the accomplishment of what teachers know, do and believe in a digital age",
+   "venue": "Technology Pedagogy and Education",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": [
+     "teacher education"
+    ]
+   },
+   "work_type": "article",
+   "year": 2011,
+   "zotero_key": "CXFTZ6XS"
+  },
+  "doi:10.1080/15391523.2010.10782551": {
+   "abstract": "Despite increases in computer access and technology training, technology is not being used to support the kinds of instruction believed to be most powerful. In this paper, we examine technology integration through the lens of the teacher as an agent of change: What are the necessary characteristics, or qualities, that enable teachers to leverage technology resources as meaningful pedagogical tools? To answer this question, we discuss the literature related to four variables of teacher change: knowledge, self-efficacy, pedagogical beliefs, and subject and school culture. Specifically, we propose that teachers’ mindsets must change to include the idea that “teaching is not effective without the appropriate use of information and communication technologies (ICT) resources to facilitate student learning.” Implications are discussed in terms of both teacher education and professional development programs.",
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Peggy A. Ertmer",
+    "Anne Todd Ottenbreit-Leftwich"
+   ],
+   "cited_by_count": 5891,
+   "doi": "10.1080/15391523.2010.10782551",
+   "openalex_id": "W2104647037",
+   "pushed_at": "2026-12-30T10:32:46Z",
+   "score": 7.0,
+   "status": "candidate",
+   "title": "Teacher Technology Change: How Knowledge, Confidence, Beliefs, and Culture Intersect",
+   "venue": "Journal of Research on Technology in Education",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": [
+     "teacher education"
+    ]
+   },
+   "work_type": "article",
+   "year": 2010,
+   "zotero_key": "PP7DGV3D"
+  },
+  "doi:10.1093/oso/9780195059731.001.0001": {
+   "abstract": "Defining the process of learning as an apprenticeship--a social activity that is mediated by parents and peers who support and challenge the child's understanding and skills--Rogoff here explores the mental development of children. She draws from and expands on the work of Vygotsky in her examination of the dynamic relationship between thinking processes and the cultural context and gathers evidence from various areas--cognitive and developmental psychology, cultural psychology, anthropology, infancy studies, and communications research. By integrating available evidence and her own research, Rogoff provides a coherent and broadly based account of cognitive development in the sociocultural context. Written in a provocative and engaging style and supplemented by photographs and original drawings by the author, this book will be used by students as well as researchers in developmental, cognitive, and social psychology, and those in the related disciplines of communication, anthropology, and education.",
+   "added_at": "2026-12-30T10:32:45Z",
+   "authors": [
+    "Barbara Rogoff"
+   ],
+   "cited_by_count": 8850,
+   "doi": "10.1093/oso/9780195059731.001.0001",
+   "openalex_id": "W4388250340",
+   "score": 5.0,
+   "status": "pool",
+   "title": "Apprenticeship in Thinking: Cognitive Development in Social Context",
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": []
+   },
+   "work_type": "book",
+   "year": 1990
+  },
+  "doi:10.1097/00006199-196807000-00014": {
+   "abstract": "Most writing on sociological method has been concerned with how accurate facts can be obtained and how theory can thereby be more rigorously tested. In The Discovery of Grounded Theory, Barney Glaser and Anselm Strauss address the equally Important enterprise of how the discovery of theory from data--systematically obtained and analyzed in social research--can be furthered. The discovery of theory from data--grounded theory--is a major task confronting sociology, for such a theory fits empirical situations, and is understandable to sociologists and laymen alike. Most important, it provides relevant predictions, explanations, interpretations, and applications. In Part I of the book, Generation Theory by Comparative Analysis, the authors present a strategy whereby sociologists can facilitate the discovery of grounded theory, both substantive and formal. This strategy involves the systematic choice and study of several comparison groups. In Part II, The Flexible Use of Data, the generation of theory from qualitative, especially documentary, and quantitative data Is considered. In Part III, Implications of Grounded Theory, Glaser and Strauss examine the credibility of grounded theory. The Discovery of Grounded Theory is directed toward improving social scientists' capacity for generating theory that will be relevant to their research. While aimed primarily at sociologists, it will be useful to anyone Interested In studying social phenomena--political, educational, economic, indus",
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Barney G. Glaser",
+    "Anselm L. Strauss",
+    "Elizabeth Strutzel"
+   ],
+   "cited_by_count": 18581,
+   "doi": "10.1097/00006199-196807000-00014",
+   "openalex_id": "W2146691185",
+   "score": 5.0,
+   "status": "pool",
+   "title": "The Discovery of Grounded Theory; Strategies for Qualitative Research",
+   "venue": "Nursing Research",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 1968
+  },
+  "doi:10.1108/ijilt-09-2017-0084": {
+   "abstract": "Purpose The purpose of this paper is to advance the understanding of teachers’ reframing of practice in digital contexts by analysing teachers’ pedagogical reasoning processes as they explore ways of using information and communication technologies (ICT) to create added pedagogical value. Design/methodology/approach A design-based research (DBR) approach is employed, in which the on-site researcher collaborates with eight teachers of English as a foreign language in four Swedish schools over a period of two years. Multiple data sources are included for thematic coding and analysis. The technological pedagogical content knowledge (TPACK) framework is used as a conceptual construct in the analysis. Findings The findings show that teachers’ pedagogical reasoning is a complex and multidimensional process and is closely integrated with teachers’ reframing of practice. Common characteristics in the teachers’ reframing of practice are identified. The results highlight the reciprocal relationship between developments in teachers’ pedagogical reasoning and TPACK development and the need for a distinction between general and specific, theoretical and practical TPACK. Research limitations/implications An increased focus on TPACK research on teachers’ pedagogical reasoning is required. DBR is a relevant approach for this. Practical implications The pedagogical uses of ICT identified as adding value could benefit teachers in other contexts. Originality/value Rich data from multiple design",
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Jörgen Holmberg",
+    "Göran Fransson",
+    "Uno GH Fors"
+   ],
+   "cited_by_count": 48,
+   "doi": "10.1108/ijilt-09-2017-0084",
+   "openalex_id": "W2779787016",
+   "score": 4.1,
+   "status": "pool",
+   "title": "Teachers’ pedagogical reasoning and reframing of practice in digital contexts",
+   "venue": "International Journal of Information and Learning Technology",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2017
+  },
+  "doi:10.1111/j.1467-8535.2008.00858.x": {
+   "abstract": "This study focused on the barriers that middle school teachers faced when implementing technology‐enhanced problem‐based learning (PBL) in their classrooms. Using a human performance‐based model, we interviewed teachers, administrators, university faculty and technical support staff to determine the perceived importance of multiple barriers to the implementation of technology‐enhanced PBL. Twenty‐one teachers, two school administrators and a project manager, two faculty members, and two technical support staff participated in the study. Interview data were supported by surveys, classroom observations and researchers' reflective journals. Results suggested that lack of a clear, shared vision was the primary barrier. Additional barriers included lack of knowledge and skills, unclear expectations and insufficient feedback. Recommendations to support teachers' efforts to integrate technology‐enhanced problem‐based learning are presented.",
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Sung‐Hee Park",
+    "Peggy A. Ertmer"
+   ],
+   "cited_by_count": 146,
+   "doi": "10.1111/j.1467-8535.2008.00858.x",
+   "openalex_id": "W2161588039",
+   "score": 4.4,
+   "status": "pool",
+   "title": "Examining barriers in technology‐enhanced problem‐based learning: Using a performance support systems approach",
+   "venue": "British Journal of Educational Technology",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2008
+  },
+  "doi:10.1177/002248702237394": {
+   "abstract": "This article first describes the Japanese professional development practice of lesson study and its articulation within the Japanese educational system. Next, insights gained from an empirical study that explored the feasibility of lesson study in a U.S. setting are discussed. More specifically, challenges to lesson study practice are highlighted, with particular attention paid to the difficulties faced by American teachers in trying to adopt the research focus that is inherent in lesson study. The article concludes with reflections about what the study of lesson study can teach us about efforts to improve teaching, which, like lesson study, center on having teachers examine their practice or that of others.",
+   "added_at": "2026-12-30T10:32:45Z",
+   "authors": [
+    "Clea Fernandez"
+   ],
+   "cited_by_count": 742,
+   "doi": "10.1177/002248702237394",
+   "openalex_id": "W2106330093",
+   "pushed_at": "2026-12-30T10:32:46Z",
+   "score": 6.9,
+   "status": "candidate",
+   "title": "Learning from Japanese Approaches to Professional Development: The Case of Lesson Study",
+   "venue": "Journal of Teacher Education",
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": [
+     "lesson study"
+    ]
+   },
+   "work_type": "article",
+   "year": 2002,
+   "zotero_key": "MD5USSIZ"
+  },
+  "doi:10.1177/003172170308400814": {
+   "abstract": "Companies that have grown beyond the failed mass-production model have developed continuously improving work systems. Mr. Wilms points out that the same principles are found in lesson study, an innovation that he believes holds great promise for improving the public schools, which were also formed in the mold of mass production. EVERY URBAN school district in America, it seems, is struggling to improve student achievement, and every politician, it seems, has a solution. Improving teacher training, reducing class size, lengthening school days, testing students, and tying teachers' salaries to test scores are just a few proposals. While some of these politically driven reforms may help, most will fail to have any impact in the classroom. Why? Because they are little more than symbolic political gestures designed to win the confidence of voters. Most have little to do with the problem of how to improve the quality of teaching and children's learning. To make matters worse, most reforms are mandated by distant legislatures and school boards without consulting teachers and administrators, those closest to the scene of the action. Not surprisingly, teachers and administrators either ignore the mandates or comply minimally, safe in the knowledge that, in time, the reforms will blow over. The result? Teachers continue to work in isolation from one another, and administrators remain disconnected from what goes on in the classroom. In addition, adversarial relationships between teacher",
+   "added_at": "2026-12-30T10:32:45Z",
+   "authors": [
+    "Wellford W. Wilms"
+   ],
+   "cited_by_count": 67,
+   "doi": "10.1177/003172170308400814",
+   "openalex_id": "W2012098241",
+   "score": 6.2,
+   "status": "pool",
+   "title": "Altering the Structure and Culture of American Public Schools",
+   "venue": "Phi Delta Kappan",
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": [
+     "lesson study"
+    ]
+   },
+   "work_type": "article",
+   "year": 2003
+  },
+  "doi:10.1177/003172170408500710": {
+   "abstract": "Lesson study is no longer foreign to teachers in the U.S., who are increasingly adopting the practice themselves. But, Ms. Chokshi and Ms. Fernandez are finding, they may lack the nuanced understanding that is necessary to use lesson study in the way that it was intended. RECENTLY, there has been a rapid proliferation of lesson study groups in the United States.1 Since deep knowledge about lesson study is rare in the U.S., it is likely that some of these groups have an incomplete understanding of this Japanese practice. Some may focus on structural aspects of the process of lesson study or may mimic its superficial features, while ignoring the underlying rationale for them.2 Our purpose here is to clarify some of the guiding principles behind the process of lesson study by identifying three categories of challenges that U.S. practitioners of lesson study may encounter at different developmental stages in their learning about the process. We wish to help lesson study practitioners focus on core principles and more coherently define the purpose of their lesson study work, so that they can move beyond its procedural aspects toward richer, more sustainable practice. Challenges to Launching Lesson Study: Common Concerns and Assumptions In this section, we describe cultural and logistical roadblocks that some individuals perceive when they first encounter lesson study. By addressing these concerns and false assumptions here, we hope to offer both a justification and a rationale for",
+   "added_at": "2026-12-30T10:32:45Z",
+   "authors": [
+    "Sonal Chokshi",
+    "Clea Fernandez"
+   ],
+   "cited_by_count": 312,
+   "doi": "10.1177/003172170408500710",
+   "openalex_id": "W2015564179",
+   "pushed_at": "2026-12-30T10:32:46Z",
+   "score": 6.7,
+   "status": "candidate",
+   "title": "Challenges to Importing Japanese Lesson Study: Concerns, Misconceptions, and Nuances",
+   "venue": "Phi Delta Kappan",
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": [
+     "lesson study"
+    ]
+   },
+   "work_type": "article",
+   "year": 2004,
+   "zotero_key": "HE5J36HD"
+  },
+  "doi:10.1177/016146810110300603": {
+   "abstract": "The authors use their experience with a professional development project to propose a model of teacher community in the workplace. They describe a project that brought together 22 English and social studies teachers (and a special education and ESL teacher) from an urban high school over a period of 2 10 2 years. The teachers met twice monthly to read together in the fields of history and English and to create an interdisciplinary curriculum. This detailed account of the first 18 months of the project offers new definitions of professional community and its development and illuminates the challenges involved in community formation. One of these challenges is the need to negotiate the “essential tension of teacher community” or the tension between professional development geared to learning new pedagogical practices and that devoted to deepening teachers’ subject matter knowledge in the disciplines of instruction. The authors—who deliberately built this tension into the project—claim that these two facets of professional development must both be respected in any successful attempt to create and sustain intellectual community in the workplace. The authors describe the challenges of maintaining diverse perspectives within a social group and how familiar fault lines—both in society and in school—threaten the pursuit of community. The article includes a model of the markers of community formation as manifested in participants’ speech and action and concludes with a discussion of w",
+   "added_at": "2026-12-30T10:32:45Z",
+   "authors": [
+    "Pamela L. Grossman",
+    "Sam Wineburg",
+    "Stephen Woolworth"
+   ],
+   "cited_by_count": 1575,
+   "doi": "10.1177/016146810110300603",
+   "openalex_id": "W2043237015",
+   "score": 5.0,
+   "status": "pool",
+   "title": "Toward a Theory of Teacher Community",
+   "venue": "Teachers College Record: The Voice of Scholarship in Education",
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2001
+  },
+  "doi:10.1177/0735633116637191": {
+   "abstract": "The acquisition of teacher digital competence is a key aspect in the initial training of teachers. However, most existing evaluation instruments do not provide sufficient evidence of this teaching competence. In this study, we describe the design and development process of a three-dimensional (3D) virtual environment for evaluating the teacher digital competence of future teachers, through a performance-based, collaborative and contextual evaluation. This environment, named ETeach3D, has been constructed using the educational design research approach. It is based on successive iterative cycles and is in accordance with the criteria of usefulness, validity, and effectiveness. In addition to the research team responsible for the project, participating in this study were 187 Spanish undergraduate students of Education and 22 experts in the field of educational technology. Results show that these environments, in addition to other characteristics, should (a) function smoothly and have simple interfaces, realistic scenes, and interactive activities and (b) follow a systematic evaluation procedure that integrates several strategies and levels of complexity. This research helps to improve the initial training of preservice teachers and contributes to the growing number of educational design research studies that focus in the field of evaluation of the curriculum domain.",
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Francesc M. Esteve‐Mon",
+    "José María Cela-Ranilla",
+    "Mercé Gisbert Cervera"
+   ],
+   "cited_by_count": 55,
+   "doi": "10.1177/0735633116637191",
+   "openalex_id": "W2318023491",
+   "score": 4.2,
+   "status": "pool",
+   "title": "ETeach3D: Designing a 3D Virtual Environment for Evaluating the Digital Competence of Preservice Teachers",
+   "venue": "Journal of Educational Computing Research",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2016
+  },
+  "doi:10.1177/1609406917733847": {
+   "abstract": "As qualitative research becomes increasingly recognized and valued, it is imperative that it is conducted in a rigorous and methodical manner to yield meaningful and useful results. To be accepted as trustworthy, qualitative researchers must demonstrate that data analysis has been conducted in a precise, consistent, and exhaustive manner through recording, systematizing, and disclosing the methods of analysis with enough detail to enable the reader to determine whether the process is credible. Although there are numerous examples of how to conduct qualitative research, few sophisticated tools are available to researchers for conducting a rigorous and relevant thematic analysis. The purpose of this article is to guide researchers using thematic analysis as a research method. We offer personal insights and practical examples, while exploring issues of rigor and trustworthiness. The process of conducting a thematic analysis is illustrated through the presentation of an auditable decision trail, guiding interpreting and representing textual data. We detail our step-by-step approach to exploring the effectiveness of strategic clinical networks in Alberta, Canada, in our mixed methods case study. This article contributes a purposeful approach to thematic analysis in order to systematize and increase the traceability and verification of the analysis.",
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Lorelli S. Nowell",
+    "Jill M. Norris",
+    "Deborah White",
+    "Nancy J. Moules"
+   ],
+   "cited_by_count": 29417,
+   "doi": "10.1177/1609406917733847",
+   "openalex_id": "W2763766763",
+   "score": 5.0,
+   "status": "pool",
+   "title": "Thematic Analysis: Striving to Meet the Trustworthiness Criteria",
+   "venue": "International Journal of Qualitative Methods",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2017
+  },
+  "doi:10.1191/1478088706qp063oa": {
+   "abstract": "Thematic analysis is a poorly demarcated, rarely acknowledged, yet widely used qualitative analytic method within psychology. In this paper, we argue that it offers an accessible and theoretically flexible approach to analysing qualitative data. We outline what thematic analysis is, locating it in relation to other qualitative analytic methods that search for themes or patterns, and in relation to different epistemological and ontological positions. We then provide clear guidelines to those wanting to start thematic analysis, or conduct it in a more deliberate and rigorous way, and consider potential pitfalls in conducting thematic analysis. Finally, we outline the disadvantages and advantages of thematic analysis. We conclude by advocating thematic analysis as a useful and flexible method for qualitative research in and beyond psychology.",
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Virginia Braun",
+    "Victoria Clarke"
+   ],
+   "cited_by_count": 324792,
+   "doi": "10.1191/1478088706qp063oa",
+   "openalex_id": "W1979290264",
+   "score": 5.0,
+   "status": "pool",
+   "title": "Using thematic analysis in psychology",
+   "venue": "Qualitative Research in Psychology",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2006
+  },
+  "doi:10.1207/s1532690xci1802_01": {
+   "abstract": "Using a cognitive lens, this article explores school districts' response to recent mathematics reforms. Analyzing the ideas about instruction that district leaders construct from the mathematics reforms, I identify dominant patterns in their understandings. Whereas district leaders in the study understood the mathematics reforms as representing change for their mathematics policies and programs, their understandings tended to miss the full import of the reforms. Focusing on the forms of the mathematics reforms rather than their epistemological and pedagogical functions, district leaders' understandings tended to focus on piecemeal changes that often missed the disciplinary particulars of the reforms. Based on this analysis, I argue for the inclusion of implementers' interpretation of the reform message, along with the more conventional variables such as local resistance to reform and limited local capacity to carry out reform proposals that dominate in the literature in models of the implementation process.",
+   "added_at": "2026-12-30T10:32:45Z",
+   "authors": [
+    "James P. Spillane"
+   ],
+   "cited_by_count": 473,
+   "doi": "10.1207/s1532690xci1802_01",
+   "openalex_id": "W2069205054",
+   "score": 4.8,
+   "status": "pool",
+   "title": "Cognition and Policy Implementation: District Policymakers and the Reform of Mathematics Education",
+   "venue": "Cognition and Instruction",
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2000
+  },
+  "doi:10.1207/s1532690xci2202_2": {
+   "abstract": "This study investigated the developmental paths of Japanese Grade 1 students' understanding of quantities through the examination of their addition solution methods over the school year period. The individual students exhibited a wide range of experiences with and knowledge of addition from the beginning to the end of the school year. Students moved through all the levels of conceptions of quantities as previously reported in the U.S. and European literature over the period. Individual student paths were varied, and some students used methods based on their transitional understanding between the levels as they gained experiences. They gradually came to use the culturally valued break-apart-to-make-ten method of making, while counting and visual grouping supported the process. Classroom instruction that supported the development of their conceptual structure is also summarized and discussed.",
+   "added_at": "2026-12-30T10:32:45Z",
+   "authors": [
+    "Aki Murata"
+   ],
+   "cited_by_count": 66,
+   "doi": "10.1207/s1532690xci2202_2",
+   "openalex_id": "W2028421054",
+   "score": 4.2,
+   "status": "pool",
+   "title": "Paths to Learning Ten-Structured Understandings of Teen Sums: Addition Solution Methods of Japanese Grade 1 Students",
+   "venue": "Cognition and Instruction",
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2004
+  },
+  "doi:10.1207/s15326985ep3904_2": {
+   "abstract": "Empirical research is all about trying to model and predict the world. In this article, I discuss how design-based research methods can help do this effectively. In particular, design-based research methods can help with the problem of methodological alignment: ensuring that the research methods we use actually test what we think they are testing. I argue that our current notions of rigor overemphasize certain types of rigor at the expense of others and that design-based research provides an opportunity to select different inferential trade-offs. I describe how 1 design-based research trajectory evolved over time in a way that helped ensure that the learning theories being studied were well represented by the planned interventions and that the interpretation of outcomes was grounded in an understanding of not only the research design, but how the research played out in practice when enacted in real classrooms.",
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Christopher Hoadley"
+   ],
+   "cited_by_count": 497,
+   "doi": "10.1207/s15326985ep3904_2",
+   "openalex_id": "W2130744162",
+   "score": 4.8,
+   "status": "pool",
+   "title": "Methodological Alignment in Design-Based Research",
+   "venue": "Educational Psychologist",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2004
+  },
+  "doi:10.1207/s15327809jls0202_2": {
+   "abstract": "The lion's share of my current research program is devoted to the study of learning in the blooming, buzzing confusion of inner-city classrooms. My high-level goal is to transform grade-school classrooms from work sites where students perform assigned tasks under the management of teachers into communities of learning (Bereiter & Scardamalia, 1989; Brown & Campione, 1990) and interpretation (Fish, 1980), where students are given significant opportunity to take charge of their own learning. In my current work, I conduct what Collins (in press) refers to as design experiments, modeled on the procedures of design sciences such as aeronautics and artificial intelligence. As a design scientist in my field, I attempt to engineer innovative educational environments and simultaneously conduct experimental studies of those innovations. This involves orchestrating all aspects of a period of daily life in classrooms, a research activity for which I was not trained. My training was that of a classic learning theorist prepared to work with \"subjects \" (rats, children, sophomores), in strictly controlled laboratory settings. The methods I have employed in my previous life are not readily transported to the research activities I oversee currently. In Figure 1, I illustrate the critical aspects of my current classroom research. Central to the",
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Ann L. Brown"
+   ],
+   "cited_by_count": 6061,
+   "doi": "10.1207/s15327809jls0202_2",
+   "openalex_id": "W2135503425",
+   "score": 5.0,
+   "status": "pool",
+   "title": "Design Experiments: Theoretical and Methodological Challenges in Creating Complex Interventions in Classroom Settings",
+   "venue": "Journal of the Learning Sciences",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 1992
+  },
+  "doi:10.1207/s15327809jls1301_1": {
+   "abstract": "The emerging field of the learning sciences is one that is interdisciplinary, drawing on multiple theoretical perspectives and research paradigms so as to build understandings of the nature and conditions of learning, cognition, and development. Learning sciences researchers investigate cognition in context, at times emphasizing one more than the other but with the broad goal of developing evidence-based claims derived from both laboratory-based and naturalistic investigations that result in knowledge about how people learn. This work can involve the development of technological tools, curriculum, and especially theory that can be used to understand and support learning. A fundamental assumption of many learning scientists is that cognition is not a thing located within the individual thinker but is a process that is distributed across the knower, the environment in which knowing occurs, and the activity in which the learner participates. In other words, learning, cognition, knowing, and context are irreducibly co-constituted and cannot be treated as isolated entities or processes. If one believes that context matters in terms of learning and cognition, research paradigms that simply examine these processes as isolated variables within laboratory or other impoverished contexts of participation will necessarily lead to an incomplete understanding of their relevance in more naturalistic settings (Brown, 1992). Alternatively, simply observing learning and cognition as they natur",
+   "added_at": "2026-12-30T10:32:45Z",
+   "authors": [
+    "Sasha Alexander Barab",
+    "Kurt D. Squire"
+   ],
+   "cited_by_count": 4424,
+   "doi": "10.1207/s15327809jls1301_1",
+   "openalex_id": "W2104279103",
+   "score": 5.0,
+   "status": "pool",
+   "title": "Design-Based Research: Putting a Stake in the Ground",
+   "venue": "Journal of the Learning Sciences",
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2004
+  },
+  "doi:10.1207/s15327809jls1301_6": {
+   "abstract": "... the critic, guided by personal predilection or more often by partisan conventionalism, will take some one procedure as his criterion or judgment and condemn all deviations from it as departures from art [read: research] itself. He then misses the point of all art, the unity of form and matter, and misses it because he lacks adequate sympathy, in his natural and acquired one-sidedness, with the immense variety of interactions between the live creature and his world. (p. 313)",
+   "added_at": "2026-12-30T10:32:45Z",
+   "authors": [
+    "Anthony (Eamonn) Kelly"
+   ],
+   "cited_by_count": 534,
+   "doi": "10.1207/s15327809jls1301_6",
+   "openalex_id": "W2053509885",
+   "score": 4.8,
+   "status": "pool",
+   "title": "Design Research in Education: Yes, but is it Methodological?",
+   "venue": "Journal of the Learning Sciences",
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2004
+  },
+  "doi:10.15077/jjet.43025": {
+   "abstract": "本研究では，日本におけるインストラクショナルデザイン（ID）の先行研究をレビューし，研究動向を整理した．2003年から2018年までの教育工学領域の論文から72編のID 研究論文が抽出され，ここ10年の論文数は横ばいであった．そのうち61編が実践系の論文に位置づけられ，とくに「教育実践の改善および学習環境づくり」での活用が顕著であることが示された．教育現場における実践報告が多くの割合を占める一方で，実践研究と基盤的研究との往還やID 本来の趣旨である教育設計時の活用に関しての課題が明らかになった．",
+   "added_at": "2026-12-30T10:32:40Z",
+   "authors": [
+    "高橋 暁子",
+    "杉浦 真由美",
+    "甲斐 晶子",
+    "冨永 敦子"
+   ],
+   "cited_by_count": 1,
+   "doi": "10.15077/jjet.43025",
+   "note_hash": "bb422a02977029f36ade72d276ee6041828ccf19",
+   "oa_checked": true,
+   "oa_refs": [],
+   "openalex_id": "W3005726535",
+   "refs_count": 0,
+   "refs_fetched": true,
+   "refs_missing": true,
+   "status": "seed",
+   "title": "日本におけるインストラクショナルデザイン研究の動向（2003-2018）",
+   "venue": "日本教育工学会論文誌",
+   "work_type": "article",
+   "year": 2019,
+   "zotero_key": "GWJ96TCL"
+  },
+  "doi:10.15077/jsetstudy.2023.4_92": {
+   "added_at": "2026-12-30T10:32:40Z",
+   "authors": [
+    "石川 奈保子",
+    "市川 尚",
+    "阿部 真由美",
+    "石田 百合子",
+    "市村 由起",
+    "甲斐 晶子",
+    "杉浦 真由美",
+    "根本 淳子",
+    "高橋 暁子"
+   ],
+   "doi": "10.15077/jsetstudy.2023.4_92",
+   "note_hash": "bb422a02977029f36ade72d276ee6041828ccf19",
+   "oa_checked": true,
+   "refs_count": 0,
+   "refs_fetched": true,
+   "refs_missing": true,
+   "status": "seed",
+   "title": "日本におけるインストラクショナルデザイン研究のレビュー（2019-2022）",
+   "year": 2023,
+   "zotero_key": "XHCMLXGV"
+  },
+  "doi:10.1518/001872008x288385": {
+   "abstract": "OBJECTIVE: This article describes the origins and contributions of the naturalistic decision making (NDM) research approach. BACKGROUND: NDM research emerged in the 1980s to study how people make decisions in real-world settings. METHOD: The findings and methods used by NDM researchers are presented along with their implications. RESULTS: The NDM framework emphasizes the role of experience in enabling people to rapidly categorize situations to make effective decisions. CONCLUSION: The NDM focus on field settings and its interest in complex conditions provide insights for human factors practitioners about ways to improve performance. APPLICATION: The NDM approach has been used to improve performance through revisions of military doctrine, training that is focused on decision requirements, and the development of information technologies to support decision making and related cognitive functions.",
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Gary A. Klein"
+   ],
+   "cited_by_count": 2402,
+   "doi": "10.1518/001872008x288385",
+   "openalex_id": "W2169613734",
+   "score": 5.0,
+   "status": "pool",
+   "title": "Naturalistic Decision Making",
+   "venue": "Human Factors The Journal of the Human Factors and Ergonomics Society",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2008
+  },
+  "doi:10.1596/1020-797x_12_1_29": {
+   "abstract": "By working closely with the clients and consumers, design thinking allows high-impact solutions to social problems to bubble up from below rather than being imposed from the top.",
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Tim Brown",
+    "Jocelyn Wyatt"
+   ],
+   "cited_by_count": 2468,
+   "doi": "10.1596/1020-797x_12_1_29",
+   "openalex_id": "W2010961314",
+   "score": 5.0,
+   "status": "pool",
+   "title": "Design Thinking for Social Innovation",
+   "venue": "Development Outreach",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2010
+  },
+  "doi:10.17226/10289": {
+   "added_at": "2026-12-30T10:32:45Z",
+   "authors": [
+    "National Research Council"
+   ],
+   "cited_by_count": 36,
+   "doi": "10.17226/10289",
+   "openalex_id": "W4241442925",
+   "score": 4.0,
+   "status": "pool",
+   "title": "Studying Classroom Teaching as a Medium for Professional Development: Proceedings of a U.S.- Japan Workshop",
+   "venue": "National Academies Press eBooks",
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": []
+   },
+   "work_type": "book",
+   "year": 2002
+  },
+  "doi:10.17226/10622": {
+   "added_at": "2026-12-30T10:32:45Z",
+   "authors": [
+    "National Research Council"
+   ],
+   "cited_by_count": 27,
+   "doi": "10.17226/10622",
+   "openalex_id": "W4242039936",
+   "score": 4.0,
+   "status": "pool",
+   "title": "Understanding Others, Educating Ourselves: Getting More from International Comparative Studies in Education",
+   "venue": "National Academies Press eBooks",
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": []
+   },
+   "work_type": "book",
+   "year": 2003
+  },
+  "doi:10.17763/haer.57.1.j463w79r56455411": {
+   "abstract": "Lee S. Shulman builds his foundation for teaching reform on an idea of teaching that emphasizes comprehension and reasoning, transformation and reflection. \"This emphasis is justified,\" he writes, \"by the resoluteness with which research and policy have so blatantly ignored those aspects of teaching in the past.\" To articulate and justify this conception, Shulman responds to four questions: What are the sources of the knowledge base for teaching? In what terms can these sources be conceptualized? What are the processes of pedagogical reasoning and action? and What are the implications for teaching policy and educational reform? The answers — informed by philosophy, psychology, and a growing body of casework based on young and experienced practitioners — go far beyond current reform assumptions and initiatives. The outcome for educational practitioners, scholars, and policymakers is a major redirection in how teaching is to be understood and teachers are to be trained and evaluated. This article was selected for the November 1986 special issue on \"Teachers, Teaching,and Teacher Education,\" but appears here because of the exigencies of publishing.",
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Lee S. Shulman"
+   ],
+   "cited_by_count": 27638,
+   "doi": "10.17763/haer.57.1.j463w79r56455411",
+   "openalex_id": "W2153000380",
+   "pushed_at": "2026-12-30T10:32:46Z",
+   "score": 7.0,
+   "status": "candidate",
+   "title": "Knowledge and Teaching:Foundations of the New Reform",
+   "venue": "Harvard Educational Review",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": [
+     "teacher education"
+    ]
+   },
+   "work_type": "article",
+   "year": 1987,
+   "zotero_key": "XVG9UE5I"
+  },
+  "doi:10.18848/lrnrbi/b65": {
+   "abstract": "The second edition of Learning by Design offers a renewed account of pedagogy, curriculum, assessment, and education for contemporary classrooms. Building on the original work, this edition examines the educational realities of a world shaped by digital media, cultural and linguistic diversity, cybersocial systems, and generative artificial intelligence. It also extends Learning by Design’s practical account into second and heritage language classrooms in the United States, bringing the framework into conversation with literacies-oriented pedagogy, cultural wealth, translanguaging, open educational resources, critical inquiry, and AI-supported teaching and learning. Speaking in both a theoretical and practical voice, Learning by Design gives educators a shared language for making learning more explicit, reflective, collaborative, and purposeful. Digital and AI tools are treated not as ends in themselves, but as resources whose educational value depends on thoughtful pedagogical design. The result is a timely resource for educators, teacher educators, researchers, and graduate students interested in designing learning environments that are inclusive, critical, and creative.",
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Mary Kalantzis",
+    "Bill Cope",
+    "Gabriela C. Zapata"
+   ],
+   "cited_by_count": 114,
+   "doi": "10.18848/lrnrbi/b65",
+   "openalex_id": "W2342411991",
+   "score": 4.4,
+   "status": "pool",
+   "title": "Learning by Design: Second Edition",
+   "venue": "Common Ground Research Networks eBooks",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "book",
+   "year": 2026
+  },
+  "doi:10.21606/drs.2012.122": {
+   "abstract": "The advantages of constructivist learning and criteria for its realization have been well-determined through theoretical findings in pedagogy (Reich, 2008; Dewey, 1916). Educational researchers and the Organization for Economic Cooperation and Development (OECD) promote a process oriented, so-called CSSC learning (constructed, self-regulated, situated, collaborative) to be effective in supporting 21st century competences (de Corte, 2010). However, the practical implementation itself leaves a lot to be desired (Gardner, 2010; Wagner, 2011). Lessons are not efficiently designed to help teachers execute CSSC learning. Common CSSC learning methods are abstractly describing what to do, while leaving the teacher uncertain about how to do it. We therefore conclude: there is a missing link between theoretical findings and demands by pedagogy science, and practical implementation of constructivist learning and teaching. Teachers have negative classroom experience with project methods. They would rather opt for the well structured, but abstract and instruction-only approach, than using an open structured, but more concrete and holistic mode of collaborative learning in projects. We claim that, Design Thinking as a methodology for project-oriented learning offers teachers the needed support towards a CSSC oriented teaching and learning design. Through a formalized process it may serve as a bridge between demand and reality of learning in the classroom. Thereby, Design Thinking would con",
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Andrea Scheer",
+    "Christine Noweski",
+    "Christoph Meinel"
+   ],
+   "cited_by_count": 557,
+   "doi": "10.21606/drs.2012.122",
+   "openalex_id": "W1632179460",
+   "score": 4.8,
+   "status": "pool",
+   "title": "Transforming Constructivist Learning into Action: Design thinking in education",
+   "venue": "Proceedings of DRS",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "conference-paper",
+   "year": 2012
+  },
+  "doi:10.2190/0ew7-01wb-bkhl-qdyv": {
+   "abstract": "We introduce Technological Pedagogical Content Knowledge (TPCK) as a way of representing what teachers need to know about technology, and argue for the role of authentic design-based activities in the development of this knowledge. We report data from a faculty development design seminar in which faculty members worked together with masters students to develop online courses. We developed and administered a survey that assessed the evolution of student- and faculty-participants' learning and perceptions about the learning environment, theoretical and practical knowledge of technology, course content (the design of online courses), group dynamics, and the growth of TPCK. Analyses focused on observed changes between the beginning and end of the semester. Results indicate that participants perceived that working in design teams to solve authentic problems of practice to be useful, challenging and fun. More importantly, the participants, both as individuals and as a group, appeared to have developed significantly in their knowledge of technology application, as well as in their TPCK. In brief, learning by design appears to be an effective instructional technique to develop deeper understandings of the complex web of relationships between content, pedagogy and technology and the contexts in which they function.",
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Matthew J. Koehler",
+    "Punya Mishra"
+   ],
+   "cited_by_count": 2305,
+   "doi": "10.2190/0ew7-01wb-bkhl-qdyv",
+   "openalex_id": "W2132687596",
+   "score": 5.0,
+   "status": "pool",
+   "title": "What Happens When Teachers Design Educational Technology? The Development of Technological Pedagogical Content Knowledge",
+   "venue": "Journal of Educational Computing Research",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2005
+  },
+  "doi:10.2190/ec.48.4.c": {
+   "abstract": "Though popular among children outside of school, Dutch teachers often struggle to offer technology integrated activities in the kindergarten classroom. Because involving teachers in development of technology integrated activities can support their implementation, this study examines teachers in the role of re-designing such activities. Two case studies (Year 1 and Year 2) were undertaken in 2 consecutive years involving six teachers in re-design. Interviews were held to examine teacher team perceptions about their role as re-designers. Implementation of the re-designed activities was observed in five classes. A non-equivalent control quasi experimental design was used to investigate pupil learning outcomes (Year 1: N = 102; Year 2: N = 119). Pupils in experimental groups outperformed pupils in control groups on early literacy. While the extent of integration increased as implementation continued, this could not explain the differences found in learning gains.",
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Amina Cviko",
+    "Susan E. McKenney",
+    "Joke M. Voogt"
+   ],
+   "cited_by_count": 42,
+   "doi": "10.2190/ec.48.4.c",
+   "openalex_id": "W2162966020",
+   "score": 4.1,
+   "status": "pool",
+   "title": "The Teacher as Re-Designer of Technology Integrated Activities for an Early Literacy Curriculum",
+   "venue": "Journal of Educational Computing Research",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2013
+  },
+  "doi:10.2307/1166090": {
+   "abstract": "The major purpose of this study was to attempt to understand some of the reasons for the high academic achievement of Chinese and Japanese children compared to American children. The study was conducted with first and fifth graders attending elementary schools in the Minneapolis metropolitan area, Taipei (Taiwan), and Sendai (Japan). 1,440 children (240 first graders and 240 fifth graders in each city) were selected as target subjects in the study. The children were selected from 20 classrooms at each grade in each city and constituted a representative sample of children from these classrooms. In a follow-up study, first graders were studied again when they were in the fifth grade. The children were tested with achievement tests in reading and mathematics constructed specifically for this study, the children and their mothers were interviewed, the children's teachers filled out a questionnaire, and interviews were held with the principals of the schools attended by the children. In the follow-up study, achievement tests were administered, and the children and their mothers were interviewed. Background information about the children's everyday lives revealed much greater attention to academic activities among Chinese and Japanese than among American children. Members of the three cultures differed significantly in terms of parents' interest in their child's academic achievement, involvement of the family in the child's education, standards and expectations of parents concernin",
+   "added_at": "2026-12-30T10:32:45Z",
+   "authors": [
+    "Harold William Stevenson",
+    "Shin-Ying Lee",
+    "Chuansheng Chen",
+    "James W. Stigler",
+    "Chen‐Chin Hsu",
+    "Seiro Kitamura",
+    "Giyoo Hatano"
+   ],
+   "cited_by_count": 693,
+   "doi": "10.2307/1166090",
+   "openalex_id": "W2052199505",
+   "score": 4.9,
+   "status": "pool",
+   "title": "Contexts of Achievement: A Study of American, Chinese, and Japanese Children",
+   "venue": "Monographs of the Society for Research in Child Development",
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 1990
+  },
+  "doi:10.3102/00028312040004807": {
+   "abstract": "Why is technology not used more in schools? Many researchers have tried to solve this persistent puzzle. The authors of this article report on their study of technology uses in 19 schools. They suggest an ecological metaphor, using the example of the introduction of the zebra mussel into the Great Lakes, to integrate and organize sets of factors that affect implementation of computer uses. Their findings suggest that an ecological perspective can provide a powerful analytical framework for understanding technology uses in schools. That perspective points out new directions for research and has significant policy and practical implications for implementing innovations in schools.",
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Yong Zhao",
+    "Kenneth A. Frank"
+   ],
+   "cited_by_count": 1507,
+   "doi": "10.3102/00028312040004807",
+   "openalex_id": "W2168389316",
+   "score": 5.0,
+   "status": "pool",
+   "title": "Factors Affecting Technology Uses in Schools: An Ecological Perspective",
+   "venue": "American Educational Research Journal",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2003
+  },
+  "doi:10.3102/0013189x029002004": {
+   "abstract": "Use of tests and assessments as key elements in five waves of educational reform during the past 50 years are reviewed. These waves include the role of tests in tracking and selection emphasized in the 1950s, the use of tests for program accountability in the 1960s, minimum competency testing programs of the 1970s, school and district accountability of the 1980s, and the standards-based accountability systems of the 1990s. Questions regarding the impact, validity, and generalizability of reported gains, and the credibility of results in high-stakes accountability uses are discussed. Emphasis is given to three issues regarding currently popular accountability systems. These are (a) the role of content standards, (b) the dual goals of high performance standards and common standards for all students, and (c) the validity of accountability models. Some suggestions for dealing with the most severe limitations of accountability are provided.",
+   "added_at": "2026-12-30T10:32:45Z",
+   "authors": [
+    "Robert L. Linn"
+   ],
+   "cited_by_count": 1219,
+   "doi": "10.3102/0013189x029002004",
+   "openalex_id": "W2158137369",
+   "score": 5.0,
+   "status": "pool",
+   "title": "Assessments and Accountability",
+   "venue": "Educational Researcher",
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2000
+  },
+  "doi:10.3102/0013189x031005003": {
+   "abstract": "To improve classroom teaching in a steady, lasting way, the teaching profession needs a knowledge base that grows and improves. In spite of the continuing efforts of researchers, archived research knowledge has had little effect on the improvement of practice in the average classroom. We explore the possibility of building a useful knowledge base for teaching by beginning with practitioners’ knowledge. We outline key features of this knowledge and identify the requirements for this knowledge to be transformed into a professional knowledge base for teaching. By reviewing educational history, we offer an incomplete explanation for why the United States has no countrywide system that meets these requirements. We conclude by wondering if U.S. researchers and teachers can make different choices in the future to enable a system for building and sustaining a professional knowledge base for teaching.",
+   "added_at": "2026-12-30T10:32:45Z",
+   "authors": [
+    "James Hiebert",
+    "Ronald G. Gallimore",
+    "James W. Stigler"
+   ],
+   "cited_by_count": 1557,
+   "doi": "10.3102/0013189x031005003",
+   "openalex_id": "W1975373128",
+   "score": 5.0,
+   "status": "pool",
+   "title": "A Knowledge Base for the Teaching Profession: What Would It Look Like and How Can We Get One?",
+   "venue": "Educational Researcher",
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2002
+  },
+  "doi:10.3102/0013189x031008004": {
+   "abstract": "The No Child Left Behind Act of 2001 requires federal grantees to use their funds on evidence-based strategies. The law includes definitions of research quality, which are also featured prominently in the administration’s strategic plan and in draft language for the re-authorization of the U.S. Office of Educational Research and Improvement. These initiatives pose a rare opportunity and formidable challenge to the field: What are the most effective means of stimulating more and better scientific educational research? In this article, which draws on a recently released National Research Council report, the authors argue that the primary emphasis should be on nurturing and reinforcing a scientific culture of educational research. Although the article focuses on scientific research as an important form of educational scholarship, the call for building a stronger sense of research community applies broadly. Specifically, the authors argue that the development of a scientific culture rests with individual researchers, supported by leadership in their professional associations and a federal educational research agency.",
+   "added_at": "2026-12-30T10:32:45Z",
+   "authors": [
+    "Michael J. Feuer",
+    "Lisa Towne",
+    "Richard J. Shavelson"
+   ],
+   "cited_by_count": 643,
+   "doi": "10.3102/0013189x031008004",
+   "openalex_id": "W4235369134",
+   "score": 4.9,
+   "status": "pool",
+   "title": "Scientific Culture and Educational Research",
+   "venue": "Educational Researcher",
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2002
+  },
+  "doi:10.3102/0013189x032001003": {
+   "abstract": "Inspired by the seminal work of Ann Brown, Allan Collins, Roy Pea, and Jan Hawkins, a growing number of researchers have begun to adopt the metaphors and methods of the design and engineering fields. This special issue highlights the work of some of these active researchers and provides a number of commentaries on it.",
+   "added_at": "2026-12-30T10:32:45Z",
+   "authors": [
+    "Anthony E. Kelly"
+   ],
+   "cited_by_count": 520,
+   "doi": "10.3102/0013189x032001003",
+   "openalex_id": "W2168762106",
+   "score": 4.8,
+   "status": "pool",
+   "title": "Theme Issue: The Role of Design in Educational Research",
+   "venue": "Educational Researcher",
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2003
+  },
+  "doi:10.3102/0013189x032001005": {
+   "abstract": "The authors argue that design-based research, which blends empirical educational research with the theory-driven design of learning environments, is an important methodology for understanding how, when, and why educational innovations work in practice. Design-based researchers’ innovations embody specific theoretical claims about teaching and learning, and help us understand the relationships among educational theory, designed artifact, and practice. Design is central in efforts to foster learning, create usable knowledge, and advance theories of learning and teaching in complex settings. Design-based research also may contribute to the growth of human capacity for subsequent educational reform.",
+   "added_at": "2026-12-30T10:32:45Z",
+   "cited_by_count": 5365,
+   "doi": "10.3102/0013189x032001005",
+   "openalex_id": "W4247545751",
+   "score": 5.0,
+   "status": "pool",
+   "title": "Design-Based Research: An Emerging Paradigm for Educational Inquiry",
+   "venue": "Educational Researcher",
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2003
+  },
+  "doi:10.3102/0013189x032001009": {
+   "abstract": "In this article, the authors first indicate the range of purposes and the variety of settings in which design experiments have been conducted and then delineate five crosscutting features that collectively differentiate design experiments from other methodologies. Design experiments have both a pragmatic bent—“engineering” particular forms of learning—and a theoretical orientation—developing domain-specific theories by systematically studying those forms of learning and the means of supporting them. The authors clarify what is involved in preparing for and carrying out a design experiment, and in conducting a retrospective analysis of the extensive, longitudinal data sets generated during an experiment. Logistical issues, issues of measure, the importance of working through the data systematically, and the need to be explicit about the criteria for making inferences are discussed.",
+   "added_at": "2026-12-30T10:32:45Z",
+   "authors": [
+    "Paul Cobb",
+    "Jere Confrey",
+    "Andrea A. diSessa",
+    "Richard Lehrer",
+    "Leona Schauble"
+   ],
+   "cited_by_count": 5428,
+   "doi": "10.3102/0013189x032001009",
+   "openalex_id": "W2131601454",
+   "score": 5.0,
+   "status": "pool",
+   "title": "Design Experiments in Educational Research",
+   "venue": "Educational Researcher",
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2003
+  },
+  "doi:10.3102/0013189x032001021": {
+   "abstract": "In this article, a general model is proposed for design research in education that grows out of the author’s research and work in related design fields. The model emphasizes the stage sensitivity of (a) research questions, (b) data and methods, and (c) the need for researchers to design artifacts, processes, and analyses at earlier stages in their research that can then be profitably used (perhaps by different researchers) in later stages.",
+   "added_at": "2026-12-30T10:32:45Z",
+   "authors": [
+    "Brenda Bannan‐Ritland"
+   ],
+   "cited_by_count": 633,
+   "doi": "10.3102/0013189x032001021",
+   "openalex_id": "W2107114649",
+   "score": 4.9,
+   "status": "pool",
+   "title": "The Role of Design in Research: The Integrative Learning Design Framework",
+   "venue": "Educational Researcher",
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2003
+  },
+  "doi:10.3102/0013189x032001025": {
+   "abstract": "The authors argue that design studies, like all scientific work, must comport with guiding scientific principles and provide adequate warrants for their knowledge claims. The issue is whether their knowledge claims can be warranted. By their very nature, design studies are complex, multivariate, multilevel, and interventionist, making warrants particularly difficult to establish. Moreover, many of these studies, intended or not, rely on narrative accounts to communicate and justify their findings. Although narratives often purport to be true, there is nothing in narrative form that guarantees veracity. The authors provide a framework that links design-study research questions as they evolve over time with corresponding research methods. In this way, an integration can be seen of research methods focused on discovery with methods focused on validation of claims.",
+   "added_at": "2026-12-30T10:32:45Z",
+   "authors": [
+    "Richard J. Shavelson",
+    "Denis C. Phillips",
+    "Lisa Towne",
+    "Michael J. Feuer"
+   ],
+   "cited_by_count": 668,
+   "doi": "10.3102/0013189x032001025",
+   "openalex_id": "W2162951660",
+   "score": 4.9,
+   "status": "pool",
+   "title": "On the Science of Education Design Studies",
+   "venue": "Educational Researcher",
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2003
+  },
+  "doi:10.3102/0013189x032006013": {
+   "abstract": "In this article, we describe an analytic approach for situating teachers’ instructional practices within the institutional settings of the schools and school districts in which they work. In doing so, we draw on an ongoing collaboration with a group of teachers in an urban school district to illustrate both the approach and its usefulness in guiding the development of analyses that feedback to inform such collaborations. The approach involves delineating communities of practice within a school or district and analyzing three types of interconnections between them that are based on boundary encounters, brokers, and boundary objects.",
+   "added_at": "2026-12-30T10:32:45Z",
+   "authors": [
+    "Paul Cobb",
+    "Kay McClain",
+    "Teruni de Silva Lamberg",
+    "Chrystal Dean"
+   ],
+   "cited_by_count": 464,
+   "doi": "10.3102/0013189x032006013",
+   "openalex_id": "W2165196196",
+   "score": 4.8,
+   "status": "pool",
+   "title": "Situating Teachers’ Instructional Practices in the Institutional Setting of the School and District",
+   "venue": "Educational Researcher",
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2003
+  },
+  "doi:10.3102/0013189x032009003": {
+   "abstract": "Educational research is not very influential, useful, or well funded. This article explores why and suggests ways that the situation could be improved. Our focus is on the processes that link the development of good ideas and insights, the development of tools and structures for implementation, and the enabling of robust implementation in realistic practice. We suggest that educational research and development should be restructured so as to be more useful to practitioners and to policymakers, allowing the latter to make better-informed, less-speculative decisions that will improve practice more reliably.",
+   "added_at": "2026-12-30T10:32:45Z",
+   "authors": [
+    "Hugh Burkhardt",
+    "Alan H. Schoenfeld"
+   ],
+   "cited_by_count": 776,
+   "doi": "10.3102/0013189x032009003",
+   "openalex_id": "W2050719120",
+   "score": 4.9,
+   "status": "pool",
+   "title": "Improving Educational Research:Toward a More Useful, More Influential, and Better-Funded Enterprise",
+   "venue": "Educational Researcher",
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2003
+  },
+  "doi:10.3102/0013189x035003003": {
+   "abstract": "Lesson study, a Japanese form of professional development that centers on collaborative study of live classroom lessons, has spread rapidly in the United States since 1999. Drawing on examples of Japanese and U.S. lesson study, we propose that three types of research are needed if lesson study is to avoid the fate of so many other once-promising reforms that were discarded before being fully understood or well implemented. The proposed research includes development of a descriptive knowledge base; explication of the innovation’s mechanism; and iterative cycles of improvement research. We identify six changes in the structure and norms of educational research that would enhance the field’s capacity to study emerging innovations such as lesson study. These changes include rethinking the routes from educational research to educational improvement and recognizing a “local proof route”; building research methods and norms that will better enable us to learn from innovation practitioners; and increasing our capacity to learn across cultural boundaries.",
+   "added_at": "2026-12-30T10:32:40Z",
+   "authors": [
+    "Lewis Catherine",
+    "Perry Rebecca",
+    "Murata Aki"
+   ],
+   "cited_by_count": 1325,
+   "doi": "10.3102/0013189x035003003",
+   "note_hash": "bb422a02977029f36ade72d276ee6041828ccf19",
+   "oa_checked": true,
+   "oa_refs": [
+    "W107967370",
+    "W131708948",
+    "W163444420",
+    "W656624179",
+    "W1486731211",
+    "W1906057136",
+    "W1975373128",
+    "W2012098241",
+    "W2015564179",
+    "W2028421054",
+    "W2038377836",
+    "W2043237015",
+    "W2050719120",
+    "W2052199505",
+    "W2053509885",
+    "W2069205054",
+    "W2077984624",
+    "W2104279103",
+    "W2106330093",
+    "W2107114649",
+    "W2119158305",
+    "W2131601454",
+    "W2137520444",
+    "W2158137369",
+    "W2162951660",
+    "W2165196196",
+    "W2168762106",
+    "W2992656178",
+    "W4235369134",
+    "W4241442925",
+    "W4242039936",
+    "W4247545751",
+    "W4252560992",
+    "W4300792831",
+    "W4388250340",
+    "W6981712990"
+   ],
+   "openalex_id": "W2170749343",
+   "refs_count": 35,
+   "refs_fetched": true,
+   "status": "seed",
+   "title": "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study",
+   "venue": "Educational Researcher",
+   "work_type": "article",
+   "year": 2006,
+   "zotero_key": "M2M7PVQU"
+  },
+  "doi:10.3102/0034654312457429": {
+   "abstract": "Design thinking is generally defined as an analytic and creative process that engages a person in opportunities to experiment, create and prototype models, gather feedback, and redesign. Several characteristics (e.g., visualization, creativity) that a good design thinker should possess have been identified from the literature. The primary purpose of this article is to summarize and synthesize the research on design thinking to (a) better understand its characteristics and processes, as well as the differences between novice and expert design thinkers, and (b) apply the findings from the literature regarding the application of design thinking to our educational system. The authors’ overarching goal is to identify the features and characteristics of design thinking and discuss its importance in promoting students’ problem-solving skills in the 21st century.",
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Rim Razzouk",
+    "Valerie J. Shute"
+   ],
+   "cited_by_count": 2517,
+   "doi": "10.3102/0034654312457429",
+   "openalex_id": "W2116470496",
+   "score": 5.0,
+   "status": "pool",
+   "title": "What Is Design Thinking and Why Is It Important?",
+   "venue": "Review of Educational Research",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2012
+  },
+  "doi:10.3102/01623737012003311": {
+   "abstract": "This essay probes the relationship between instructional policy and teaching practice. In the mid 1980s, California State officials launched an ambitious effort to revise mathematics teaching and learning. The aim was to replace mechanical memorization with mathematical understanding. This essay considers one teacher’s response to the new policy. She sees herself as a success for the policy: she believes that she has revolutionized her mathematics teaching. But observation of her classroom reveals that the innovations in her teaching have been filtered through a very traditional approach to instruction. The result is a remarkable melange of novel and traditional material. Policy has affected practice in this case, but practice has had an even greater effect on policy.",
+   "added_at": "2026-12-30T10:32:45Z",
+   "authors": [
+    "David K. Cohen"
+   ],
+   "cited_by_count": 1031,
+   "doi": "10.3102/01623737012003311",
+   "openalex_id": "W2119158305",
+   "score": 5.0,
+   "status": "pool",
+   "title": "A Revolution in One Classroom: The Case of Mrs. Oublier",
+   "venue": "Educational Evaluation and Policy Analysis",
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 1990
+  },
+  "doi:10.4324/9780203847527": {
+   "abstract": "This book provides a comprehensive, up-to-date look at problem solving research and practice over the last fifteen years. The first chapter describes differences in types of problems, individual differences among problem-solvers, as well as the domain and context within which a problem is being solved. Part one describes six kinds of problems and the methods required to solve them. Part two goes beyond traditional discussions of case design and introduces six different purposes or functions of cases, the building blocks of problem-solving learning environments. It also describes methods for constructing cases to support problem solving. Part three introduces a number of cognitive skills required for studying cases and solving problems. Finally, Part four describes several methods for assessing problem solving. Key features includes: Teaching Focus – The book is not merely a review of research. It also provides specific research-based advice on how to design problem-solving learning environments. Illustrative Cases – A rich array of cases illustrates how to build problem-solving learning environments. Part two introduces six different functions of cases and also describes the parameters of a case. Chapter Integration – Key theories and concepts are addressed across chapters and links to other chapters are made explicit. The idea is to show how different kinds of problems, cases, skills, and assessments are integrated. Author expertise – A prolific researcher and writer, the au",
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "David H. Jonassen"
+   ],
+   "cited_by_count": 410,
+   "doi": "10.4324/9780203847527",
+   "openalex_id": "W4234043690",
+   "score": 4.7,
+   "status": "pool",
+   "title": "Learning to Solve Problems",
+   "venue": "Routledge eBooks",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "book",
+   "year": 2010
+  },
+  "doi:10.4324/9780203986561": {
+   "added_at": "2026-12-30T10:32:45Z",
+   "authors": [
+    "Michael J. Fullan"
+   ],
+   "cited_by_count": 2332,
+   "doi": "10.4324/9780203986561",
+   "openalex_id": "W4300792831",
+   "score": 5.0,
+   "status": "pool",
+   "title": "The New Meaning of Educational Change",
+   "venue": "Routledge eBooks",
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": []
+   },
+   "work_type": "book",
+   "year": 2001
+  },
+  "doi:10.4324/9781410605917": {
+   "abstract": "Linn and Hsi show how computers, teachers, and peers can serve as learning partners--helping students build on their ideas and become lifelong science learners. They invite everyone interested in improving science education to build on their experiences, share insights on the Internet, and create instruction. Computers, Teachers, Peers: * offers case studies to bring the ideas of students learning science to life. *Join Sasha, Chris, Pat, and Lee as they try to make sense of experiments using computers to display data in real time;* * provides principles to help teachers improve their instruction, use technology better, and inspire more students to love science. *Find out how to use visualization tools, online discussion, and more to make science relevant;* * gives researchers and instructional designers a model for effective research and curriculum design. *Linn and Hsi report that the partnership approach to research resulted in a 400% increase in student understanding of science;* * helps schools develop technology plans that continuously improve science instruction. *Find out how schools can design better ways to use technology for learning;* * describes a partnership inquiry process where science teachers, science education researchers, discipline specialists, and technologists consider each others' perspectives and jointly design instruction. *Boys and girls are equally successful in the resulting science courses;* and * features practical tools for learning and instruc",
+   "added_at": "2026-12-30T10:32:45Z",
+   "authors": [
+    "Marcia C. Linn",
+    "Sherry Hsi"
+   ],
+   "cited_by_count": 366,
+   "doi": "10.4324/9781410605917",
+   "openalex_id": "W4252560992",
+   "pushed_at": "2026-12-30T10:32:46Z",
+   "score": 6.7,
+   "status": "candidate",
+   "title": "Computers, Teachers, Peers",
+   "venue": "Routledge eBooks",
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": [
+     "instructional design"
+    ]
+   },
+   "work_type": "book",
+   "year": 2000,
+   "zotero_key": "WAINFAMX"
+  },
+  "doi:10.6018/red.412171": {
+   "abstract": "Authentic learning is a pedagogical approach that situates students in real-world settings. Authentic learning experiences in online environments allow learners to solve real-world problems when they immerse in real-world settings. It thereby requires instructional designers to make contextualized design decisions to enhance students’ online authentic learning experiences. The purpose of this paper is to provide instructional designers with a conceptual framework to help guide their instructional design decisions for authentic learning experiences in online environments. We purport that these design decisions should be guided by three constructs: authentic learning, decision-making, and contextual analysis. We also provide recommendations for future research on decision-making practices and processes in instructional design contexts.",
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Jill Erin Stefaniak",
+    "Meimei Xu"
+   ],
+   "cited_by_count": 20,
+   "doi": "10.6018/red.412171",
+   "openalex_id": "W3091989843",
+   "score": 5.9,
+   "status": "pool",
+   "title": "Leveraging dynamic decision-making and environmental analysis to support authentic learning experiences in digital environments",
+   "venue": "Revista de Educación a Distancia (RED)",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": [
+     "instructional design"
+    ]
+   },
+   "work_type": "article",
+   "year": 2020
+  },
+  "doi:10.61468/jofdl.v21i2.311": {
+   "abstract": "Educational design is an area of growing significance in tertiary education. However, the career pathway to educational design is varied. Because few specific qualifications are available, educational designers (EDs) tend to take up their roles with little experience or indepth knowledge. The purpose of this study is to investigate one new ED’s development from new-to-role to experienced practitioner, in order to identify what new EDs might expect as they develop. In the early stages of her role Nicky Meuleman, ED at the Open Polytechnic of New Zealand, captured significant encounters and recorded ongoing reflection. This paper summarises and discusses the key themes from those reflections, providing insight into one ED’s journey from beginner to proficient practitioner.",
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Mark Nichols",
+    "Nicky Meuleman"
+   ],
+   "cited_by_count": 8,
+   "doi": "10.61468/jofdl.v21i2.311",
+   "openalex_id": "W2774119033",
+   "score": 3.6,
+   "status": "pool",
+   "title": "Reflections of a new educational designer",
+   "venue": "Journal of Open, Flexible and Distance Learning",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2017
+  },
+  "oa:W107967370": {
+   "added_at": "2026-12-30T10:32:45Z",
+   "authors": [
+    "Patsy Wang-Iverson",
+    "Makoto Yoshida"
+   ],
+   "cited_by_count": 110,
+   "openalex_id": "W107967370",
+   "pushed_at": "2026-12-30T10:32:46Z",
+   "score": 6.4,
+   "status": "candidate",
+   "title": "Building our understanding of lesson study",
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": [
+     "lesson study"
+    ]
+   },
+   "work_type": "book",
+   "year": 2005,
+   "zotero_key": "MEKCGSK7"
+  },
+  "oa:W1486731211": {
+   "added_at": "2026-12-30T10:32:45Z",
+   "authors": [
+    "Catherine Lewis"
+   ],
+   "cited_by_count": 1032,
+   "openalex_id": "W1486731211",
+   "pushed_at": "2026-12-30T10:32:46Z",
+   "score": 7.0,
+   "status": "candidate",
+   "title": "Lesson study : a handbook of teacher-led instructional change",
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": [
+     "lesson study"
+    ]
+   },
+   "work_type": "book",
+   "year": 2002,
+   "zotero_key": "7RNTHH5Z"
+  },
+  "oa:W163444420": {
+   "abstract": "Describes the use research lesson-study groups for teacher professional development in Japan, including activities associated with these groups, where they are held, what they do and do not do, and how U.S. teachers can emulate research lesson study.",
+   "added_at": "2026-12-30T10:32:45Z",
+   "authors": [
+    "Tad Watanabe"
+   ],
+   "cited_by_count": 151,
+   "openalex_id": "W163444420",
+   "pushed_at": "2026-12-30T10:32:46Z",
+   "score": 6.5,
+   "status": "candidate",
+   "title": "Learning from Japanese Lesson Study.",
+   "venue": "Educational leadership",
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": [
+     "lesson study"
+    ]
+   },
+   "work_type": "article",
+   "year": 2002,
+   "zotero_key": "SSGCEW5F"
+  },
+  "oa:W21191411": {
+   "abstract": "Design, including instructional design, is one of most complex and ill-structured kinds of problem solving. Historically, instructional design has been conceptualized as a linear set of phases (e.g., analysis, design, development, implementation, evaluation) that a designer progresses through. Silber (2007) has provided an alternative perspective on the instructional design process. He argues that instructional design, as it is practiced by experts, is moderately structured and heuristic, not procedural, comprised of thinking processes and guided by accepted principles. In this article, the author argues that design is ill-structured, and the primary thinking process that all designers (including experts and non-experts) employ is decision making that occurs in cycles. Decisions are driven less by accepted principles than they are by constraint satisfaction and beliefs, some of which are culturally accepted and others that are context specific. Unlike Silber, the author does not propose this process as a model of instructional design. Rather, he describes how design problems are typically solved and the implications of that process for designers and design education.",
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "David H. Jonassen"
+   ],
+   "cited_by_count": 166,
+   "openalex_id": "W21191411",
+   "pushed_at": "2026-12-30T10:32:46Z",
+   "score": 6.5,
+   "status": "candidate",
+   "title": "Instructional design as design problem solving: An iterative process",
+   "venue": "Educational Technology archive",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": [
+     "instructional design"
+    ]
+   },
+   "work_type": "article",
+   "year": 2008,
+   "zotero_key": "HSA5D4XP"
+  },
+  "oa:W2992303006": {
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "David H. Jonassen"
+   ],
+   "cited_by_count": 146,
+   "openalex_id": "W2992303006",
+   "score": 4.4,
+   "status": "pool",
+   "title": "Learning as Activity.",
+   "venue": "Educational Technology archive",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2002
+  },
+  "oa:W2992656178": {
+   "abstract": "Lesson study requires teachers to discuss the essential concepts that the students need to learn, compare the concepts with curriculums and consider the present knowledge of students. The various examples and experiences of teachers performing lesson study are presented.",
+   "added_at": "2026-12-30T10:32:45Z",
+   "authors": [
+    "Catherine Lewis",
+    "Rebecca Perry",
+    "Jacqueline Hurd"
+   ],
+   "cited_by_count": 355,
+   "openalex_id": "W2992656178",
+   "pushed_at": "2026-12-30T10:32:46Z",
+   "score": 6.7,
+   "status": "candidate",
+   "title": "A Deeper Look at Lesson Study",
+   "venue": "Educational leadership",
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": [
+     "lesson study"
+    ]
+   },
+   "work_type": "article",
+   "year": 2004,
+   "zotero_key": "ICEAA5FI"
+  },
+  "oa:W3047986512": {
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Elizabeth Boling"
+   ],
+   "cited_by_count": 18,
+   "openalex_id": "W3047986512",
+   "score": 3.9,
+   "status": "pool",
+   "title": "The Nature and Use of Precedent in Designing",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2021
+  },
+  "oa:W339769029": {
+   "abstract": "This study compared the abilities of inservice and preservice teachers to demonstrate an understanding of technology integration and to apply such knowledge to instructional decision-making. Using a set of online content-specific multimedia scenarios to resolve complex problems of teaching with technology in a simulated school environment, inservice teachers outperformed preservice teachers on criteria measuring practical and pedagogical content knowledge about technology integration; however, preservice and inservice teachers scored similarly in their ability to make an instructional decision about technology. In addition, both preservice and inservice teachers demonstrated a lack of weighing competing options in the case and a lack of orientation toward reflective and adjustable practices. Overall, inservice teachers demonstrated consideration of a broader range of classroom- and school-level factors in making a technology integration decision. Understanding, capturing, and measuring these differences is essential to advance theory on the dimensions of technological pedagogical content knowledge, and how it develops in different teacher sub-groups to advance the work of teacher educators concerned with designing courses about technology integration appropriate to learners' needs. (Contains 4 tables.)",
+   "added_at": "2026-12-30T10:32:42Z",
+   "authors": [
+    "Christine M. Greenhow",
+    "Sara L. Dexter",
+    "Joan E. Hughes"
+   ],
+   "cited_by_count": 37,
+   "openalex_id": "W339769029",
+   "score": 4.1,
+   "status": "pool",
+   "title": "Teacher Knowledge about Technology Integration: An Examination of Inservice and Preservice Teachers' Instructional Decision-Making",
+   "venue": "Science education international",
+   "why": {
+    "cited_by": [
+     "Pre-Service Teachers’ Instructional Design Decision-Making for Technology Integration"
+    ],
+    "keywords": []
+   },
+   "work_type": "article",
+   "year": 2008
+  },
+  "oa:W656624179": {
+   "added_at": "2026-12-30T10:32:45Z",
+   "authors": [
+    "Makoto Yoshida"
+   ],
+   "cited_by_count": 269,
+   "openalex_id": "W656624179",
+   "pushed_at": "2026-12-30T10:32:46Z",
+   "score": 6.6,
+   "status": "candidate",
+   "title": "Lesson study : a case study of a Japanese approach to improving instruction through school-based teacher development",
+   "why": {
+    "cited_by": [
+     "How Should Research Contribute to Instructional Improvement? The Case of Lesson Study"
+    ],
+    "keywords": [
+     "lesson study"
+    ]
+   },
+   "work_type": "dissertation",
+   "year": 1999,
+   "zotero_key": "53DMJPGW"
+  }
+ }
+}
