@@ -96,12 +96,12 @@ class Zotero:
         resp.raise_for_status()
         return True
 
-    def upsert_note(self, parent_key, html):
-        """このシステムが書いた子ノートを更新する(なければ作る)。"""
+    def upsert_note(self, parent_key, html, tag=NOTE_TAG):
+        """このシステムが書いた子ノートを更新する(なければ作る)。マップごとにタグで見分ける。"""
         children = self._get_all(f"/items/{parent_key}/children")
         for c in children:
             d = c["data"]
-            if d.get("itemType") == "note" and any(t.get("tag") == NOTE_TAG for t in d.get("tags", [])):
+            if d.get("itemType") == "note" and any(t.get("tag") == tag for t in d.get("tags", [])):
                 if d.get("note") == html:
                     return False
                 resp = self.http.request("PATCH", f"{self.prefix}/items/{c['key']}", json={"note": html},
@@ -109,7 +109,7 @@ class Zotero:
                 resp.raise_for_status()
                 return True
         self.create_items([{"itemType": "note", "parentItem": parent_key, "note": html,
-                            "tags": [{"tag": NOTE_TAG}]}])
+                            "tags": [{"tag": tag}]}])
         return True
 
 

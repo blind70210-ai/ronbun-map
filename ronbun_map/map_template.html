@@ -18,7 +18,14 @@
   .toolbar select, .toolbar button { padding:5px 8px; border:1px solid var(--line); border-radius:6px; background:#fff; font-size:13px; }
   .sw { display:inline-block; width:18px; height:4px; border-radius:2px; }
   main { display:flex; height:calc(100vh - 96px); }
-  #cy { flex:1; min-width:0; }
+  .cywrap { flex:1; min-width:0; position:relative; }
+  #cy { position:absolute; inset:0; }
+  .zoom { position:absolute; right:12px; bottom:12px; display:flex; flex-direction:column; gap:6px; z-index:5; }
+  .zoom button { width:44px; height:40px; border:1px solid var(--line); border-radius:8px; background:#fff;
+    font-size:18px; cursor:pointer; box-shadow:0 1px 3px rgba(0,0,0,.12); }
+  .zoom button#zfit { font-size:12px; }
+  .zoom button:hover { background:var(--bg); }
+  #mapSwitch { padding:5px 8px; border:1px solid var(--line); border-radius:6px; font-size:14px; max-width:60vw; }
   aside { width:380px; border-left:1px solid var(--line); overflow:auto; padding:14px 16px; font-size:14px; line-height:1.6; }
   aside h2 { font-size:16px; margin:0 0 6px; line-height:1.4; }
   aside .meta { color:var(--muted); font-size:13px; }
@@ -32,7 +39,7 @@
   .hint { color:var(--muted); }
   @media (max-width: 800px) {
     main { flex-direction:column; height:auto; }
-    #cy { height:65vh; flex:none; }
+    .cywrap { height:65vh; flex:none; }
     aside { width:auto; border-left:none; border-top:1px solid var(--line); }
   }
 </style>
@@ -40,6 +47,7 @@
 <body>
 <header>
   <h1 id="title"></h1>
+  <select id="mapSwitch" aria-label="マップの切り替え" hidden></select>
   <span class="stats" id="stats"></span>
 </header>
 <div class="toolbar">
@@ -52,7 +60,14 @@
   <span id="labelFilters"></span>
 </div>
 <main>
-  <div id="cy" role="img" aria-label="論文どうしの引用関係の地図"></div>
+  <div class="cywrap">
+    <div id="cy" role="img" aria-label="論文どうしの引用関係の地図"></div>
+    <div class="zoom" role="group" aria-label="拡大・縮小">
+      <button type="button" id="zin" title="拡大(+キー)">＋</button>
+      <button type="button" id="zout" title="縮小(-キー)">－</button>
+      <button type="button" id="zfit" title="全体を表示(0キー)">全体</button>
+    </div>
+  </div>
   <aside id="panel"><p class="hint">論文(丸)や関係(線)を押すと、ここに詳しい内容が出ます。<br>線は「引用する論文 → 引用される論文」の向きです。</p></aside>
 </main>
 <script type="application/json" id="data">__DATA__</script>
@@ -89,7 +104,9 @@ DATA.edges.forEach(e=>elements.push({group:'edges', data:{
 const cy = cytoscape({
   container: document.getElementById('cy'),
   elements,
-  wheelSensitivity: 0.3,
+  minZoom: 0.05,
+  maxZoom: 4,
+  wheelSensitivity: 1.5,   // マウスホイールでの拡大・縮小の速さ(以前は0.3)
   style: [
     {selector:'node', style:{
       'width':'data(size)','height':'data(size)','label':'data(label)',
@@ -105,6 +122,35 @@ const cy = cytoscape({
     {selector:'.hit', style:{'border-width':4,'border-color':'#d4a72c','border-style':'solid'}},
     {selector:':selected', style:{'overlay-color':'#d4a72c','overlay-opacity':0.25,'overlay-padding':6}}
   ]
+});
+
+// マップの切り替え(マップが2つ以上あるとき)
+const sw = document.getElementById('mapSwitch');
+if ((DATA.maps||[]).length > 1) {
+  DATA.maps.forEach(m=>{
+    const o = document.createElement('option');
+    o.value = '../' + m.id + '/'; o.textContent = m.title; o.selected = (m.id === DATA.id);
+    sw.appendChild(o);
+  });
+  sw.hidden = false;
+  document.getElementById('title').hidden = true;
+  sw.addEventListener('change', ()=>{ location.href = sw.value; });
+}
+
+// 拡大・縮小のボタンとキー操作
+function zoomBy(f){
+  const w = cy.width(), h = cy.height();
+  cy.animate({zoom:{level: Math.min(cy.maxZoom(), Math.max(cy.minZoom(), cy.zoom()*f)),
+                    renderedPosition:{x:w/2, y:h/2}}}, {duration:150});
+}
+document.getElementById('zin').addEventListener('click', ()=>zoomBy(1.5));
+document.getElementById('zout').addEventListener('click', ()=>zoomBy(1/1.5));
+document.getElementById('zfit').addEventListener('click', ()=>cy.animate({fit:{eles:cy.elements(':visible'), padding:30}}, {duration:200}));
+document.addEventListener('keydown', ev=>{
+  if (ev.target.closest('input,select,textarea')) return;
+  if (ev.key==='+' || ev.key===';' || ev.key==='=') zoomBy(1.5);
+  else if (ev.key==='-') zoomBy(1/1.5);
+  else if (ev.key==='0') cy.fit(cy.elements(':visible'), 30);
 });
 
 // 関係の種類ごとの表示切り替え

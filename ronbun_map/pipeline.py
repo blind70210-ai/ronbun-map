@@ -14,6 +14,10 @@ def _year(date):
     return int(m.group(0)) if m else None
 
 
+def _is_cjk(s):
+    return any(ord(ch) >= 0x2E80 for ch in s or "")
+
+
 def zotero_item_to_paper(item):
     d = item["data"]
     authors = []
@@ -21,7 +25,9 @@ def zotero_item_to_paper(item):
         if c.get("name"):
             authors.append(c["name"])
         elif c.get("lastName"):
-            authors.append(f"{c.get('lastName', '')} {c.get('firstName', '')}".strip())
+            last, first = c.get("lastName", ""), c.get("firstName", "")
+            # 日本語などは「姓 名」、英語などは「名 姓」の順にそろえる
+            authors.append(f"{last} {first}".strip() if _is_cjk(last) else f"{first} {last}".strip())
     return {
         "title": d.get("title"),
         "year": _year(d.get("date")),
@@ -39,6 +45,7 @@ class Pipeline:
         self.zotero, self.oa, self.s2, self.gemini = zotero, openalex, s2, gemini
         self.log = log
         self.dry_run = False
+        self.note_tag = cfg["zotero"].get("note_tag", "論文マップ:自動")
         self.report = {"new_candidates": [], "accepted": [], "rejected": [], "no_refs": [],
                        "judged": 0, "relate_note": "", "errors": []}
 
@@ -172,7 +179,7 @@ class Pipeline:
             self.report["new_candidates"].append(f"{p['title']}(点数 {p['score']})")
             why = "".join(f"<li>{html.escape(t)}</li>" for t in p["why"]["cited_by"])
             kw = "、".join(p["why"]["keywords"]) or "なし"
-            notes.append({"itemType": "note", "parentItem": key, "tags": [{"tag": "論文マップ:自動"}],
+            notes.append({"itemType": "note", "parentItem": key, "tags": [{"tag": self.note_tag}],
                           "note": f"<h2>論文マップ:候補になった理由</h2><p>点数 {p['score']}</p>"
                                   f"<p>この論文を参考文献に挙げている種・採用論文:</p><ul>{why}</ul>"
                                   f"<p>一致したキーワード:{html.escape(kw)}</p>"
@@ -245,7 +252,7 @@ class Pipeline:
                 li.append(f"<li><b>{lab}</b>{tag}:{html.escape(other.get('title', ''))}"
                           f"({other.get('year') or ''}){reason}</li>")
             return "<ul>" + "".join(li) + "</ul>"
-        return ("<h2>論文マップ:関係(自動更新)</h2>"
+        return (f"<h2>{html.escape(self.cfg['map']['title'])}:関係(自動更新)</h2>"
                 "<h3>この論文が引用している論文</h3>" + rows(out_rows) +
                 "<h3>この論文を引用している論文</h3>" + rows(in_rows))
 
@@ -270,7 +277,7 @@ class Pipeline:
             try:
                 if related:
                     self.zotero.add_relations(p["zotero_key"], sorted(related))
-                self.zotero.upsert_note(p["zotero_key"], body)
+                self.zotero.upsert_note(p["zotero_key"], body, self.note_tag)
                 p["note_hash"] = digest
                 changed += 1
             except Exception as e:  # noqa: BLE001
