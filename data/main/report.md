@@ -1,22 +1,22 @@
-# 実行レポート(2026-12-30T10:52:13Z)
+# 実行レポート(2026-12-30T12:15:36Z)
 
 ## Zoteroに追加した新しい候補
 
-- An Examination of the Systemic Reach of Instructional Design Models: a Systematic Review(点数 6.3)
-- Altering the Structure and Culture of American Public Schools(点数 6.2)
-- A technological pedagogical content knowledge based instructional design model: a third version implementation study in a technology integration course(点数 6.2)
-- Supporting the development of collaboration and feedback skills in instructional designers(点数 6.2)
-- Investigating peer review as a systemic pedagogy for developing the design knowledge, skills, and dispositions of novice instructional design students(点数 6.2)
-- The influence of multimedia development knowledge and workplace pressures on the design decisions of the instructional designer(点数 6.0)
-- The Perceived Value of Informal, Peer Critique in the Instructional Design Studio(点数 5.9)
-- Leveraging dynamic decision-making and environmental analysis to support authentic learning experiences in digital environments(点数 5.9)
-- Graduate Students Using Concept Mapping to Visualize Instructional Design Processes(点数 5.7)
-- Using thematic analysis in psychology(点数 5.0)
-- Thematic Analysis: Striving to Meet the Trustworthiness Criteria(点数 5.0)
-- The Discovery of Grounded Theory; Strategies for Qualitative Research(点数 5.0)
-- Apprenticeship in Thinking: Cognitive Development in Social Context(点数 5.0)
-- Design Experiments: Theoretical and Methodological Challenges in Creating Complex Interventions in Classroom Settings(点数 5.0)
-- Design Experiments in Educational Research(点数 5.0)
+- Design-Based Research: An Emerging Paradigm for Educational Inquiry(点数 5.0)
+- Design-Based Research: Putting a Stake in the Ground(点数 5.0)
+- Addressing first- and second-order barriers to change: Strategies for technology integration(点数 5.0)
+- Toward a design theory of problem solving(点数 5.0)
+- Observing sociocultural activity on three planes: participatory appropriation, guided participation, and apprenticeship(点数 5.0)
+- What Is Design Thinking and Why Is It Important?(点数 5.0)
+- Design Thinking for Social Innovation(点数 5.0)
+- Naturalistic Decision Making(点数 5.0)
+- The New Meaning of Educational Change(点数 5.0)
+- What Happens When Teachers Design Educational Technology? The Development of Technological Pedagogical Content Knowledge(点数 5.0)
+- Toward a Theory of Teacher Community(点数 5.0)
+- A Knowledge Base for the Teaching Profession: What Would It Look Like and How Can We Get One?(点数 5.0)
+- Factors Affecting Technology Uses in Schools: An Ecological Perspective(点数 5.0)
+- How and what teachers learn: a shifting perspective(点数 5.0)
+- Assessments and Accountability(点数 5.0)
 
 ## 今回「採用」になった論文
 

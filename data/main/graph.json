@@ -3,559 +3,744 @@
   "doi:10.1007/s11528-022-00830-w > doi:10.1002/tl.111": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1002/tl.111"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1007/bf02299597": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1007/bf02299597"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1007/bf02300500": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1007/bf02300500"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1007/bf02818172": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1007/bf02818172"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1007/s10798-016-9371-2": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1007/s10798-016-9371-2"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1007/s11423-011-9230-5": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1007/s11423-011-9230-5"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1007/s11423-014-9334-9": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1007/s11423-014-9334-9"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1007/s11423-014-9335-8": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1007/s11423-014-9335-8"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1007/s11423-015-9369-6": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1007/s11423-015-9369-6"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1007/s11423-015-9421-6": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1007/s11423-015-9421-6"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1007/s11423-016-9469-y": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1007/s11423-016-9469-y"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1007/s11423-017-9544-z": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1007/s11423-017-9544-z"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1007/s11423-018-9596-8": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1007/s11423-018-9596-8"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1007/s11423-019-09687-y": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1007/s11423-019-09687-y"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1007/s11423-020-09735-y": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1007/s11423-020-09735-y"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1007/s11423-021-09964-9": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1007/s11423-021-09964-9"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1007/s11528-016-0078-8": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1007/s11528-016-0078-8"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1007/s11528-018-0302-9": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1007/s11528-018-0302-9"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1007/s11528-018-0368-4": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1007/s11528-018-0368-4"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1007/s11528-020-00539-8": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1007/s11528-020-00539-8"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1007/s12528-018-9170-8": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1007/s12528-018-9170-8"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1016/j.cogpsych.2013.12.004": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1016/j.cogpsych.2013.12.004"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1016/j.compedu.2012.05.014": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1016/j.compedu.2012.05.014"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1016/j.compedu.2013.12.010": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1016/j.compedu.2013.12.010"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1016/j.compedu.2014.11.010": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1016/j.compedu.2014.11.010"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1016/j.compedu.2016.05.009": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1016/j.compedu.2016.05.009"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1016/j.tsc.2017.10.001": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1016/j.tsc.2017.10.001"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1080/10508406.2013.778204": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1080/10508406.2013.778204"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1080/13540600903478433": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1080/13540600903478433"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1080/13540602.2019.1633294": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1080/13540602.2019.1633294"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1080/14759390400200183": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1080/14759390400200183"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1080/1475939x.2011.610931": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1080/1475939x.2011.610931"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1080/15391523.2010.10782551": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1080/15391523.2010.10782551"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1097/00006199-196807000-00014": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1097/00006199-196807000-00014"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1108/ijilt-09-2017-0084": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1108/ijilt-09-2017-0084"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1111/j.1467-8535.2008.00858.x": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1111/j.1467-8535.2008.00858.x"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1177/0735633116637191": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1177/0735633116637191"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1177/1609406917733847": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1177/1609406917733847"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1191/1478088706qp063oa": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1191/1478088706qp063oa"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1207/s15326985ep3904_2": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1207/s15326985ep3904_2"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1207/s15327809jls0202_2": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1207/s15327809jls0202_2"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1518/001872008x288385": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1518/001872008x288385"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.1596/1020-797x_12_1_29": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.1596/1020-797x_12_1_29"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.17763/haer.57.1.j463w79r56455411": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.17763/haer.57.1.j463w79r56455411"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.18848/lrnrbi/b65": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.18848/lrnrbi/b65"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.21606/drs.2012.122": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.21606/drs.2012.122"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.2190/0ew7-01wb-bkhl-qdyv": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.2190/0ew7-01wb-bkhl-qdyv"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.2190/ec.48.4.c": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.2190/ec.48.4.c"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.3102/00028312040004807": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.3102/00028312040004807"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.3102/0034654312457429": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.3102/0034654312457429"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.4324/9780203847527": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.4324/9780203847527"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.6018/red.412171": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.6018/red.412171"
   },
   "doi:10.1007/s11528-022-00830-w > doi:10.61468/jofdl.v21i2.311": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "doi:10.61468/jofdl.v21i2.311"
   },
   "doi:10.1007/s11528-022-00830-w > oa:W21191411": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "oa:W21191411"
   },
   "doi:10.1007/s11528-022-00830-w > oa:W2992303006": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "oa:W2992303006"
   },
   "doi:10.1007/s11528-022-00830-w > oa:W3047986512": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "oa:W3047986512"
   },
   "doi:10.1007/s11528-022-00830-w > oa:W339769029": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.1007/s11528-022-00830-w",
    "target": "oa:W339769029"
   },
   "doi:10.3102/0013189x035003003 > doi:10.1016/s0742-051x(02)00102-6": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.3102/0013189x035003003",
    "target": "doi:10.1016/s0742-051x(02)00102-6"
   },
   "doi:10.3102/0013189x035003003 > doi:10.1017/cbo9781139174299.008": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.3102/0013189x035003003",
    "target": "doi:10.1017/cbo9781139174299.008"
   },
   "doi:10.3102/0013189x035003003 > doi:10.1023/a:1014616908334": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.3102/0013189x035003003",
    "target": "doi:10.1023/a:1014616908334"
   },
   "doi:10.3102/0013189x035003003 > doi:10.1080/0022027032000148298": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.3102/0013189x035003003",
    "target": "doi:10.1080/0022027032000148298"
   },
   "doi:10.3102/0013189x035003003 > doi:10.1080/0268093970120502": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.3102/0013189x035003003",
    "target": "doi:10.1080/0268093970120502"
   },
   "doi:10.3102/0013189x035003003 > doi:10.1093/oso/9780195059731.001.0001": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.3102/0013189x035003003",
    "target": "doi:10.1093/oso/9780195059731.001.0001"
   },
   "doi:10.3102/0013189x035003003 > doi:10.1177/002248702237394": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.3102/0013189x035003003",
    "target": "doi:10.1177/002248702237394"
   },
   "doi:10.3102/0013189x035003003 > doi:10.1177/003172170308400814": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.3102/0013189x035003003",
    "target": "doi:10.1177/003172170308400814"
   },
   "doi:10.3102/0013189x035003003 > doi:10.1177/003172170408500710": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.3102/0013189x035003003",
    "target": "doi:10.1177/003172170408500710"
   },
   "doi:10.3102/0013189x035003003 > doi:10.1177/016146810110300603": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.3102/0013189x035003003",
    "target": "doi:10.1177/016146810110300603"
   },
   "doi:10.3102/0013189x035003003 > doi:10.1207/s1532690xci1802_01": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.3102/0013189x035003003",
    "target": "doi:10.1207/s1532690xci1802_01"
   },
   "doi:10.3102/0013189x035003003 > doi:10.1207/s1532690xci2202_2": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.3102/0013189x035003003",
    "target": "doi:10.1207/s1532690xci2202_2"
   },
   "doi:10.3102/0013189x035003003 > doi:10.1207/s15327809jls1301_1": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.3102/0013189x035003003",
    "target": "doi:10.1207/s15327809jls1301_1"
   },
   "doi:10.3102/0013189x035003003 > doi:10.1207/s15327809jls1301_6": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.3102/0013189x035003003",
    "target": "doi:10.1207/s15327809jls1301_6"
   },
   "doi:10.3102/0013189x035003003 > doi:10.17226/10289": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.3102/0013189x035003003",
    "target": "doi:10.17226/10289"
   },
   "doi:10.3102/0013189x035003003 > doi:10.17226/10622": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.3102/0013189x035003003",
    "target": "doi:10.17226/10622"
   },
   "doi:10.3102/0013189x035003003 > doi:10.2307/1166090": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.3102/0013189x035003003",
    "target": "doi:10.2307/1166090"
   },
   "doi:10.3102/0013189x035003003 > doi:10.3102/0013189x029002004": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.3102/0013189x035003003",
    "target": "doi:10.3102/0013189x029002004"
   },
   "doi:10.3102/0013189x035003003 > doi:10.3102/0013189x031005003": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.3102/0013189x035003003",
    "target": "doi:10.3102/0013189x031005003"
   },
   "doi:10.3102/0013189x035003003 > doi:10.3102/0013189x031008004": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.3102/0013189x035003003",
    "target": "doi:10.3102/0013189x031008004"
   },
   "doi:10.3102/0013189x035003003 > doi:10.3102/0013189x032001003": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.3102/0013189x035003003",
    "target": "doi:10.3102/0013189x032001003"
   },
   "doi:10.3102/0013189x035003003 > doi:10.3102/0013189x032001005": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.3102/0013189x035003003",
    "target": "doi:10.3102/0013189x032001005"
   },
   "doi:10.3102/0013189x035003003 > doi:10.3102/0013189x032001009": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.3102/0013189x035003003",
    "target": "doi:10.3102/0013189x032001009"
   },
   "doi:10.3102/0013189x035003003 > doi:10.3102/0013189x032001021": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.3102/0013189x035003003",
    "target": "doi:10.3102/0013189x032001021"
   },
   "doi:10.3102/0013189x035003003 > doi:10.3102/0013189x032001025": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.3102/0013189x035003003",
    "target": "doi:10.3102/0013189x032001025"
   },
   "doi:10.3102/0013189x035003003 > doi:10.3102/0013189x032006013": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.3102/0013189x035003003",
    "target": "doi:10.3102/0013189x032006013"
   },
   "doi:10.3102/0013189x035003003 > doi:10.3102/0013189x032009003": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.3102/0013189x035003003",
    "target": "doi:10.3102/0013189x032009003"
   },
   "doi:10.3102/0013189x035003003 > doi:10.3102/01623737012003311": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.3102/0013189x035003003",
    "target": "doi:10.3102/01623737012003311"
   },
   "doi:10.3102/0013189x035003003 > doi:10.4324/9780203986561": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.3102/0013189x035003003",
    "target": "doi:10.4324/9780203986561"
   },
   "doi:10.3102/0013189x035003003 > doi:10.4324/9781410605917": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.3102/0013189x035003003",
    "target": "doi:10.4324/9781410605917"
   },
   "doi:10.3102/0013189x035003003 > oa:W107967370": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.3102/0013189x035003003",
    "target": "oa:W107967370"
   },
   "doi:10.3102/0013189x035003003 > oa:W1486731211": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.3102/0013189x035003003",
    "target": "oa:W1486731211"
   },
   "doi:10.3102/0013189x035003003 > oa:W163444420": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.3102/0013189x035003003",
    "target": "oa:W163444420"
   },
   "doi:10.3102/0013189x035003003 > oa:W2992656178": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.3102/0013189x035003003",
    "target": "oa:W2992656178"
   },
   "doi:10.3102/0013189x035003003 > oa:W656624179": {
    "contexts": [],
    "intents": [],
+   "label": null,
+   "label_source": "none",
    "source": "doi:10.3102/0013189x035003003",
    "target": "oa:W656624179"
   }
  },
  "meta": {
-  "last_run": "2026-12-30T10:52:13Z",
-  "updated_at": "2026-12-30T10:52:13Z"
+  "last_run": "2026-12-30T12:15:36Z",
+  "seed_key": "584CCTT3",
+  "updated_at": "2026-12-30T12:15:36Z"
  },
  "papers": {
   "doi:10.1002/tl.111": {
@@ -588,8 +773,9 @@
    "cited_by_count": 3794,
    "doi": "10.1007/bf02299597",
    "openalex_id": "W1968529788",
+   "pushed_at": "2026-12-30T12:15:36Z",
    "score": 5.0,
-   "status": "pool",
+   "status": "candidate",
    "title": "Addressing first- and second-order barriers to change: Strategies for technology integration",
    "venue": "Educational Technology Research and Development",
    "why": {
@@ -599,7 +785,8 @@
     "keywords": []
    },
    "work_type": "article",
-   "year": 1999
+   "year": 1999,
+   "zotero_key": "A8IM2SV8"
   },
   "doi:10.1007/bf02300500": {
    "added_at": "2026-12-30T10:32:42Z",
@@ -609,8 +796,9 @@
    "cited_by_count": 3118,
    "doi": "10.1007/bf02300500",
    "openalex_id": "W2015599431",
+   "pushed_at": "2026-12-30T12:15:36Z",
    "score": 5.0,
-   "status": "pool",
+   "status": "candidate",
    "title": "Toward a design theory of problem solving",
    "venue": "Educational Technology Research and Development",
    "why": {
@@ -620,7 +808,8 @@
     "keywords": []
    },
    "work_type": "article",
-   "year": 2000
+   "year": 2000,
+   "zotero_key": "K99EFDBW"
   },
   "doi:10.1007/bf02818172": {
    "added_at": "2026-12-30T10:32:42Z",
@@ -1316,8 +1505,9 @@
    "cited_by_count": 2549,
    "doi": "10.1017/cbo9781139174299.008",
    "openalex_id": "W1906057136",
+   "pushed_at": "2026-12-30T12:15:36Z",
    "score": 5.0,
-   "status": "pool",
+   "status": "candidate",
    "title": "Observing sociocultural activity on three planes: participatory appropriation, guided participation, and apprenticeship",
    "venue": "Cambridge University Press eBooks",
    "why": {
@@ -1327,7 +1517,8 @@
     "keywords": []
    },
    "work_type": "book-chapter",
-   "year": 1995
+   "year": 1995,
+   "zotero_key": "BIB7CQKN"
   },
   "doi:10.1023/a:1014616908334": {
    "added_at": "2026-12-30T10:32:45Z",
@@ -1361,8 +1552,9 @@
    "cited_by_count": 1422,
    "doi": "10.1080/0022027032000148298",
    "openalex_id": "W2137520444",
+   "pushed_at": "2026-12-30T12:15:36Z",
    "score": 5.0,
-   "status": "pool",
+   "status": "candidate",
    "title": "How and what teachers learn: a shifting perspective",
    "venue": "Journal of Curriculum Studies",
    "why": {
@@ -1372,7 +1564,8 @@
     "keywords": []
    },
    "work_type": "article",
-   "year": 2004
+   "year": 2004,
+   "zotero_key": "DRZD658T"
   },
   "doi:10.1080/0268093970120502": {
    "abstract": "Available evidence suggests that Japanese elementary science education has shifted, in recent decades, away from lecture‐style, rote ‘teaching as telling’ toward ‘teaching for understanding’. How has this change been accomplished? Drawing on our ongoing study of innovations in Japanese elementary science instruction, we describe three features of the Japanese system that may facilitate planned change. First, we describe Japan's broad national goals for elementary education and the alignment of textbooks with these goals. We point out that Japan's national goals focus on the whole child (social, ethical and intellectual development), a breadth which, we speculate, may reduce the kind of pendulum swings between goals of academic and social development that have plagued some other countries’ educational policies. In addition, we note that the national goals are abstract and are translated into classroom practice through the collaborative work of teachers. Second, we describe three routes through which the national goals are translated into classroom practice: research lessons, teachers’ research groups, and national elementary schools. Finally, we speculate on some elements of the educational context (for example, collaborative habits and norms, beliefs about the pace and nature of change, and the practice of self‐critical reflection) that may support planned educational change in Japan.",
@@ -1725,8 +1918,9 @@
    "cited_by_count": 1575,
    "doi": "10.1177/016146810110300603",
    "openalex_id": "W2043237015",
+   "pushed_at": "2026-12-30T12:15:36Z",
    "score": 5.0,
-   "status": "pool",
+   "status": "candidate",
    "title": "Toward a Theory of Teacher Community",
    "venue": "Teachers College Record: The Voice of Scholarship in Education",
    "why": {
@@ -1736,7 +1930,8 @@
     "keywords": []
    },
    "work_type": "article",
-   "year": 2001
+   "year": 2001,
+   "zotero_key": "UIIRI97R"
   },
   "doi:10.1177/0735633116637191": {
    "abstract": "The acquisition of teacher digital competence is a key aspect in the initial training of teachers. However, most existing evaluation instruments do not provide sufficient evidence of this teaching competence. In this study, we describe the design and development process of a three-dimensional (3D) virtual environment for evaluating the teacher digital competence of future teachers, through a performance-based, collaborative and contextual evaluation. This environment, named ETeach3D, has been constructed using the educational design research approach. It is based on successive iterative cycles and is in accordance with the criteria of usefulness, validity, and effectiveness. In addition to the research team responsible for the project, participating in this study were 187 Spanish undergraduate students of Education and 22 experts in the field of educational technology. Results show that these environments, in addition to other characteristics, should (a) function smoothly and have simple interfaces, realistic scenes, and interactive activities and (b) follow a systematic evaluation procedure that integrates several strategies and levels of complexity. This research helps to improve the initial training of preservice teachers and contributes to the growing number of educational design research studies that focus in the field of evaluation of the curriculum domain.",
@@ -1914,8 +2109,9 @@
    "cited_by_count": 4424,
    "doi": "10.1207/s15327809jls1301_1",
    "openalex_id": "W2104279103",
+   "pushed_at": "2026-12-30T12:15:36Z",
    "score": 5.0,
-   "status": "pool",
+   "status": "candidate",
    "title": "Design-Based Research: Putting a Stake in the Ground",
    "venue": "Journal of the Learning Sciences",
    "why": {
@@ -1925,7 +2121,8 @@
     "keywords": []
    },
    "work_type": "article",
-   "year": 2004
+   "year": 2004,
+   "zotero_key": "63V44XWW"
   },
   "doi:10.1207/s15327809jls1301_6": {
    "abstract": "... the critic, guided by personal predilection or more often by partisan conventionalism, will take some one procedure as his criterion or judgment and condemn all deviations from it as departures from art [read: research] itself. He then misses the point of all art, the unity of form and matter, and misses it because he lacks adequate sympathy, in his natural and acquired one-sidedness, with the immense variety of interactions between the live creature and his world. (p. 313)",
@@ -2007,8 +2204,9 @@
    "cited_by_count": 2402,
    "doi": "10.1518/001872008x288385",
    "openalex_id": "W2169613734",
+   "pushed_at": "2026-12-30T12:15:36Z",
    "score": 5.0,
-   "status": "pool",
+   "status": "candidate",
    "title": "Naturalistic Decision Making",
    "venue": "Human Factors The Journal of the Human Factors and Ergonomics Society",
    "why": {
@@ -2018,7 +2216,8 @@
     "keywords": []
    },
    "work_type": "article",
-   "year": 2008
+   "year": 2008,
+   "zotero_key": "9D7XWRBB"
   },
   "doi:10.1596/1020-797x_12_1_29": {
    "abstract": "By working closely with the clients and consumers, design thinking allows high-impact solutions to social problems to bubble up from below rather than being imposed from the top.",
@@ -2030,8 +2229,9 @@
    "cited_by_count": 2468,
    "doi": "10.1596/1020-797x_12_1_29",
    "openalex_id": "W2010961314",
+   "pushed_at": "2026-12-30T12:15:36Z",
    "score": 5.0,
-   "status": "pool",
+   "status": "candidate",
    "title": "Design Thinking for Social Innovation",
    "venue": "Development Outreach",
    "why": {
@@ -2041,7 +2241,8 @@
     "keywords": []
    },
    "work_type": "article",
-   "year": 2010
+   "year": 2010,
+   "zotero_key": "M25D886Z"
   },
   "doi:10.17226/10289": {
    "added_at": "2026-12-30T10:32:45Z",
@@ -2169,8 +2370,9 @@
    "cited_by_count": 2305,
    "doi": "10.2190/0ew7-01wb-bkhl-qdyv",
    "openalex_id": "W2132687596",
+   "pushed_at": "2026-12-30T12:15:36Z",
    "score": 5.0,
-   "status": "pool",
+   "status": "candidate",
    "title": "What Happens When Teachers Design Educational Technology? The Development of Technological Pedagogical Content Knowledge",
    "venue": "Journal of Educational Computing Research",
    "why": {
@@ -2180,7 +2382,8 @@
     "keywords": []
    },
    "work_type": "article",
-   "year": 2005
+   "year": 2005,
+   "zotero_key": "UWWSHAAE"
   },
   "doi:10.2190/ec.48.4.c": {
    "abstract": "Though popular among children outside of school, Dutch teachers often struggle to offer technology integrated activities in the kindergarten classroom. Because involving teachers in development of technology integrated activities can support their implementation, this study examines teachers in the role of re-designing such activities. Two case studies (Year 1 and Year 2) were undertaken in 2 consecutive years involving six teachers in re-design. Interviews were held to examine teacher team perceptions about their role as re-designers. Implementation of the re-designed activities was observed in five classes. A non-equivalent control quasi experimental design was used to investigate pupil learning outcomes (Year 1: N = 102; Year 2: N = 119). Pupils in experimental groups outperformed pupils in control groups on early literacy. While the extent of integration increased as implementation continued, this could not explain the differences found in learning gains.",
@@ -2244,8 +2447,9 @@
    "cited_by_count": 1507,
    "doi": "10.3102/00028312040004807",
    "openalex_id": "W2168389316",
+   "pushed_at": "2026-12-30T12:15:36Z",
    "score": 5.0,
-   "status": "pool",
+   "status": "candidate",
    "title": "Factors Affecting Technology Uses in Schools: An Ecological Perspective",
    "venue": "American Educational Research Journal",
    "why": {
@@ -2255,7 +2459,8 @@
     "keywords": []
    },
    "work_type": "article",
-   "year": 2003
+   "year": 2003,
+   "zotero_key": "XCI2AGF7"
   },
   "doi:10.3102/0013189x029002004": {
    "abstract": "Use of tests and assessments as key elements in five waves of educational reform during the past 50 years are reviewed. These waves include the role of tests in tracking and selection emphasized in the 1950s, the use of tests for program accountability in the 1960s, minimum competency testing programs of the 1970s, school and district accountability of the 1980s, and the standards-based accountability systems of the 1990s. Questions regarding the impact, validity, and generalizability of reported gains, and the credibility of results in high-stakes accountability uses are discussed. Emphasis is given to three issues regarding currently popular accountability systems. These are (a) the role of content standards, (b) the dual goals of high performance standards and common standards for all students, and (c) the validity of accountability models. Some suggestions for dealing with the most severe limitations of accountability are provided.",
@@ -2266,8 +2471,9 @@
    "cited_by_count": 1219,
    "doi": "10.3102/0013189x029002004",
    "openalex_id": "W2158137369",
+   "pushed_at": "2026-12-30T12:15:36Z",
    "score": 5.0,
-   "status": "pool",
+   "status": "candidate",
    "title": "Assessments and Accountability",
    "venue": "Educational Researcher",
    "why": {
@@ -2277,7 +2483,8 @@
     "keywords": []
    },
    "work_type": "article",
-   "year": 2000
+   "year": 2000,
+   "zotero_key": "I8NTZJBV"
   },
   "doi:10.3102/0013189x031005003": {
    "abstract": "To improve classroom teaching in a steady, lasting way, the teaching profession needs a knowledge base that grows and improves. In spite of the continuing efforts of researchers, archived research knowledge has had little effect on the improvement of practice in the average classroom. We explore the possibility of building a useful knowledge base for teaching by beginning with practitioners’ knowledge. We outline key features of this knowledge and identify the requirements for this knowledge to be transformed into a professional knowledge base for teaching. By reviewing educational history, we offer an incomplete explanation for why the United States has no countrywide system that meets these requirements. We conclude by wondering if U.S. researchers and teachers can make different choices in the future to enable a system for building and sustaining a professional knowledge base for teaching.",
@@ -2290,8 +2497,9 @@
    "cited_by_count": 1557,
    "doi": "10.3102/0013189x031005003",
    "openalex_id": "W1975373128",
+   "pushed_at": "2026-12-30T12:15:36Z",
    "score": 5.0,
-   "status": "pool",
+   "status": "candidate",
    "title": "A Knowledge Base for the Teaching Profession: What Would It Look Like and How Can We Get One?",
    "venue": "Educational Researcher",
    "why": {
@@ -2301,7 +2509,8 @@
     "keywords": []
    },
    "work_type": "article",
-   "year": 2002
+   "year": 2002,
+   "zotero_key": "6HV7HCFT"
   },
   "doi:10.3102/0013189x031008004": {
    "abstract": "The No Child Left Behind Act of 2001 requires federal grantees to use their funds on evidence-based strategies. The law includes definitions of research quality, which are also featured prominently in the administration’s strategic plan and in draft language for the re-authorization of the U.S. Office of Educational Research and Improvement. These initiatives pose a rare opportunity and formidable challenge to the field: What are the most effective means of stimulating more and better scientific educational research? In this article, which draws on a recently released National Research Council report, the authors argue that the primary emphasis should be on nurturing and reinforcing a scientific culture of educational research. Although the article focuses on scientific research as an important form of educational scholarship, the call for building a stronger sense of research community applies broadly. Specifically, the authors argue that the development of a scientific culture rests with individual researchers, supported by leadership in their professional associations and a federal educational research agency.",
@@ -2355,8 +2564,9 @@
    "cited_by_count": 5365,
    "doi": "10.3102/0013189x032001005",
    "openalex_id": "W4247545751",
+   "pushed_at": "2026-12-30T12:15:36Z",
    "score": 5.0,
-   "status": "pool",
+   "status": "candidate",
    "title": "Design-Based Research: An Emerging Paradigm for Educational Inquiry",
    "venue": "Educational Researcher",
    "why": {
@@ -2366,7 +2576,8 @@
     "keywords": []
    },
    "work_type": "article",
-   "year": 2003
+   "year": 2003,
+   "zotero_key": "8A88R3WS"
   },
   "doi:10.3102/0013189x032001009": {
    "abstract": "In this article, the authors first indicate the range of purposes and the variety of settings in which design experiments have been conducted and then delineate five crosscutting features that collectively differentiate design experiments from other methodologies. Design experiments have both a pragmatic bent—“engineering” particular forms of learning—and a theoretical orientation—developing domain-specific theories by systematically studying those forms of learning and the means of supporting them. The authors clarify what is involved in preparing for and carrying out a design experiment, and in conducting a retrospective analysis of the extensive, longitudinal data sets generated during an experiment. Logistical issues, issues of measure, the importance of working through the data systematically, and the need to be explicit about the criteria for making inferences are discussed.",
@@ -2561,8 +2772,9 @@
    "cited_by_count": 2517,
    "doi": "10.3102/0034654312457429",
    "openalex_id": "W2116470496",
+   "pushed_at": "2026-12-30T12:15:36Z",
    "score": 5.0,
-   "status": "pool",
+   "status": "candidate",
    "title": "What Is Design Thinking and Why Is It Important?",
    "venue": "Review of Educational Research",
    "why": {
@@ -2572,7 +2784,8 @@
     "keywords": []
    },
    "work_type": "article",
-   "year": 2012
+   "year": 2012,
+   "zotero_key": "ZGXZANDF"
   },
   "doi:10.3102/01623737012003311": {
    "abstract": "This essay probes the relationship between instructional policy and teaching practice. In the mid 1980s, California State officials launched an ambitious effort to revise mathematics teaching and learning. The aim was to replace mechanical memorization with mathematical understanding. This essay considers one teacher’s response to the new policy. She sees herself as a success for the policy: she believes that she has revolutionized her mathematics teaching. But observation of her classroom reveals that the innovations in her teaching have been filtered through a very traditional approach to instruction. The result is a remarkable melange of novel and traditional material. Policy has affected practice in this case, but practice has had an even greater effect on policy.",
@@ -2626,8 +2839,9 @@
    "cited_by_count": 2332,
    "doi": "10.4324/9780203986561",
    "openalex_id": "W4300792831",
+   "pushed_at": "2026-12-30T12:15:36Z",
    "score": 5.0,
-   "status": "pool",
+   "status": "candidate",
    "title": "The New Meaning of Educational Change",
    "venue": "Routledge eBooks",
    "why": {
@@ -2637,7 +2851,8 @@
     "keywords": []
    },
    "work_type": "book",
-   "year": 2001
+   "year": 2001,
+   "zotero_key": "KIW636WK"
   },
   "doi:10.4324/9781410605917": {
    "abstract": "Linn and Hsi show how computers, teachers, and peers can serve as learning partners--helping students build on their ideas and become lifelong science learners. They invite everyone interested in improving science education to build on their experiences, share insights on the Internet, and create instruction. Computers, Teachers, Peers: * offers case studies to bring the ideas of students learning science to life. *Join Sasha, Chris, Pat, and Lee as they try to make sense of experiments using computers to display data in real time;* * provides principles to help teachers improve their instruction, use technology better, and inspire more students to love science. *Find out how to use visualization tools, online discussion, and more to make science relevant;* * gives researchers and instructional designers a model for effective research and curriculum design. *Linn and Hsi report that the partnership approach to research resulted in a 400% increase in student understanding of science;* * helps schools develop technology plans that continuously improve science instruction. *Find out how schools can design better ways to use technology for learning;* * describes a partnership inquiry process where science teachers, science education researchers, discipline specialists, and technologists consider each others' perspectives and jointly design instruction. *Boys and girls are equally successful in the resulting science courses;* and * features practical tools for learning and instruc",
