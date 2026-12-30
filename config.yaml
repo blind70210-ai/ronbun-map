@@ -1,0 +1,54 @@
+# 論文マッピングシステムの設定ファイル
+# 「#」から後ろはメモなので、動作には関係しません。
+
+zotero:
+  # 種にするZoteroのコレクション名(完全一致)
+  seed_collection: "修論1案_指導案の事前設計支援"
+  # 自動で集めた候補を入れるコレクション(なければ自動で作ります)
+  inbox_collection: "論文マップ_受信箱"
+  # 受信箱の候補にこのタグを付けると「採用」、次回からその論文の参考文献もたどります
+  accept_tag: "採用"
+  # このタグを付けると「不採用」、二度と候補に出しません
+  reject_tag: "不採用"
+
+collect:
+  # 1回の実行でZoteroに追加する候補の上限(増えすぎ防止)
+  max_new_candidates_per_run: 15
+  # 候補にする最低点数(下の「点数の付け方」を参照)
+  min_score: 5
+  # 関心キーワード(タイトル・要旨に含まれると加点)。日本語・英語どちらも可
+  keywords:
+    - "指導案"
+    - "授業設計"
+    - "教材研究"
+    - "授業研究"
+    - "lesson plan"
+    - "lesson planning"
+    - "instructional design"
+    - "lesson study"
+    - "pre-service teacher"
+    - "teacher education"
+    - "mentoring"
+  # 点数の付け方
+  #   採用済み・種の論文1本から参照されるごとに +3
+  #   キーワード1つ一致ごとに +2(最大6)
+  #   被引用数が多いと最大 +2
+  weight_cited_by_accepted: 3
+  weight_keyword: 2
+  max_keyword_bonus: 6
+
+relate:
+  # 関係の判定に使うGeminiのモデル名。
+  # 名前は時々変わるので、Google AI Studioのモデル一覧に表示される名前に合わせてください。
+  gemini_model: "gemini-flash-latest"
+  # 1回のリクエストでまとめて判定する引用の数
+  batch_size: 8
+  # 1回の実行で使うGeminiリクエストの上限(無料枠を使い切らないため)
+  max_requests_per_run: 15
+  # リクエストの間隔(秒)。無料枠の「1分あたりの回数」上限に合わせる
+  seconds_between_requests: 13
+
+map:
+  title: "論文マップ:指導案の事前設計支援"
+  # 地図に「まだ採否を決めていない候補」も表示するか
+  show_candidates: true

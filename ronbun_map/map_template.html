@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITLE__</title>
+<script src="https://cdn.jsdelivr.net/npm/cytoscape@3/dist/cytoscape.min.js"></script>
+<style>
+  :root { --ink:#1f2328; --muted:#656d76; --line:#d8dee4; --bg:#f6f8fa; --accent:#0b5cad; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic UI",sans-serif; color:var(--ink); background:#fff; }
+  header { padding:10px 16px; border-bottom:1px solid var(--line); display:flex; flex-wrap:wrap; gap:8px 16px; align-items:center; }
+  header h1 { font-size:17px; margin:0; }
+  header .stats { font-size:13px; color:var(--muted); }
+  .toolbar { padding:8px 16px; border-bottom:1px solid var(--line); background:var(--bg); display:flex; flex-wrap:wrap; gap:8px 14px; align-items:center; font-size:13px; }
+  .toolbar input[type=search] { padding:6px 8px; border:1px solid var(--line); border-radius:6px; min-width:200px; font-size:14px; }
+  .toolbar label { display:inline-flex; align-items:center; gap:4px; cursor:pointer; white-space:nowrap; }
+  .toolbar select, .toolbar button { padding:5px 8px; border:1px solid var(--line); border-radius:6px; background:#fff; font-size:13px; }
+  .sw { display:inline-block; width:18px; height:4px; border-radius:2px; }
+  main { display:flex; height:calc(100vh - 96px); }
+  #cy { flex:1; min-width:0; }
+  aside { width:380px; border-left:1px solid var(--line); overflow:auto; padding:14px 16px; font-size:14px; line-height:1.6; }
+  aside h2 { font-size:16px; margin:0 0 6px; line-height:1.4; }
+  aside .meta { color:var(--muted); font-size:13px; }
+  aside .badge { display:inline-block; font-size:12px; padding:1px 8px; border-radius:10px; border:1px solid var(--line); margin-right:4px; }
+  aside a { color:var(--accent); }
+  aside ul { padding-left:18px; margin:6px 0; }
+  aside li { margin-bottom:8px; }
+  aside li .rel { cursor:pointer; text-decoration:underline dotted; }
+  aside blockquote { margin:4px 0; padding:4px 8px; border-left:3px solid var(--line); color:var(--muted); font-size:13px; }
+  aside details { margin-top:8px; }
+  .hint { color:var(--muted); }
+  @media (max-width: 800px) {
+    main { flex-direction:column; height:auto; }
+    #cy { height:65vh; flex:none; }
+    aside { width:auto; border-left:none; border-top:1px solid var(--line); }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1 id="title"></h1>
+  <span class="stats" id="stats"></span>
+</header>
+<div class="toolbar">
+  <input type="search" id="q" placeholder="タイトル・著者で検索">
+  <select id="layout" aria-label="並べ方">
+    <option value="cose">つながり重視で並べる</option>
+    <option value="year">年代順(左が古い)に並べる</option>
+  </select>
+  <label><input type="checkbox" id="showCand" checked>候補(未判断)も表示</label>
+  <span id="labelFilters"></span>
+</div>
+<main>
+  <div id="cy" role="img" aria-label="論文どうしの引用関係の地図"></div>
+  <aside id="panel"><p class="hint">論文(丸)や関係(線)を押すと、ここに詳しい内容が出ます。<br>線は「引用する論文 → 引用される論文」の向きです。</p></aside>
+</main>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+const DATA = JSON.parse(document.getElementById('data').textContent);
+const LABELS = {
+  supports:   {ja:'支持',               color:'#1a7f37'},
+  contradicts:{ja:'反論・批判',          color:'#cf222e'},
+  extends:    {ja:'拡張・発展',          color:'#8250df'},
+  uses_method:{ja:'方法・枠組みの借用',   color:'#bc4c00'},
+  compares:   {ja:'比較・対比',          color:'#0969da'},
+  background: {ja:'背景として言及',       color:'#8c959f'},
+  none:       {ja:'関係未判定',          color:'#c9d1d9'}
+};
+const STATUS = {seed:'種', accepted:'採用', candidate:'候補(未判断)'};
+document.getElementById('title').textContent = DATA.title;
+document.title = DATA.title;
+const nA = DATA.nodes.filter(n=>n.status!=='candidate').length;
+const nC = DATA.nodes.length - nA;
+document.getElementById('stats').textContent =
+  `種・採用 ${nA} 本 / 候補 ${nC} 本 / 関係 ${DATA.edges.length} 本 / 更新 ${DATA.updated}`;
+
+const byId = Object.fromEntries(DATA.nodes.map(n=>[n.id,n]));
+const deg = {};
+DATA.edges.forEach(e=>{ deg[e.target]=(deg[e.target]||0)+1; deg[e.source]=(deg[e.source]||0)+1; });
+
+const elements = [];
+DATA.nodes.forEach(n=>elements.push({group:'nodes', data:{
+  id:n.id, label:n.short, status:n.status, size: 22 + Math.min(34, (deg[n.id]||0)*4)}}));
+DATA.edges.forEach(e=>elements.push({group:'edges', data:{
+  id:e.id, source:e.source, target:e.target, label:e.label||'none',
+  color:(LABELS[e.label]||LABELS.none).color, guess: e.label_source!=='gemini' ? 1 : 0}}));
+
+const cy = cytoscape({
+  container: document.getElementById('cy'),
+  elements,
+  wheelSensitivity: 0.3,
+  style: [
+    {selector:'node', style:{
+      'width':'data(size)','height':'data(size)','label':'data(label)',
+      'font-size':11,'text-wrap':'wrap','text-max-width':170,'text-valign':'bottom','text-margin-y':4,
+      'background-color':'#0b5cad','border-width':0,'color':'#1f2328'}},
+    {selector:'node[status="seed"]', style:{'background-color':'#0a2a4d','font-weight':'bold'}},
+    {selector:'node[status="candidate"]', style:{'background-color':'#ffffff','border-width':2,
+      'border-style':'dashed','border-color':'#8c959f','color':'#656d76'}},
+    {selector:'edge', style:{'width':2,'line-color':'data(color)','target-arrow-color':'data(color)',
+      'target-arrow-shape':'triangle','curve-style':'bezier','arrow-scale':0.9}},
+    {selector:'edge[guess=1]', style:{'line-style':'dashed'}},
+    {selector:'.faded', style:{'opacity':0.12}},
+    {selector:'.hit', style:{'border-width':4,'border-color':'#d4a72c','border-style':'solid'}},
+    {selector:':selected', style:{'overlay-color':'#d4a72c','overlay-opacity':0.25,'overlay-padding':6}}
+  ]
+});
+
+// 関係の種類ごとの表示切り替え
+const present = new Set(DATA.edges.map(e=>e.label||'none'));
+const lf = document.getElementById('labelFilters');
+Object.entries(LABELS).forEach(([k,v])=>{
+  if(!present.has(k)) return;
+  const l = document.createElement('label');
+  l.innerHTML = `<input type="checkbox" data-k="${k}" checked><span class="sw" style="background:${v.color}"></span>${v.ja}`;
+  lf.appendChild(l);
+});
+function applyFilters(){
+  const showCand = document.getElementById('showCand').checked;
+  const on = new Set([...lf.querySelectorAll('input:checked')].map(i=>i.dataset.k));
+  cy.batch(()=>{
+    cy.nodes().forEach(n=>n.style('display', (!showCand && n.data('status')==='candidate') ? 'none':'element'));
+    cy.edges().forEach(e=>e.style('display', on.has(e.data('label')) ? 'element':'none'));
+  });
+}
+lf.addEventListener('change', applyFilters);
+document.getElementById('showCand').addEventListener('change', applyFilters);
+
+// 並べ方
+function runLayout(){
+  const mode = document.getElementById('layout').value;
+  if(mode==='year'){
+    // 年ごとに縦の列を作り、古い年を左に並べる(年の間隔は詰める)
+    const ys = [...new Set(DATA.nodes.map(n=>n.year||9999))].sort((a,b)=>a-b);
+    const col = Object.fromEntries(ys.map((y,i)=>[y,i]));
+    const count = {}, seen = {};
+    DATA.nodes.forEach(n=>{ const y=n.year||9999; count[y]=(count[y]||0)+1; });
+    cy.layout({name:'preset', fit:true, padding:40, positions: node=>{
+      const y = byId[node.id()].year || 9999;
+      const i = seen[y] = (seen[y]||0) + 1;
+      return {x: col[y]*230, y: (i - (count[y]+1)/2)*110 + (col[y]%2)*45};
+    }}).run();
+  } else {
+    cy.layout({name:'cose', animate:false, nodeRepulsion: 40000, idealEdgeLength: 170,
+               nodeDimensionsIncludeLabels: true, padding:30}).run();
+  }
+  // 論文が少ないときに拡大しすぎないようにする
+  if(cy.zoom() > 1.1){ cy.zoom(1.1); cy.center(); }
+}
+document.getElementById('layout').addEventListener('change', runLayout);
+runLayout();
+
+// 検索
+document.getElementById('q').addEventListener('input', ev=>{
+  const q = ev.target.value.trim().toLowerCase();
+  cy.batch(()=>{
+    cy.elements().removeClass('faded hit');
+    if(!q) return;
+    const hits = cy.nodes().filter(n=>{
+      const d = byId[n.id()];
+      return (d.title+' '+(d.authors||[]).join(' ')).toLowerCase().includes(q);
+    });
+    cy.elements().not(hits).not(hits.connectedEdges()).addClass('faded');
+    hits.addClass('hit');
+  });
+});
+
+// 詳しい内容の表示
+const esc = s => String(s??'').replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const panel = document.getElementById('panel');
+function relLine(e, otherId, dir){
+  const o = byId[otherId], L = LABELS[e.label]||LABELS.none;
+  const guess = e.label_source==='gemini' ? '' : '(仮)';
+  return `<li><span class="badge" style="border-color:${L.color};color:${L.color}">${L.ja}${guess}</span>
+    <span class="rel" data-go="${esc(otherId)}">${esc(o.title)}</span> (${esc(o.year||'')})
+    ${e.reason?`<div>${esc(e.reason)}</div>`:''}
+    ${e.evidence?`<blockquote>${esc(e.evidence)}</blockquote>`:''}</li>`;
+}
+function showNode(id){
+  const n = byId[id];
+  const outs = DATA.edges.filter(e=>e.source===id), ins = DATA.edges.filter(e=>e.target===id);
+  const links = [];
+  if(n.doi) links.push(`<a href="https://doi.org/${esc(n.doi)}" target="_blank" rel="noopener">論文を開く(DOI)</a>`);
+  if(n.zotero_key) links.push(`<a href="zotero://select/library/items/${esc(n.zotero_key)}">Zoteroで開く</a>`);
+  let why = '';
+  if(n.status==='candidate' && n.why){
+    why = `<p><b>候補になった理由</b>(点数 ${esc(n.score)}):<br>
+      参考文献に挙げている論文 ${n.why.cited_by.length} 本${n.why.keywords.length?` / キーワード:${esc(n.why.keywords.join('、'))}`:''}</p>`;
+  }
+  panel.innerHTML = `<span class="badge">${STATUS[n.status]||n.status}</span>
+    <h2>${esc(n.title)}</h2>
+    <div class="meta">${esc((n.authors||[]).slice(0,4).join(', '))}${(n.authors||[]).length>4?' ほか':''}
+      ${n.year?' · '+esc(n.year):''}${n.venue?' · '+esc(n.venue):''}</div>
+    <p>${links.join(' / ')}</p>${why}
+    <h3>この論文が引用している(${outs.length})</h3><ul>${outs.map(e=>relLine(e,e.target)).join('')||'<li class="hint">なし</li>'}</ul>
+    <h3>この論文を引用している(${ins.length})</h3><ul>${ins.map(e=>relLine(e,e.source)).join('')||'<li class="hint">なし</li>'}</ul>
+    ${n.abstract?`<details><summary>要旨</summary><p>${esc(n.abstract)}</p></details>`:''}`;
+}
+function showEdge(id){
+  const e = DATA.edges.find(x=>x.id===id), L = LABELS[e.label]||LABELS.none;
+  const a = byId[e.source], b = byId[e.target];
+  panel.innerHTML = `<span class="badge" style="border-color:${L.color};color:${L.color}">${L.ja}</span>
+    <span class="hint">${e.label_source==='gemini'?'AIが引用文と要旨から判定':'仮の分類(引用意図から推定)または未判定'}${e.confidence?' · 確からしさ:'+({high:'高',medium:'中',low:'低'}[e.confidence]||''):''}</span>
+    <h2><span class="rel" data-go="${esc(e.source)}">${esc(a.title)}</span></h2>
+    <p class="hint">↓ が引用している</p>
+    <h2><span class="rel" data-go="${esc(e.target)}">${esc(b.title)}</span></h2>
+    ${e.reason?`<p>${esc(e.reason)}</p>`:''}
+    ${(e.contexts||[]).length?`<h3>引用文</h3>${e.contexts.map(c=>`<blockquote>${esc(c)}</blockquote>`).join('')}`:''}`;
+}
+panel.addEventListener('click', ev=>{
+  const t = ev.target.closest('[data-go]');
+  if(!t) return;
+  const node = cy.getElementById(t.dataset.go);
+  cy.elements().unselect(); node.select();
+  cy.animate({center:{eles:node}, zoom: Math.max(cy.zoom(), 1.2)}, {duration:300});
+  showNode(t.dataset.go);
+});
+cy.on('tap','node', ev=>showNode(ev.target.id()));
+cy.on('tap','edge', ev=>showEdge(ev.target.id()));
+</script>
+</body>
+</html>
