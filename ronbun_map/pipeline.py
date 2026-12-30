@@ -14,6 +14,57 @@ def _year(date):
     return int(m.group(0)) if m else None
 
 
+KEYWORD_NOTE_TITLE = "キーワード"
+CORRECTION_NOTE_TITLE = "関係の修正"   # 地図の編集モードで直した関係を、Zoteroのこのノートに1行ずつ記録する
+CORRECTION_LINE = re.compile(r"^\[関係\]\s*(\S+)\s+->\s+(\S+)\s+=\s+([a-z_]+)\s*(?:\|\s*([^|]*))?")
+
+
+def note_lines(note_html):
+    text = re.sub(r"<(br|/p|/li|/div|/h\d)[^>]*>", "\n", note_html or "", flags=re.I)
+    text = html.unescape(re.sub(r"<[^>]+>", "", text))
+    return [x.strip() for x in text.splitlines() if x.strip()]
+
+
+def parse_corrections(notes):
+    """「関係の修正」ノートから {(引用する側, される側): (ラベル, メモ)} を読む。同じ組は後の行が優先。"""
+    out = {}
+    for note in notes:
+        lines = note_lines(note)
+        if not lines or not lines[0].startswith(CORRECTION_NOTE_TITLE):
+            continue
+        for line in lines[1:]:
+            m = CORRECTION_LINE.match(line)
+            if not m:
+                continue
+            key = (m.group(1), m.group(2))
+            if m.group(3) == "auto":          # 「手動の設定をやめる」= その組の修正を取り消す
+                out.pop(key, None)
+            elif m.group(3) in LABELS or m.group(3) == "hidden":
+                out[key] = (m.group(3), (m.group(4) or "").strip())
+    return out
+
+
+def zotero_keywords(zotero, seed_key, seed_items, zc):
+    """Zoteroだけで決められる関心キーワード。
+    1) マップのコレクションに「キーワード」で始まる単独ノートがあれば、その中の語(1行に1つ、または読点区切り)
+    2) なければ、種の論文に付いているタグ(このシステムのタグは除く)"""
+    for note in zotero.collection_notes(seed_key):
+        lines = note_lines(note)
+        if lines and lines[0].startswith(KEYWORD_NOTE_TITLE):
+            words = []
+            for line in lines[1:]:
+                words += [w.strip(" ・-") for w in re.split(r"[、,，/]", line)]
+            return list(dict.fromkeys(w for w in words if w))[:30]
+    skip = {zc.get("accept_tag"), zc.get("reject_tag")}
+    tags = []
+    for item in seed_items:
+        for t in item["data"].get("tags", []):
+            name = t.get("tag", "").strip()
+            if name and name not in skip and not name.startswith("論文マップ"):
+                tags.append(name)
+    return list(dict.fromkeys(tags))[:30]
+
+
 def _is_cjk(s):
     return any(ord(ch) >= 0x2E80 for ch in s or "")
 
@@ -52,16 +103,24 @@ class Pipeline:
     # ---------- ① Zoteroから種・採否を読む ----------
     def sync_zotero(self):
         zc = self.cfg["zotero"]
-        cols = self.zotero.collections()
-        if zc["seed_collection"] not in cols:
+        seed_key = zc.get("seed_key") or self.zotero.find_collection(zc["seed_collection"])
+        if not seed_key:
             raise SystemExit(f"Zoteroにコレクション「{zc['seed_collection']}」が見つかりません。"
                              f"config.yaml の seed_collection を確認してください。")
+        # Zoteroで作ったマップは、受信箱をそのマップのコレクションの中に作る
+        inbox_parent = seed_key if zc.get("inbox_inside_seed") else None
         if self.dry_run:
-            self.inbox_key = cols.get(zc["inbox_collection"])
+            self.inbox_key = self.zotero.find_collection(zc["inbox_collection"], inbox_parent)
         else:
-            self.inbox_key = self.zotero.ensure_collection(zc["inbox_collection"])
+            self.inbox_key = self.zotero.ensure_collection(zc["inbox_collection"], inbox_parent)
+        self.seed_key = seed_key
+        self.store.meta["seed_key"] = seed_key
         seen = set()
-        for item in self.zotero.collection_items(cols[zc["seed_collection"]]):
+        seed_items = self.zotero.collection_items(seed_key)
+        if zc.get("inbox_inside_seed"):
+            self.cfg["collect"]["keywords"] = zotero_keywords(self.zotero, seed_key, seed_items, zc)
+            self.log(f"キーワード: {'、'.join(self.cfg['collect']['keywords']) or '(なし)'}")
+        for item in seed_items:
             pid = self.store.upsert(zotero_item_to_paper(item), status="seed", overwrite_title=True)
             self.store.papers[pid]["status"] = "seed"
             seen.add(pid)
@@ -194,10 +253,11 @@ class Pipeline:
         rc = self.cfg["relate"]
         active = self.store.active_ids()
         todo = [(eid, e) for eid, e in sorted(self.store.edges.items())
-                if e["source"] in active and e["target"] in active and e.get("label_source") != "gemini"]
-        # AIが使えない分は、Semantic Scholarの引用意図で仮の関係を付けておく
-        for _, e in todo:
-            if not e.get("label"):
+                if e["source"] in active and e["target"] in active
+                and e.get("label_source") not in ("gemini", "manual")]
+        # AIで判定する前の線(候補につながる線も)には、Semantic Scholarの引用意図で仮の関係を付けておく
+        for e in self.store.edges.values():
+            if not e.get("label") and e.get("label_source") != "manual":
                 lab = label_from_intents(e.get("intents"))
                 e["label"], e["label_source"] = (lab, "s2_intent") if lab else (None, "none")
         if not self.gemini:
@@ -230,11 +290,41 @@ class Pipeline:
                     self.report["judged"] += 1
         self.log(f"関係を判定: {self.report['judged']} 件")
 
+    # ---------- 手で直した関係(地図の編集モード → Zoteroの「関係の修正」ノート) ----------
+    def apply_corrections(self):
+        fixes = parse_corrections(self.zotero.collection_notes(self.seed_key))
+        applied = set()
+        for (src, dst), (label, memo) in fixes.items():
+            if src not in self.store.papers or dst not in self.store.papers or src == dst:
+                self.report["errors"].append(f"関係の修正を反映できませんでした(論文が見つからない): {src} -> {dst}")
+                continue
+            eid = f"{src} > {dst}"
+            e = self.store.edges.get(eid)
+            if e is None:
+                e = self.store.edges[self.store.add_edge(src, dst)]
+                e["manual_added"] = True
+            e.update({"label": None if label == "hidden" else label, "hidden": label == "hidden",
+                      "label_source": "manual", "reason": memo or "手動で設定", "evidence": "",
+                      "confidence": "high"})
+            applied.add(eid)
+        # ノートから消された修正は元に戻す(手で足した線は消し、AIの判定に戻す)
+        for eid, e in list(self.store.edges.items()):
+            if e.get("label_source") == "manual" and eid not in applied:
+                if e.get("manual_added"):
+                    del self.store.edges[eid]
+                else:
+                    for k in ("label", "reason", "evidence", "confidence", "hidden"):
+                        e.pop(k, None)
+                    e["label_source"] = "none"
+        if applied:
+            self.log(f"手で直した関係: {len(applied)} 件")
+        self.report["manual"] = len(applied)
+
     # ---------- ① Zoteroへ書き戻す ----------
     def note_html(self, pid):
         out_rows, in_rows = [], []
         for e in self.store.edges.values():
-            if e.get("label") is None:
+            if e.get("label") is None or e.get("hidden"):
                 continue
             if e["source"] == pid and self.store.papers[e["target"]]["status"] in ACTIVE:
                 out_rows.append((self.store.papers[e["target"]], e))
@@ -247,7 +337,7 @@ class Pipeline:
             li = []
             for other, e in sorted(lst, key=lambda x: x[0].get("year") or 0):
                 lab = LABELS.get(e["label"], e["label"])
-                tag = "" if e.get("label_source") == "gemini" else "(仮:引用意図より)"
+                tag = {"gemini": "", "manual": "(手動)"}.get(e.get("label_source"), "(仮:引用意図より)")
                 reason = f" — {html.escape(e['reason'])}" if e.get("reason") else ""
                 li.append(f"<li><b>{lab}</b>{tag}:{html.escape(other.get('title', ''))}"
                           f"({other.get('year') or ''}){reason}</li>")
@@ -265,7 +355,7 @@ class Pipeline:
                 continue
             related = set()
             for e in self.store.edges.values():
-                if e.get("label") is None:
+                if e.get("label") is None or e.get("hidden"):
                     continue
                 other = e["target"] if e["source"] == pid else e["source"] if e["target"] == pid else None
                 if other in active and self.store.papers[other].get("zotero_key"):
@@ -289,6 +379,7 @@ class Pipeline:
         self.sync_zotero()
         self.enrich()
         self.collect()
+        self.apply_corrections()
         self.score()
         if write_zotero:
             self.push_candidates()

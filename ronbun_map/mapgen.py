@@ -51,7 +51,7 @@ def build_graph(store, show_candidates=True):
                 "label": e.get("label"), "label_ja": LABELS.get(e.get("label") or "", "関係未判定"),
                 "label_source": e.get("label_source"), "reason": e.get("reason"),
                 "evidence": e.get("evidence"), "confidence": e.get("confidence"),
-                "contexts": e.get("contexts", []),
+                "contexts": e.get("contexts", []), "hidden": bool(e.get("hidden")),
             })
     return nodes, edges
 
@@ -59,7 +59,7 @@ def build_graph(store, show_candidates=True):
 def write_map(store, out_dir, title, show_candidates=True, map_id="main", maps=None):
     """1つのマップを out_dir/index.html と out_dir/graph.json に書く。maps は切り替え用の一覧。"""
     nodes, edges = build_graph(store, show_candidates)
-    data = {"id": map_id, "title": title, "maps": maps or [],
+    data = {"id": map_id, "title": title, "maps": maps or [], "seed_key": store.meta.get("seed_key"),
             "updated": (store.meta.get("updated_at") or store.meta.get("last_run") or "")[:10],
             "nodes": nodes, "edges": edges, "status_names": STATUS_JA}
     os.makedirs(out_dir, exist_ok=True)

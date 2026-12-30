@@ -33,13 +33,65 @@ def _from_legacy(cfg):
     }
 
 
+ROOT_COLLECTION = "論文マップ"   # Zoteroでこのコレクションの中に作ったサブコレクションが、それぞれ1つのマップになる
+INBOX_NAME = "受信箱"            # Zoteroで作ったマップの受信箱(マップのコレクションの中に自動で作る)
+
+
+def defaults_of(cfg):
+    if "projects" not in cfg:
+        cfg = _from_legacy(cfg)
+    return cfg.get("defaults") or {}
+
+
+def _build(d, p, pid, zotero_extra=None):
+    collect = {**BUILTIN["collect"], **(d.get("collect") or {}), **(p.get("collect") or {})}
+    collect["keywords"] = p.get("keywords", collect.get("keywords", []))
+    z = {
+        "seed_collection": p["seed_collection"],
+        "inbox_collection": p["inbox_collection"],
+        "accept_tag": p.get("accept_tag", d.get("accept_tag", BUILTIN["accept_tag"])),
+        "reject_tag": p.get("reject_tag", d.get("reject_tag", BUILTIN["reject_tag"])),
+        "note_tag": p.get("note_tag") or (LEGACY_NOTE_TAG if pid == "main" else f"{LEGACY_NOTE_TAG}:{pid}"),
+    }
+    z.update(zotero_extra or {})
+    return {
+        "id": pid,
+        "zotero": z,
+        "collect": collect,
+        "relate": {**BUILTIN["relate"], **(d.get("relate") or {}), **(p.get("relate") or {})},
+        "map": {"title": p.get("title") or pid,
+                "show_candidates": p.get("show_candidates", d.get("show_candidates", True))},
+    }
+
+
+def discover_projects(zotero, cfg, known):
+    """Zoteroの「論文マップ」コレクションの中のサブコレクションを、それぞれ1つのマップとして読む。
+    config.yaml にすでに書いてあるコレクションは除く。マップのidはZoteroのコレクションのキーから作る。"""
+    d = defaults_of(cfg)
+    root_name = d.get("map_root_collection", ROOT_COLLECTION)
+    cols = zotero.collections_full()
+    roots = [c["key"] for c in cols if c["name"] == root_name and not c["parent"]]
+    if not roots:
+        return []
+    known_seeds = {p["zotero"]["seed_collection"] for p in known}
+    out = []
+    for c in sorted(cols, key=lambda c: c["name"]):
+        if c["parent"] not in roots or c["name"] in known_seeds:
+            continue
+        pid = "z" + c["key"].lower()
+        out.append(copy.deepcopy(_build(d, {"seed_collection": c["name"], "inbox_collection": INBOX_NAME,
+                                            "title": c["name"]}, pid,
+                                        {"seed_key": c["key"], "inbox_inside_seed": True})))
+    return out
+
+
 def load_projects(cfg):
     """マップごとに、処理で使う形の設定(zotero/collect/relate/map)を作って返す。"""
     if "projects" not in cfg:
         cfg = _from_legacy(cfg)
     d = cfg.get("defaults") or {}
     out, seen_ids, seen_inbox = [], set(), set()
-    for p in cfg["projects"]:
+    for p in cfg.get("projects") or []:
         pid = str(p.get("id", "")).strip()
         if not re.fullmatch(r"[A-Za-z0-9_-]{1,40}", pid):
             raise SystemExit(f"config.yaml: id「{pid}」は半角英数字・-・_ で書いてください。")
@@ -53,22 +105,5 @@ def load_projects(cfg):
                              "マップごとに別の名前にしてください。")
         seen_ids.add(pid)
         seen_inbox.add(p["inbox_collection"])
-        collect = {**BUILTIN["collect"], **(d.get("collect") or {}), **(p.get("collect") or {})}
-        collect["keywords"] = p.get("keywords", collect.get("keywords", []))
-        out.append({
-            "id": pid,
-            "zotero": {
-                "seed_collection": p["seed_collection"],
-                "inbox_collection": p["inbox_collection"],
-                "accept_tag": p.get("accept_tag", d.get("accept_tag", BUILTIN["accept_tag"])),
-                "reject_tag": p.get("reject_tag", d.get("reject_tag", BUILTIN["reject_tag"])),
-                "note_tag": p.get("note_tag") or (LEGACY_NOTE_TAG if pid == "main" else f"{LEGACY_NOTE_TAG}:{pid}"),
-            },
-            "collect": collect,
-            "relate": {**BUILTIN["relate"], **(d.get("relate") or {}), **(p.get("relate") or {})},
-            "map": {"title": p.get("title") or pid,
-                    "show_candidates": p.get("show_candidates", d.get("show_candidates", True))},
-        })
-    if not out:
-        raise SystemExit("config.yaml: projects にマップが1つもありません。")
+        out.append(_build(d, p, pid))
     return copy.deepcopy(out)

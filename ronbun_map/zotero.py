@@ -43,17 +43,36 @@ class Zotero:
                 return out
             start += 100
 
-    def collections(self):
-        return {c["data"]["name"]: c["key"] for c in self._get_all("/collections")}
+    def collections_full(self):
+        """すべてのコレクション: [{key, name, parent}](parent は親コレクションのキー、最上位なら None)"""
+        return [{"key": c["key"], "name": c["data"]["name"], "parent": c["data"].get("parentCollection") or None}
+                for c in self._get_all("/collections")]
 
-    def ensure_collection(self, name):
-        cols = self.collections()
-        if name in cols:
-            return cols[name]
-        resp = self.http.request("POST", self.prefix + "/collections", headers=self.headers,
-                                 json=[{"name": name}])
+    def collections(self):
+        return {c["name"]: c["key"] for c in self.collections_full()}
+
+    def find_collection(self, name, parent=None):
+        for c in self.collections_full():
+            if c["name"] == name and (parent is None or c["parent"] == parent):
+                return c["key"]
+        return None
+
+    def ensure_collection(self, name, parent=None):
+        """コレクションを探し、なければ作る。parent を渡すと、その中のサブコレクションにする。"""
+        key = self.find_collection(name, parent)
+        if key:
+            return key
+        body = {"name": name}
+        if parent:
+            body["parentCollection"] = parent
+        resp = self.http.request("POST", self.prefix + "/collections", headers=self.headers, json=[body])
         resp.raise_for_status()
         return resp.json()["successful"]["0"]["key"]
+
+    def collection_notes(self, key):
+        """コレクションに直接入っている単独のノート(本文のHTML)。"""
+        return [i["data"].get("note", "") for i in self._get_all(f"/collections/{key}/items/top")
+                if i["data"].get("itemType") == "note"]
 
     def collection_items(self, key):
         """コレクション直下の論文(ノートや添付ファイルを除く)。"""

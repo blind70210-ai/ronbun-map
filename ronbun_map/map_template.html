@@ -5,41 +5,64 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>__TITLE__</title>
 <script src="https://cdn.jsdelivr.net/npm/cytoscape@3/dist/cytoscape.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js" defer></script>
 <style>
-  :root { --ink:#1f2328; --muted:#656d76; --line:#d8dee4; --bg:#f6f8fa; --accent:#0b5cad; }
+  :root { --ink:#1f2328; --muted:#656d76; --line:#d8dee4; --bg:#f6f8fa; --accent:#0b5cad; --warn:#9a6700; }
   * { box-sizing:border-box; }
-  body { margin:0; font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic UI",sans-serif; color:var(--ink); background:#fff; }
-  header { padding:10px 16px; border-bottom:1px solid var(--line); display:flex; flex-wrap:wrap; gap:8px 16px; align-items:center; }
+  body { margin:0; height:100vh; display:flex; flex-direction:column; font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic UI",sans-serif; color:var(--ink); background:#fff; }
+  header { padding:10px 16px; border-bottom:1px solid var(--line); display:flex; flex-wrap:wrap; gap:8px 14px; align-items:center; }
   header h1 { font-size:17px; margin:0; }
   header .stats { font-size:13px; color:var(--muted); }
+  header .spacer { flex:1; }
+  button.btn { padding:6px 12px; border:1px solid var(--line); border-radius:6px; background:#fff; font-size:13px; cursor:pointer; }
+  button.btn:hover { background:var(--bg); }
+  button.btn.primary { background:var(--accent); color:#fff; border-color:var(--accent); }
+  button.btn.on { background:#fff8c5; border-color:#d4a72c; }
   .toolbar { padding:8px 16px; border-bottom:1px solid var(--line); background:var(--bg); display:flex; flex-wrap:wrap; gap:8px 14px; align-items:center; font-size:13px; }
   .toolbar input[type=search] { padding:6px 8px; border:1px solid var(--line); border-radius:6px; min-width:200px; font-size:14px; }
   .toolbar label { display:inline-flex; align-items:center; gap:4px; cursor:pointer; white-space:nowrap; }
-  .toolbar select, .toolbar button { padding:5px 8px; border:1px solid var(--line); border-radius:6px; background:#fff; font-size:13px; }
-  .sw { display:inline-block; width:18px; height:4px; border-radius:2px; }
-  main { display:flex; height:calc(100vh - 96px); }
+  .toolbar select { padding:5px 8px; border:1px solid var(--line); border-radius:6px; background:#fff; font-size:13px; }
+  .legend { display:flex; flex-wrap:wrap; gap:6px 12px; align-items:center; }
+  .sw { display:inline-block; width:22px; height:0; border-top:3px solid; }
+  .sw.dash { border-top-style:dashed; }
+  #editbar { display:none; padding:6px 16px; background:#fff8c5; border-bottom:1px solid #d4a72c; font-size:13px; }
+  body.editing #editbar { display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+  main { display:flex; flex:1; min-height:0; }
   .cywrap { flex:1; min-width:0; position:relative; }
   #cy { position:absolute; inset:0; }
   .zoom { position:absolute; right:12px; bottom:12px; display:flex; flex-direction:column; gap:6px; z-index:5; }
   .zoom button { width:44px; height:40px; border:1px solid var(--line); border-radius:8px; background:#fff;
     font-size:18px; cursor:pointer; box-shadow:0 1px 3px rgba(0,0,0,.12); }
   .zoom button#zfit { font-size:12px; }
-  .zoom button:hover { background:var(--bg); }
   #mapSwitch { padding:5px 8px; border:1px solid var(--line); border-radius:6px; font-size:14px; max-width:60vw; }
-  aside { width:380px; border-left:1px solid var(--line); overflow:auto; padding:14px 16px; font-size:14px; line-height:1.6; }
+  aside { width:390px; border-left:1px solid var(--line); overflow:auto; padding:14px 16px; font-size:14px; line-height:1.6; }
   aside h2 { font-size:16px; margin:0 0 6px; line-height:1.4; }
+  aside h3 { font-size:14px; margin:14px 0 4px; }
   aside .meta { color:var(--muted); font-size:13px; }
-  aside .badge { display:inline-block; font-size:12px; padding:1px 8px; border-radius:10px; border:1px solid var(--line); margin-right:4px; }
+  .badge { display:inline-block; font-size:12px; padding:1px 8px; border-radius:10px; border:1px solid var(--line); margin-right:4px; }
   aside a { color:var(--accent); }
   aside ul { padding-left:18px; margin:6px 0; }
   aside li { margin-bottom:8px; }
-  aside li .rel { cursor:pointer; text-decoration:underline dotted; }
+  .rel { cursor:pointer; text-decoration:underline dotted; }
   aside blockquote { margin:4px 0; padding:4px 8px; border-left:3px solid var(--line); color:var(--muted); font-size:13px; }
-  aside details { margin-top:8px; }
   .hint { color:var(--muted); }
+  .editbox { margin-top:14px; padding:10px 12px; border:1px solid #d4a72c; border-radius:8px; background:#fffdf0; }
+  .editbox label { display:block; font-size:13px; margin:6px 0 2px; }
+  .editbox select, .editbox input { width:100%; padding:6px 8px; border:1px solid var(--line); border-radius:6px; font-size:14px; }
+  .editbox .row { display:flex; gap:8px; margin-top:10px; flex-wrap:wrap; }
+  .msg { font-size:13px; margin-top:6px; }
+  .msg.err { color:#cf222e; } .msg.ok { color:#1a7f37; }
+  dialog { border:1px solid var(--line); border-radius:12px; padding:18px 20px; max-width:440px; width:92vw; }
+  dialog h2 { font-size:17px; margin:0 0 10px; }
+  dialog label { display:block; font-size:13px; margin:10px 0 3px; }
+  dialog input { width:100%; padding:7px 9px; border:1px solid var(--line); border-radius:6px; font-size:14px; }
+  dialog .row { display:flex; gap:8px; margin-top:14px; justify-content:flex-end; flex-wrap:wrap; }
+  dialog p { font-size:13px; line-height:1.6; margin:6px 0; }
+  #qr svg { width:180px; height:180px; display:block; margin:8px auto; }
   @media (max-width: 800px) {
-    main { flex-direction:column; height:auto; }
-    .cywrap { height:65vh; flex:none; }
+    body { height:auto; display:block; }
+    main { flex-direction:column; }
+    .cywrap { height:62vh; flex:none; }
     aside { width:auto; border-left:none; border-top:1px solid var(--line); }
   }
 </style>
@@ -49,7 +72,15 @@
   <h1 id="title"></h1>
   <select id="mapSwitch" aria-label="マップの切り替え" hidden></select>
   <span class="stats" id="stats"></span>
+  <span class="spacer"></span>
+  <button type="button" class="btn" id="shareBtn">共有</button>
+  <button type="button" class="btn" id="editBtn">編集</button>
 </header>
+<div id="editbar">
+  <b>編集モード</b>
+  <span id="editMsg">線を押すと関係を直せます。論文を押すと、その論文から関係を追加できます。直した内容はすぐZoteroに保存され、翌朝の更新で正式に反映されます。</span>
+  <button type="button" class="btn" id="editEnd">編集を終える</button>
+</div>
 <div class="toolbar">
   <input type="search" id="q" placeholder="タイトル・著者で検索">
   <select id="layout" aria-label="並べ方">
@@ -57,56 +88,107 @@
     <option value="year">年代順(左が古い)に並べる</option>
   </select>
   <label><input type="checkbox" id="showCand" checked>候補(未判断)も表示</label>
-  <span id="labelFilters"></span>
+  <span class="legend" id="labelFilters"></span>
 </div>
 <main>
   <div class="cywrap">
-    <div id="cy" role="img" aria-label="論文どうしの引用関係の地図"></div>
+    <div id="cy" role="img" aria-label="論文どうしの関係の地図"></div>
     <div class="zoom" role="group" aria-label="拡大・縮小">
       <button type="button" id="zin" title="拡大(+キー)">＋</button>
       <button type="button" id="zout" title="縮小(-キー)">－</button>
       <button type="button" id="zfit" title="全体を表示(0キー)">全体</button>
     </div>
   </div>
-  <aside id="panel"><p class="hint">論文(丸)や関係(線)を押すと、ここに詳しい内容が出ます。<br>線は「引用する論文 → 引用される論文」の向きです。</p></aside>
+  <aside id="panel"></aside>
 </main>
+
+<dialog id="shareDlg">
+  <h2>このマップを共有</h2>
+  <p>URLを知っている人は誰でも見られます(編集はできません)。</p>
+  <label for="shareUrl">マップのURL</label>
+  <input id="shareUrl" readonly>
+  <div class="row"><button type="button" class="btn" id="copyUrl">URLをコピー</button>
+    <button type="button" class="btn" id="nativeShare" hidden>ほかのアプリで送る</button></div>
+  <div id="paperShare" hidden>
+    <label for="paperUrl">選んでいる論文を表示した状態のURL</label>
+    <input id="paperUrl" readonly>
+    <div class="row"><button type="button" class="btn" id="copyPaperUrl">このURLをコピー</button></div>
+  </div>
+  <div id="qr" aria-label="スマホで読み取るQRコード"></div>
+  <p class="msg" id="shareMsg"></p>
+  <div class="row"><button type="button" class="btn primary" id="shareClose">閉じる</button></div>
+</dialog>
+
+<dialog id="keyDlg">
+  <h2>編集モードを始める</h2>
+  <p>地図で直した関係をZoteroに保存するために、ZoteroのユーザーIDとAPIキーを入力します。入力した内容は、この端末のブラウザの中にだけ保存されます(地図のページやGitHubには載りません)。</p>
+  <p>キーは編集用に新しく作るのがおすすめです(zotero.org/settings/keys で、library・notes・write の3つにチェック)。そのキーを削除すれば、いつでも無効にできます。</p>
+  <label for="kUid">ZoteroのユーザーID(数字)</label>
+  <input id="kUid" inputmode="numeric" autocomplete="off">
+  <label for="kKey">APIキー</label>
+  <input id="kKey" type="password" autocomplete="off">
+  <p class="msg" id="keyMsg"></p>
+  <div class="row">
+    <button type="button" class="btn" id="keyForget">保存したキーを消す</button>
+    <button type="button" class="btn" id="keyCancel">やめる</button>
+    <button type="button" class="btn primary" id="keyOk">確かめて始める</button>
+  </div>
+  <p class="hint" style="margin-top:12px">キーを使わない方法もあります:直した内容を1行の文字としてコピーし、Zoteroの「関係の修正」ノートに自分で貼り付けます。</p>
+  <div class="row"><button type="button" class="btn" id="keyNo">キーを使わずに始める(コピー方式)</button></div>
+</dialog>
+
 <script type="application/json" id="data">__DATA__</script>
 <script>
 const DATA = JSON.parse(document.getElementById('data').textContent);
 const LABELS = {
-  supports:   {ja:'支持',               color:'#1a7f37'},
-  contradicts:{ja:'反論・批判',          color:'#cf222e'},
-  extends:    {ja:'拡張・発展',          color:'#8250df'},
-  uses_method:{ja:'方法・枠組みの借用',   color:'#bc4c00'},
-  compares:   {ja:'比較・対比',          color:'#0969da'},
-  background: {ja:'背景として言及',       color:'#8c959f'},
-  none:       {ja:'関係未判定',          color:'#c9d1d9'}
+  supports:   {ja:'支持',             verb:'を支持している',            color:'#1a7f37'},
+  contradicts:{ja:'反論・批判',        verb:'に反論・批判している',       color:'#cf222e'},
+  extends:    {ja:'拡張・発展',        verb:'を拡張・発展させている',     color:'#8250df'},
+  uses_method:{ja:'方法・枠組みの借用', verb:'の方法・枠組みを借りている', color:'#bc4c00'},
+  compares:   {ja:'比較・対比',        verb:'と比較・対比している',       color:'#0969da'},
+  background: {ja:'背景として言及',     verb:'に背景として言及している',   color:'#6e7781'},
+  none:       {ja:'関係未判定',        verb:'を引用している',             color:'#c9d1d9'}
 };
 const STATUS = {seed:'種', accepted:'採用', candidate:'候補(未判断)'};
+const SOURCE_JA = {gemini:'AIが引用文と要旨から判定', manual:'手動で設定',
+                   s2_intent:'仮の分類(引用意図から推定)', none:'未判定'};
+const esc = s => String(s??'').replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store = { get(k){ try { return JSON.parse(localStorage.getItem(k)); } catch(e){ return null; } },
+                set(k,v){ try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch(e){ return false; } },
+                del(k){ try { localStorage.removeItem(k); } catch(e){} } };
+const CRED_KEY = 'ronbunmap.zotero';
+
 document.getElementById('title').textContent = DATA.title;
 document.title = DATA.title;
-const nA = DATA.nodes.filter(n=>n.status!=='candidate').length;
-const nC = DATA.nodes.length - nA;
-document.getElementById('stats').textContent =
-  `種・採用 ${nA} 本 / 候補 ${nC} 本 / 関係 ${DATA.edges.length} 本 / 更新 ${DATA.updated}`;
-
 const byId = Object.fromEntries(DATA.nodes.map(n=>[n.id,n]));
-const deg = {};
-DATA.edges.forEach(e=>{ deg[e.target]=(deg[e.target]||0)+1; deg[e.source]=(deg[e.source]||0)+1; });
+const edgeById = Object.fromEntries(DATA.edges.map(e=>[e.id,e]));
+function updateStats(){
+  const nA = DATA.nodes.filter(n=>n.status!=='candidate').length;
+  const nE = DATA.edges.filter(e=>!e.hidden).length;
+  document.getElementById('stats').textContent =
+    `種・採用 ${nA} 本 / 候補 ${DATA.nodes.length - nA} 本 / 関係 ${nE} 本 / 更新 ${DATA.updated}`;
+}
+updateStats();
 
+// ---------- 地図 ----------
+function edgeData(e){
+  const L = LABELS[e.label] || LABELS.none;
+  return {id:e.id, source:e.source, target:e.target, label:e.label||'none', color:L.color,
+          guess: (e.label_source==='gemini' || e.label_source==='manual') ? 0 : 1,
+          manual: e.label_source==='manual' ? 1 : 0, hidden: e.hidden ? 1 : 0};
+}
+function nodeSize(id){
+  const d = DATA.edges.filter(e=>!e.hidden && (e.source===id || e.target===id)).length;
+  return 22 + Math.min(34, d*4);
+}
 const elements = [];
-DATA.nodes.forEach(n=>elements.push({group:'nodes', data:{
-  id:n.id, label:n.short, status:n.status, size: 22 + Math.min(34, (deg[n.id]||0)*4)}}));
-DATA.edges.forEach(e=>elements.push({group:'edges', data:{
-  id:e.id, source:e.source, target:e.target, label:e.label||'none',
-  color:(LABELS[e.label]||LABELS.none).color, guess: e.label_source!=='gemini' ? 1 : 0}}));
+DATA.nodes.forEach(n=>elements.push({group:'nodes', data:{id:n.id, label:n.short, status:n.status, size:nodeSize(n.id)}}));
+DATA.edges.forEach(e=>elements.push({group:'edges', data:edgeData(e)}));
 
 const cy = cytoscape({
   container: document.getElementById('cy'),
-  elements,
-  minZoom: 0.05,
-  maxZoom: 4,
-  wheelSensitivity: 1.5,   // マウスホイールでの拡大・縮小の速さ(以前は0.3)
+  elements, minZoom: 0.05, maxZoom: 4,
+  wheelSensitivity: 1.5,
   style: [
     {selector:'node', style:{
       'width':'data(size)','height':'data(size)','label':'data(label)',
@@ -115,11 +197,13 @@ const cy = cytoscape({
     {selector:'node[status="seed"]', style:{'background-color':'#0a2a4d','font-weight':'bold'}},
     {selector:'node[status="candidate"]', style:{'background-color':'#ffffff','border-width':2,
       'border-style':'dashed','border-color':'#8c959f','color':'#656d76'}},
-    {selector:'edge', style:{'width':2,'line-color':'data(color)','target-arrow-color':'data(color)',
+    {selector:'edge', style:{'width':2.5,'line-color':'data(color)','target-arrow-color':'data(color)',
       'target-arrow-shape':'triangle','curve-style':'bezier','arrow-scale':0.9}},
     {selector:'edge[guess=1]', style:{'line-style':'dashed'}},
+    {selector:'edge[manual=1]', style:{'width':4}},
     {selector:'.faded', style:{'opacity':0.12}},
     {selector:'.hit', style:{'border-width':4,'border-color':'#d4a72c','border-style':'solid'}},
+    {selector:'.pickfrom', style:{'border-width':5,'border-color':'#d4a72c','border-style':'solid'}},
     {selector:':selected', style:{'overlay-color':'#d4a72c','overlay-opacity':0.25,'overlay-padding':6}}
   ]
 });
@@ -137,37 +221,44 @@ if ((DATA.maps||[]).length > 1) {
   sw.addEventListener('change', ()=>{ location.href = sw.value; });
 }
 
-// 拡大・縮小のボタンとキー操作
+// 拡大・縮小
 function zoomBy(f){
-  const w = cy.width(), h = cy.height();
   cy.animate({zoom:{level: Math.min(cy.maxZoom(), Math.max(cy.minZoom(), cy.zoom()*f)),
-                    renderedPosition:{x:w/2, y:h/2}}}, {duration:150});
+                    renderedPosition:{x:cy.width()/2, y:cy.height()/2}}}, {duration:150});
 }
 document.getElementById('zin').addEventListener('click', ()=>zoomBy(1.5));
 document.getElementById('zout').addEventListener('click', ()=>zoomBy(1/1.5));
 document.getElementById('zfit').addEventListener('click', ()=>cy.animate({fit:{eles:cy.elements(':visible'), padding:30}}, {duration:200}));
 document.addEventListener('keydown', ev=>{
-  if (ev.target.closest('input,select,textarea')) return;
+  if (ev.target.closest('input,select,textarea,dialog')) return;
   if (ev.key==='+' || ev.key===';' || ev.key==='=') zoomBy(1.5);
   else if (ev.key==='-') zoomBy(1/1.5);
   else if (ev.key==='0') cy.fit(cy.elements(':visible'), 30);
+  else if (ev.key==='Escape') cancelPick();
 });
 
-// 関係の種類ごとの表示切り替え
-const present = new Set(DATA.edges.map(e=>e.label||'none'));
+// 凡例と表示の切り替え(関係の種類は、すべて常に表示)
 const lf = document.getElementById('labelFilters');
 Object.entries(LABELS).forEach(([k,v])=>{
-  if(!present.has(k)) return;
   const l = document.createElement('label');
-  l.innerHTML = `<input type="checkbox" data-k="${k}" checked><span class="sw" style="background:${v.color}"></span>${v.ja}`;
+  l.innerHTML = `<input type="checkbox" data-k="${k}" checked><span class="sw${k==='none'?' dash':''}" style="border-color:${v.color}"></span>${v.ja}`;
   lf.appendChild(l);
 });
+const note = document.createElement('span');
+note.className = 'hint';
+note.textContent = '(点線は仮の分類、太線は手動で設定)';
+lf.appendChild(note);
 function applyFilters(){
   const showCand = document.getElementById('showCand').checked;
   const on = new Set([...lf.querySelectorAll('input:checked')].map(i=>i.dataset.k));
+  const editing = document.body.classList.contains('editing');
   cy.batch(()=>{
     cy.nodes().forEach(n=>n.style('display', (!showCand && n.data('status')==='candidate') ? 'none':'element'));
-    cy.edges().forEach(e=>e.style('display', on.has(e.data('label')) ? 'element':'none'));
+    cy.edges().forEach(e=>{
+      const hid = e.data('hidden') && !editing;
+      e.style('display', (!hid && on.has(e.data('label'))) ? 'element':'none');
+      e.style('opacity', e.data('hidden') ? 0.35 : 1);
+    });
   });
 }
 lf.addEventListener('change', applyFilters);
@@ -175,9 +266,7 @@ document.getElementById('showCand').addEventListener('change', applyFilters);
 
 // 並べ方
 function runLayout(){
-  const mode = document.getElementById('layout').value;
-  if(mode==='year'){
-    // 年ごとに縦の列を作り、古い年を左に並べる(年の間隔は詰める)
+  if(document.getElementById('layout').value==='year'){
     const ys = [...new Set(DATA.nodes.map(n=>n.year||9999))].sort((a,b)=>a-b);
     const col = Object.fromEntries(ys.map((y,i)=>[y,i]));
     const count = {}, seen = {};
@@ -191,11 +280,9 @@ function runLayout(){
     cy.layout({name:'cose', animate:false, nodeRepulsion: 40000, idealEdgeLength: 170,
                nodeDimensionsIncludeLabels: true, padding:30}).run();
   }
-  // 論文が少ないときに拡大しすぎないようにする
   if(cy.zoom() > 1.1){ cy.zoom(1.1); cy.center(); }
 }
 document.getElementById('layout').addEventListener('change', runLayout);
-runLayout();
 
 // 検索
 document.getElementById('q').addEventListener('input', ev=>{
@@ -212,20 +299,30 @@ document.getElementById('q').addEventListener('input', ev=>{
   });
 });
 
-// 詳しい内容の表示
-const esc = s => String(s??'').replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// ---------- 詳しい内容 ----------
 const panel = document.getElementById('panel');
-function relLine(e, otherId, dir){
-  const o = byId[otherId], L = LABELS[e.label]||LABELS.none;
-  const guess = e.label_source==='gemini' ? '' : '(仮)';
-  return `<li><span class="badge" style="border-color:${L.color};color:${L.color}">${L.ja}${guess}</span>
-    <span class="rel" data-go="${esc(otherId)}">${esc(o.title)}</span> (${esc(o.year||'')})
+let current = null;   // {type:'node'|'edge', id}
+function intro(){
+  panel.innerHTML = `<p class="hint">論文(丸)や関係(線)を押すと、ここに詳しい内容が出ます。<br>
+    線は「引用する論文 → 引用される論文」の向きです。</p>`;
+}
+function badge(e){
+  const L = LABELS[e.label]||LABELS.none;
+  const tag = e.hidden ? '(非表示)' : e.label_source==='manual' ? '(手動)' : e.label_source==='gemini' ? '' : '(仮)';
+  return `<span class="badge" style="border-color:${L.color};color:${L.color}">${e.hidden?'関係なし':L.ja}${tag}</span>`;
+}
+function relLine(e, otherId){
+  const o = byId[otherId];
+  return `<li>${badge(e)} <span class="rel" data-go="${esc(otherId)}">${esc(o.title)}</span> (${esc(o.year||'')})
     ${e.reason?`<div>${esc(e.reason)}</div>`:''}
     ${e.evidence?`<blockquote>${esc(e.evidence)}</blockquote>`:''}</li>`;
 }
+function isEditing(){ return document.body.classList.contains('editing'); }
 function showNode(id){
-  const n = byId[id];
-  const outs = DATA.edges.filter(e=>e.source===id), ins = DATA.edges.filter(e=>e.target===id);
+  current = {type:'node', id};
+  const n = byId[id], editing = isEditing();
+  const vis = e => !e.hidden || editing;
+  const outs = DATA.edges.filter(e=>e.source===id && vis(e)), ins = DATA.edges.filter(e=>e.target===id && vis(e));
   const links = [];
   if(n.doi) links.push(`<a href="https://doi.org/${esc(n.doi)}" target="_blank" rel="noopener">論文を開く(DOI)</a>`);
   if(n.zotero_key) links.push(`<a href="zotero://select/library/items/${esc(n.zotero_key)}">Zoteroで開く</a>`);
@@ -239,31 +336,374 @@ function showNode(id){
     <div class="meta">${esc((n.authors||[]).slice(0,4).join(', '))}${(n.authors||[]).length>4?' ほか':''}
       ${n.year?' · '+esc(n.year):''}${n.venue?' · '+esc(n.venue):''}</div>
     <p>${links.join(' / ')}</p>${why}
-    <h3>この論文が引用している(${outs.length})</h3><ul>${outs.map(e=>relLine(e,e.target)).join('')||'<li class="hint">なし</li>'}</ul>
-    <h3>この論文を引用している(${ins.length})</h3><ul>${ins.map(e=>relLine(e,e.source)).join('')||'<li class="hint">なし</li>'}</ul>
+    ${editing?`<div class="editbox"><b>関係を追加</b><p class="hint">この論文から、別の論文への関係を足します。</p>
+      <div class="row"><button type="button" class="btn primary" id="startPick">相手の論文を選ぶ</button></div></div>`:''}
+    <h3>この論文が引用・言及している(${outs.length})</h3><ul>${outs.map(e=>relLine(e,e.target)).join('')||'<li class="hint">なし</li>'}</ul>
+    <h3>この論文を引用・言及している(${ins.length})</h3><ul>${ins.map(e=>relLine(e,e.source)).join('')||'<li class="hint">なし</li>'}</ul>
     ${n.abstract?`<details><summary>要旨</summary><p>${esc(n.abstract)}</p></details>`:''}`;
+  const sp = document.getElementById('startPick');
+  if(sp) sp.addEventListener('click', ()=>startPick(id));
+  setHash(id);
+}
+function labelOptions(selected, withHidden){
+  let s = Object.entries(LABELS).filter(([k])=>k!=='none')
+    .map(([k,v])=>`<option value="${k}"${k===selected?' selected':''}>${v.ja}</option>`).join('');
+  if(withHidden) s += `<option value="hidden"${selected==='hidden'?' selected':''}>関係なし(線を消す)</option>`;
+  return s;
 }
 function showEdge(id){
-  const e = DATA.edges.find(x=>x.id===id), L = LABELS[e.label]||LABELS.none;
+  current = {type:'edge', id};
+  const e = edgeById[id];
   const a = byId[e.source], b = byId[e.target];
-  panel.innerHTML = `<span class="badge" style="border-color:${L.color};color:${L.color}">${L.ja}</span>
-    <span class="hint">${e.label_source==='gemini'?'AIが引用文と要旨から判定':'仮の分類(引用意図から推定)または未判定'}${e.confidence?' · 確からしさ:'+({high:'高',medium:'中',low:'低'}[e.confidence]||''):''}</span>
+  const src = SOURCE_JA[e.label_source] || SOURCE_JA.none;
+  const conf = e.confidence ? ' · 確からしさ:' + ({high:'高',medium:'中',low:'低'}[e.confidence]||'') : '';
+  const cur = e.hidden ? 'hidden' : (e.label || 'supports');
+  panel.innerHTML = `${badge(e)}<span class="hint">${src}${e.label_source==='gemini'?conf:''}</span>
     <h2><span class="rel" data-go="${esc(e.source)}">${esc(a.title)}</span></h2>
-    <p class="hint">↓ が引用している</p>
+    <p class="hint">↓ ${e.manual_added?'(手動で追加した関係)':'が引用している'}</p>
     <h2><span class="rel" data-go="${esc(e.target)}">${esc(b.title)}</span></h2>
     ${e.reason?`<p>${esc(e.reason)}</p>`:''}
-    ${(e.contexts||[]).length?`<h3>引用文</h3>${e.contexts.map(c=>`<blockquote>${esc(c)}</blockquote>`).join('')}`:''}`;
+    ${(e.contexts||[]).length?`<h3>引用文</h3>${e.contexts.map(c=>`<blockquote>${esc(c)}</blockquote>`).join('')}`:''}
+    ${isEditing()?`<div class="editbox"><b>関係を直す</b>
+      <label for="fixLabel">正しい関係</label><select id="fixLabel">${labelOptions(cur, true)}</select>
+      <label for="fixMemo">メモ(任意:直した理由など)</label><input id="fixMemo" maxlength="120" value="${e.label_source==='manual'?esc(e.reason||''):''}">
+      <div class="row"><button type="button" class="btn primary" id="fixSave">${copyMode?'修正をコピー':'Zoteroに保存'}</button>
+      ${e.label_source==='manual'?'<button type="button" class="btn" id="fixUndo">手動の設定をやめる</button>':''}</div>
+      <p class="msg" id="fixMsg"></p></div>`:''}`;
+  const fs = document.getElementById('fixSave');
+  if(fs) fs.addEventListener('click', ()=>saveAndShow(e.source, e.target,
+      document.getElementById('fixLabel').value, document.getElementById('fixMemo').value, 'fixMsg'));
+  const fu = document.getElementById('fixUndo');
+  if(fu) fu.addEventListener('click', ()=>saveAndShow(e.source, e.target, 'auto', '', 'fixMsg'));
 }
 panel.addEventListener('click', ev=>{
   const t = ev.target.closest('[data-go]');
   if(!t) return;
-  const node = cy.getElementById(t.dataset.go);
+  focusNode(t.dataset.go);
+});
+function focusNode(id){
+  const node = cy.getElementById(id);
+  if(!node.length) return;
   cy.elements().unselect(); node.select();
   cy.animate({center:{eles:node}, zoom: Math.max(cy.zoom(), 1.2)}, {duration:300});
-  showNode(t.dataset.go);
+  showNode(id);
+}
+cy.on('tap','node', ev=>{
+  if(pickFrom){ finishPick(ev.target.id()); return; }
+  showNode(ev.target.id());
 });
-cy.on('tap','node', ev=>showNode(ev.target.id()));
-cy.on('tap','edge', ev=>showEdge(ev.target.id()));
+cy.on('tap','edge', ev=>{ if(!pickFrom) showEdge(ev.target.id()); });
+
+// ---------- 共有 ----------
+function baseUrl(){ return location.href.split('#')[0]; }
+function setHash(id){ try { history.replaceState(null, '', '#p=' + encodeURIComponent(id)); } catch(e){} }
+const shareDlg = document.getElementById('shareDlg');
+function copyText(text){
+  const done = ()=>{ document.getElementById('shareMsg').textContent = 'コピーしました'; };
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(done, ()=>fallbackCopy(text, done));
+  } else fallbackCopy(text, done);
+}
+function fallbackCopy(text, done){
+  const t = document.createElement('textarea'); t.value = text; document.body.appendChild(t); t.select();
+  try { document.execCommand('copy'); done(); } catch(e) {}
+  t.remove();
+}
+document.getElementById('shareBtn').addEventListener('click', ()=>{
+  const url = baseUrl();
+  document.getElementById('shareUrl').value = url;
+  document.getElementById('shareMsg').textContent = '';
+  const ps = document.getElementById('paperShare');
+  if(current && current.type==='node'){
+    document.getElementById('paperUrl').value = url + '#p=' + encodeURIComponent(current.id);
+    ps.hidden = false;
+  } else ps.hidden = true;
+  const qr = document.getElementById('qr');
+  qr.innerHTML = '';
+  if(window.qrcode){
+    try { const q = qrcode(0, 'M'); q.addData(url); q.make(); qr.innerHTML = q.createSvgTag(4, 8); } catch(e) {}
+  }
+  document.getElementById('nativeShare').hidden = !navigator.share;
+  shareDlg.showModal();
+});
+document.getElementById('copyUrl').addEventListener('click', ()=>copyText(document.getElementById('shareUrl').value));
+document.getElementById('copyPaperUrl').addEventListener('click', ()=>copyText(document.getElementById('paperUrl').value));
+document.getElementById('nativeShare').addEventListener('click', ()=>{
+  navigator.share({title: DATA.title, url: baseUrl()}).catch(()=>{});
+});
+document.getElementById('shareClose').addEventListener('click', ()=>shareDlg.close());
+
+// ---------- 編集(Zoteroの「関係の修正」ノートに保存) ----------
+const NOTE_TITLE = '関係の修正';
+const LINE_RE = /^\[関係\]\s*(\S+)\s+->\s+(\S+)\s+=\s+([a-z_]+)\s*(?:\|\s*([^|]*))?/;
+let cred = null, noteRef = null;   // noteRef: {key, version, html}
+let copyMode = false;              // Zoteroに直接書けないとき:修正の1行をコピーして、ノートに貼ってもらう
+const originals = {};              // 手で直す前の線の状態(取り消し用)
+const editBtn = document.getElementById('editBtn'), keyDlg = document.getElementById('keyDlg');
+
+function api(path, opt={}){
+  opt.headers = Object.assign({'Zotero-API-Key': cred.key, 'Zotero-API-Version': '3'}, opt.headers||{});
+  return fetch(`https://api.zotero.org/users/${encodeURIComponent(cred.uid)}${path}`, opt);
+}
+function shortName(id){ const n = byId[id]; return n ? n.short.replace(/\n/g,' ') : id; }
+function noteText(html){
+  const t = document.createElement('div');
+  t.innerHTML = html.replace(/<(br|\/p|\/li|\/div|\/h\d)[^>]*>/gi, '\n');
+  return t.textContent.split('\n').map(s=>s.trim()).filter(Boolean);
+}
+async function loadNote(){
+  if(!DATA.seed_key) throw new Error('このマップは、まだ編集に対応していません(翌朝の更新後に使えます)');
+  const r = await api(`/collections/${DATA.seed_key}/items/top?itemType=note&format=json&limit=100`);
+  if(r.status===403) throw new Error('キーに権限がありません(library・notes・write の3つが必要です)');
+  if(!r.ok) throw new Error(`Zoteroにつながりませんでした(${r.status})`);
+  noteRef = null;
+  for(const it of await r.json()){
+    const lines = noteText(it.data.note||'');
+    if(lines.length && lines[0].startsWith(NOTE_TITLE)){
+      noteRef = {key: it.key, version: it.version, html: it.data.note};
+      return lines.slice(1);
+    }
+  }
+  return [];
+}
+function applyLocal(src, dst, label, memo){
+  const id = `${src} > ${dst}`;
+  let e = edgeById[id];
+  if(label==='auto'){
+    if(!e) return;
+    if(originals[id]===null){   // 手で足した線は消す
+      cy.getElementById(id).remove(); delete edgeById[id];
+      DATA.edges.splice(DATA.edges.indexOf(e), 1);
+    } else if(originals[id]){
+      Object.assign(e, originals[id]); cy.getElementById(id).data(edgeData(e));
+    }
+    delete originals[id];
+    return;
+  }
+  if(!e){
+    if(!byId[src] || !byId[dst]) return;
+    e = {id, source:src, target:dst, contexts:[], manual_added:true, label:label, label_source:'manual'};
+    DATA.edges.push(e); edgeById[id] = e;
+    if(!(id in originals)) originals[id] = null;
+    cy.add({group:'edges', data:edgeData(e)});
+  } else if(!(id in originals) && e.label_source!=='manual'){
+    originals[id] = {label:e.label, label_source:e.label_source, reason:e.reason, hidden:e.hidden, confidence:e.confidence};
+  }
+  Object.assign(e, {label: label==='hidden' ? null : label, hidden: label==='hidden',
+                    label_source:'manual', reason: memo || '手動で設定', confidence:'high'});
+  cy.getElementById(id).data(edgeData(e));
+}
+async function overlay(){
+  const lines = await loadNote();
+  let n = 0;
+  for(const line of lines){
+    const m = LINE_RE.exec(line);
+    if(m && (LABELS[m[3]] || m[3]==='hidden' || m[3]==='auto')){ applyLocal(m[1], m[2], m[3], (m[4]||'').trim()); n++; }
+  }
+  cy.nodes().forEach(nd=>nd.data('size', nodeSize(nd.id())));
+  updateStats(); applyFilters();
+  return n;
+}
+async function saveFix(src, dst, label, memo, msgId){
+  const msg = document.getElementById(msgId);
+  const set = (t, cls)=>{ if(msg){ msg.textContent = t; msg.className = 'msg ' + (cls||''); } };
+  memo = (memo||'').replace(/[|\n\r]/g, ' ').trim().slice(0,120);
+  // 形式:[関係] 引用する側 -> される側 = 関係 | メモ | 論文名(人が読むため)
+  const line = `[関係] ${src} -> ${dst} = ${label} | ${memo} | ${shortName(src).replace(/\|/g,' ')} → ${shortName(dst).replace(/\|/g,' ')}`;
+  const p = `<p>${esc(line)}</p>`;
+  if(copyMode){
+    const ok = await copyLine(line);
+    applyLocal(src, dst, label, memo);
+    cy.nodes().forEach(nd=>nd.data('size', nodeSize(nd.id())));
+    updateStats(); applyFilters();
+    lastCopyNote = ok ? '修正の1行をコピーしました。Zoteroのマップのコレクションにある「関係の修正」ノート(なければ、1行目が「関係の修正」の新しいノート)の最後に貼り付けてください。'
+                      : '自動でコピーできませんでした。次の1行をZoteroの「関係の修正」ノートに貼り付けてください:' + line;
+    return true;
+  }
+  set('保存しています…');
+  try {
+    for(let attempt=0; attempt<2; attempt++){
+      if(attempt===1 || !noteRef) await loadNote();
+      let r;
+      if(noteRef){
+        r = await api(`/items/${noteRef.key}`, {method:'PATCH',
+          headers:{'Content-Type':'application/json','If-Unmodified-Since-Version':String(noteRef.version)},
+          body: JSON.stringify({note: noteRef.html + p})});
+        if(r.status===412) continue;   // 別の場所で書き換えられていたら読み直してもう一度
+        if(!r.ok) throw new Error(`保存できませんでした(${r.status})`);
+        noteRef.html += p;
+        noteRef.version = Number(r.headers.get('Last-Modified-Version')) || noteRef.version + 1;
+      } else {
+        const html = `<h1>${NOTE_TITLE}(論文マップ)</h1><p>地図の編集モードで直した関係の記録です。行を消すと、翌朝に元の判定に戻ります。</p>` + p;
+        r = await api('/items', {method:'POST', headers:{'Content-Type':'application/json'},
+          body: JSON.stringify([{itemType:'note', note: html, collections:[DATA.seed_key], tags:[]}])});
+        if(!r.ok) throw new Error(`保存できませんでした(${r.status})`);
+        const res = await r.json();
+        const ok = res.successful && res.successful['0'];
+        if(!ok) throw new Error('保存できませんでした(ノートを作れませんでした)');
+        noteRef = {key: ok.key, version: ok.version, html};
+      }
+      applyLocal(src, dst, label, memo);
+      cy.nodes().forEach(nd=>nd.data('size', nodeSize(nd.id())));
+      updateStats(); applyFilters();
+      return true;
+    }
+    throw new Error('ほかの場所で同時に書き換えられたため、保存できませんでした。もう一度押してください');
+  } catch(err){
+    if(/fetch|NetworkError|Load failed/i.test(String(err))) err = new Error('Zoteroにつながりませんでした。ネットワークを確かめるか、編集を終えて「キーを使わずに始める」(コピー方式)を使ってください');
+    set(err.message, 'err');
+    return false;
+  }
+}
+let lastCopyNote = '';
+function copyLine(text){
+  return new Promise(res=>{
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(()=>res(true), ()=>res(fallbackCopyOk(text)));
+    } else res(fallbackCopyOk(text));
+  });
+}
+function fallbackCopyOk(text){
+  const t = document.createElement('textarea'); t.value = text; document.body.appendChild(t); t.select();
+  let ok = false; try { ok = document.execCommand('copy'); } catch(e) {}
+  t.remove(); return ok;
+}
+// 保存のあと、線(または、線が消えたときは引用する側の論文)を表示し直す
+async function saveAndShow(src, dst, label, memo, msgId){
+  if(!await saveFix(src, dst, label, memo, msgId)) return;
+  const id = `${src} > ${dst}`;
+  const text = copyMode ? lastCopyNote : 'Zoteroに保存しました(翌朝の更新で正式に反映されます)';
+  if(edgeById[id]){
+    cy.elements().unselect(); cy.getElementById(id).select(); showEdge(id);
+    const m = document.getElementById('fixMsg');
+    if(m){ m.textContent = text; m.className = 'msg ok'; }
+  } else {
+    showNode(src);
+    panel.insertAdjacentHTML('afterbegin', `<p class="msg ok">${esc(text)}</p>`);
+  }
+}
+
+// 関係の追加:論文A → 論文B
+let pickFrom = null;
+function startPick(id){
+  pickFrom = id;
+  cy.getElementById(id).addClass('pickfrom');
+  document.getElementById('editMsg').innerHTML = `「${esc(shortName(id))}」からの関係を追加します。<b>相手の論文を地図で押してください。</b>`;
+  panel.innerHTML = `<p><b>相手の論文を地図で押してください。</b></p>
+    <div class="row"><button type="button" class="btn" id="cancelPick">やめる</button></div>`;
+  document.getElementById('cancelPick').addEventListener('click', cancelPick);
+}
+function cancelPick(){
+  if(!pickFrom) return;
+  cy.getElementById(pickFrom).removeClass('pickfrom');
+  const id = pickFrom; pickFrom = null;
+  document.getElementById('editMsg').textContent = '線を押すと関係を直せます。論文を押すと、その論文から関係を追加できます。直した内容はすぐZoteroに保存され、翌朝の更新で正式に反映されます。';
+  showNode(id);
+}
+function finishPick(target){
+  const src = pickFrom;
+  if(target===src) return;
+  cy.getElementById(src).removeClass('pickfrom');
+  pickFrom = null;
+  document.getElementById('editMsg').textContent = '線を押すと関係を直せます。論文を押すと、その論文から関係を追加できます。直した内容はすぐZoteroに保存され、翌朝の更新で正式に反映されます。';
+  const a = byId[src], b = byId[target];
+  panel.innerHTML = `<h2>関係を追加</h2>
+    <p><span class="rel" data-go="${esc(src)}">${esc(a.title)}</span></p>
+    <div class="editbox">
+      <label for="addLabel">は、次の論文…</label><select id="addLabel">${labelOptions('supports', false)}</select>
+      <p id="addPreview" class="hint"></p>
+      <label for="addMemo">メモ(任意:根拠など)</label><input id="addMemo" maxlength="120">
+      <div class="row"><button type="button" class="btn primary" id="addSave">${copyMode?'修正をコピー':'Zoteroに保存'}</button>
+        <button type="button" class="btn" id="addSwap">向きを逆にする</button>
+        <button type="button" class="btn" id="addCancel">やめる</button></div>
+      <p class="msg" id="addMsg"></p></div>
+    <p><span class="rel" data-go="${esc(target)}">${esc(b.title)}</span></p>`;
+  let s = src, t = target;
+  const preview = ()=>{
+    const v = LABELS[document.getElementById('addLabel').value];
+    document.getElementById('addPreview').textContent = `「${shortName(s)}」は「${shortName(t)}」${v.verb}`;
+  };
+  preview();
+  document.getElementById('addLabel').addEventListener('change', preview);
+  document.getElementById('addSwap').addEventListener('click', ()=>{ [s,t]=[t,s]; preview(); });
+  document.getElementById('addCancel').addEventListener('click', ()=>showNode(src));
+  document.getElementById('addSave').addEventListener('click', ()=>
+    saveAndShow(s, t, document.getElementById('addLabel').value, document.getElementById('addMemo').value, 'addMsg'));
+}
+
+// 編集モードの開始・終了
+async function startEditing(){
+  document.body.classList.add('editing');
+  editBtn.classList.add('on'); editBtn.textContent = '編集中';
+  if(copyMode){
+    document.getElementById('editMsg').textContent = 'コピー方式:線や論文を押して関係を直すと、修正の1行がコピーされます。Zoteroの「関係の修正」ノートに貼り付けると、翌朝の更新で反映されます。';
+  } else try {
+    const n = await overlay();
+    document.getElementById('editMsg').textContent = (n ? `Zoteroに保存済みの修正 ${n} 件を表示しています。` : '') +
+      '線を押すと関係を直せます。論文を押すと、その論文から関係を追加できます。直した内容はすぐZoteroに保存され、翌朝の更新で正式に反映されます。';
+  } catch(err){ document.getElementById('editMsg').textContent = err.message; }
+  applyFilters();
+  if(current) (current.type==='node' ? showNode(current.id) : showEdge(current.id));
+}
+function endEditing(){
+  cancelPick();
+  document.body.classList.remove('editing');
+  editBtn.classList.remove('on'); editBtn.textContent = '編集';
+  applyFilters();
+  if(current) (current.type==='node' ? showNode(current.id) : showEdge(current.id));
+}
+editBtn.addEventListener('click', ()=>{
+  if(isEditing()){ endEditing(); return; }
+  copyMode = false;
+  const saved = store.get(CRED_KEY);
+  document.getElementById('kUid').value = saved ? saved.uid : '';
+  document.getElementById('kKey').value = saved ? saved.key : '';
+  document.getElementById('keyMsg').textContent = '';
+  keyDlg.showModal();
+});
+document.getElementById('editEnd').addEventListener('click', endEditing);
+document.getElementById('keyCancel').addEventListener('click', ()=>keyDlg.close());
+document.getElementById('keyForget').addEventListener('click', ()=>{
+  store.del(CRED_KEY); cred = null;
+  document.getElementById('kUid').value = ''; document.getElementById('kKey').value = '';
+  document.getElementById('keyMsg').textContent = 'この端末に保存したキーを消しました';
+});
+document.getElementById('keyOk').addEventListener('click', async ()=>{
+  const uid = document.getElementById('kUid').value.trim(), key = document.getElementById('kKey').value.trim();
+  const m = document.getElementById('keyMsg');
+  if(!/^\d+$/.test(uid) || !key){ m.textContent = 'ユーザーID(数字)とAPIキーを入れてください'; m.className='msg err'; return; }
+  cred = {uid, key};
+  m.textContent = '確かめています…'; m.className = 'msg';
+  try {
+    const k = await fetch('https://api.zotero.org/keys/current', {headers:{'Zotero-API-Key': key, 'Zotero-API-Version':'3'}});
+    if(!k.ok) throw new Error('APIキーが正しくないようです');
+    const info = await k.json();
+    if(String(info.userID) !== uid) throw new Error('ユーザーIDとAPIキーの組み合わせが違うようです');
+    const acc = (info.access && info.access.user) || {};
+    if(!acc.library || !acc.notes || !acc.write) throw new Error('キーの権限が足りません(library・notes・write の3つにチェックしたキーを使ってください)');
+    store.set(CRED_KEY, cred);
+    keyDlg.close();
+    startEditing();
+  } catch(err){
+    cred = null;
+    m.textContent = /fetch|NetworkError|Load failed/i.test(String(err))
+      ? 'Zoteroに直接つながりませんでした(ネットワーク、またはブラウザの制限)。「キーを使わずに始める」で、コピー方式を使えます。'
+      : err.message;
+    m.className = 'msg err';
+  }
+});
+document.getElementById('keyNo').addEventListener('click', ()=>{
+  copyMode = true; cred = null;
+  keyDlg.close();
+  startEditing();
+});
+
+// ---------- はじめの表示 ----------
+runLayout();
+intro();
+applyFilters();
+const h = decodeURIComponent((location.hash.match(/^#p=(.+)$/)||[])[1]||'');
+if(h && byId[h]) setTimeout(()=>focusNode(h), 50);
 </script>
 </body>
 </html>
