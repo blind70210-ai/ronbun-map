@@ -44,10 +44,8 @@ def parse_corrections(notes):
     return out
 
 
-def zotero_keywords(zotero, seed_key, seed_items, zc):
-    """Zoteroだけで決められる関心キーワード。
-    1) マップのコレクションに「キーワード」で始まる単独ノートがあれば、その中の語(1行に1つ、または読点区切り)
-    2) なければ、種の論文に付いているタグ(このシステムのタグは除く)"""
+def note_keywords(zotero, seed_key):
+    """マップのコレクションにある「キーワード」で始まる単独ノートの語(1行に1つ、または読点区切り)。なければ None。"""
     for note in zotero.collection_notes(seed_key):
         lines = note_lines(note)
         if lines and lines[0].startswith(KEYWORD_NOTE_TITLE):
@@ -55,6 +53,11 @@ def zotero_keywords(zotero, seed_key, seed_items, zc):
             for line in lines[1:]:
                 words += [w.strip(" ・-") for w in re.split(r"[、,，/]", line)]
             return list(dict.fromkeys(w for w in words if w))[:30]
+    return None
+
+
+def tag_keywords(seed_items, zc):
+    """種の論文に付いているタグ(このシステムのタグは除く)。"""
     skip = {zc.get("accept_tag"), zc.get("reject_tag")}
     tags = []
     for item in seed_items:
@@ -63,6 +66,12 @@ def zotero_keywords(zotero, seed_key, seed_items, zc):
             if name and name not in skip and not name.startswith("論文マップ"):
                 tags.append(name)
     return list(dict.fromkeys(tags))[:30]
+
+
+def zotero_keywords(zotero, seed_key, seed_items, zc):
+    """Zoteroで作ったマップのキーワード: ノートがあればノート、なければタグ。"""
+    words = note_keywords(zotero, seed_key)
+    return words if words is not None else tag_keywords(seed_items, zc)
 
 
 def _is_cjk(s):
@@ -117,9 +126,14 @@ class Pipeline:
         self.store.meta["seed_key"] = seed_key
         seen = set()
         seed_items = self.zotero.collection_items(seed_key)
+        # キーワードはZoteroのノートで変えられる(config.yaml で決めたマップも、ノートがあればノートを優先)
         if zc.get("inbox_inside_seed"):
             self.cfg["collect"]["keywords"] = zotero_keywords(self.zotero, seed_key, seed_items, zc)
-            self.log(f"キーワード: {'、'.join(self.cfg['collect']['keywords']) or '(なし)'}")
+        else:
+            words = note_keywords(self.zotero, seed_key)
+            if words is not None:
+                self.cfg["collect"]["keywords"] = words
+        self.log(f"キーワード: {'、'.join(self.cfg['collect']['keywords']) or '(なし)'}")
         for item in seed_items:
             pid = self.store.upsert(zotero_item_to_paper(item), status="seed", overwrite_title=True)
             self.store.papers[pid]["status"] = "seed"
@@ -167,7 +181,25 @@ class Pipeline:
                 self.store.attach(pid, found)
 
     # ---------- ③ 参考文献をたどって集める ----------
+    def _s2_refs(self, p):
+        """Semantic Scholarの参考文献(引用文・引用意図つき)。失敗したら None を返し、次回にやり直す。"""
+        try:
+            refs = self.s2.references(doi=p.get("doi"), title=None if p.get("doi") else p.get("title"))
+            p["s2_tried"] = True
+            return refs
+        except Exception as e:  # noqa: BLE001
+            self.report["errors"].append(f"Semantic Scholar取得失敗(次回やり直します): {p.get('title')}: {e}")
+            return None
+
     def collect(self):
+        # 以前Semantic Scholarから取れなかった論文は、引用文・引用意図だけ取り直す(1回10本まで)
+        retry = [pid for pid in sorted(self.store.active_ids())
+                 if self.store.papers[pid].get("refs_fetched") and not self.store.papers[pid].get("s2_tried")][:10]
+        for pid in retry:
+            p = self.store.papers[pid]
+            for ref in self._s2_refs(p) or []:
+                dst = self.store.upsert(ref["paper"])
+                self.store.add_edge(pid, dst, ref["contexts"], ref["intents"], ref["influential"])
         for pid in sorted(self.store.active_ids()):
             if pid not in self.store.papers:
                 continue
@@ -175,11 +207,7 @@ class Pipeline:
             if p.get("refs_fetched"):
                 continue
             oa_refs = p.get("oa_refs") or []
-            try:
-                s2_refs = self.s2.references(doi=p.get("doi"), title=None if p.get("doi") else p.get("title"))
-            except Exception as e:  # noqa: BLE001
-                self.report["errors"].append(f"Semantic Scholar取得失敗: {p.get('title')}: {e}")
-                s2_refs = None
+            s2_refs = self._s2_refs(p)
             try:
                 metas = self.oa.many(oa_refs) if oa_refs else {}
             except Exception as e:  # noqa: BLE001
@@ -224,8 +252,14 @@ class Pipeline:
         pool = [(pid, p) for pid, p in self.store.papers.items()
                 if p["status"] == "pool" and p.get("score", 0) >= c["min_score"]]
         pool.sort(key=lambda x: (-x[1]["score"], -(x[1].get("cited_by_count") or 0)))
-        pool = pool[:c["max_new_candidates_per_run"]]
+        # 受信箱に未判断の候補がたまっているときは、追加を控える(毎朝の実行で受信箱があふれないように)
+        waiting = sum(1 for p in self.store.papers.values() if p["status"] == "candidate")
+        room = max(0, c.get("max_pending_candidates", 20) - waiting)
+        pool = pool[:min(c["max_new_candidates_per_run"], room)]
         if not pool:
+            if waiting:
+                self.report["pending_note"] = (f"受信箱に未判断の候補が {waiting} 本あるため、新しい候補の追加を控えました。"
+                                               "採用・不採用のタグを付けると、次の実行で新しい候補が届きます。")
             return
         items = [paper_to_zotero_item(p, self.inbox_key) for _, p in pool]
         keys = self.zotero.create_items(items)

@@ -112,7 +112,8 @@ def write_report(report, path, store):
         body = "\n".join(f"- {r}" for r in rows) if rows else "- (なし)"
         return f"## {title}\n\n{body}\n"
     parts = [f"# 実行レポート({store.meta.get('last_run', '')})\n",
-             section("Zoteroに追加した新しい候補", report["new_candidates"]),
+             section("Zoteroに追加した新しい候補",
+                     report["new_candidates"] or ([report["pending_note"]] if report.get("pending_note") else [])),
              section("今回「採用」になった論文", report["accepted"]),
              section("今回「不採用」になった論文", report["rejected"]),
              section("参考文献を取得できなかった論文(日本語論文に多い)", report["no_refs"]),

@@ -8,7 +8,7 @@ BUILTIN = {
     "accept_tag": "採用",
     "reject_tag": "不採用",
     "show_candidates": True,
-    "collect": {"max_new_candidates_per_run": 15, "min_score": 5, "weight_cited_by_accepted": 3,
+    "collect": {"max_new_candidates_per_run": 15, "max_pending_candidates": 20, "min_score": 5, "weight_cited_by_accepted": 3,
                 "weight_keyword": 2, "max_keyword_bonus": 6, "keywords": []},
     "relate": {"gemini_model": "gemini-flash-latest", "batch_size": 8, "max_requests_per_run": 15,
                "seconds_between_requests": 13},
