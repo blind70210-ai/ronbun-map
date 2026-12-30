@@ -554,8 +554,8 @@
   }
  },
  "meta": {
-  "last_run": "2026-12-30T10:32:49Z",
-  "updated_at": "2026-12-30T10:32:49Z"
+  "last_run": "2026-12-30T10:52:13Z",
+  "updated_at": "2026-12-30T10:52:13Z"
  },
  "papers": {
   "doi:10.1002/tl.111": {
@@ -772,8 +772,9 @@
    "cited_by_count": 53,
    "doi": "10.1007/s11423-015-9421-6",
    "openalex_id": "W2289777704",
+   "pushed_at": "2026-12-30T10:52:11Z",
    "score": 6.2,
-   "status": "pool",
+   "status": "candidate",
    "title": "Investigating peer review as a systemic pedagogy for developing the design knowledge, skills, and dispositions of novice instructional design students",
    "venue": "Educational Technology Research and Development",
    "why": {
@@ -785,7 +786,8 @@
     ]
    },
    "work_type": "article",
-   "year": 2016
+   "year": 2016,
+   "zotero_key": "78JZUAUZ"
   },
   "doi:10.1007/s11423-016-9469-y": {
    "added_at": "2026-12-30T10:32:42Z",
@@ -819,8 +821,9 @@
    "cited_by_count": 59,
    "doi": "10.1007/s11423-017-9544-z",
    "openalex_id": "W2766494419",
+   "pushed_at": "2026-12-30T10:52:11Z",
    "score": 6.2,
-   "status": "pool",
+   "status": "candidate",
    "title": "A technological pedagogical content knowledge based instructional design model: a third version implementation study in a technology integration course",
    "venue": "Educational Technology Research and Development",
    "why": {
@@ -832,7 +835,8 @@
     ]
    },
    "work_type": "article",
-   "year": 2017
+   "year": 2017,
+   "zotero_key": "68PWRQ3U"
   },
   "doi:10.1007/s11423-018-9596-8": {
    "added_at": "2026-12-30T10:32:42Z",
@@ -867,8 +871,9 @@
    "cited_by_count": 35,
    "doi": "10.1007/s11423-019-09687-y",
    "openalex_id": "W2961441176",
+   "pushed_at": "2026-12-30T10:52:11Z",
    "score": 6.0,
-   "status": "pool",
+   "status": "candidate",
    "title": "The influence of multimedia development knowledge and workplace pressures on the design decisions of the instructional designer",
    "venue": "Educational Technology Research and Development",
    "why": {
@@ -880,7 +885,8 @@
     ]
    },
    "work_type": "article",
-   "year": 2019
+   "year": 2019,
+   "zotero_key": "IEJNM47I"
   },
   "doi:10.1007/s11423-020-09735-y": {
    "added_at": "2026-12-30T10:32:42Z",
@@ -964,8 +970,9 @@
    "cited_by_count": 20,
    "doi": "10.1007/s11528-018-0302-9",
    "openalex_id": "W2805876104",
+   "pushed_at": "2026-12-30T10:52:11Z",
    "score": 5.9,
-   "status": "pool",
+   "status": "candidate",
    "title": "The Perceived Value of Informal, Peer Critique in the Instructional Design Studio",
    "venue": "TechTrends",
    "why": {
@@ -977,7 +984,8 @@
     ]
    },
    "work_type": "article",
-   "year": 2018
+   "year": 2018,
+   "zotero_key": "4ZN2C3CB"
   },
   "doi:10.1007/s11528-018-0368-4": {
    "added_at": "2026-12-30T10:32:42Z",
@@ -988,8 +996,9 @@
    "cited_by_count": 12,
    "doi": "10.1007/s11528-018-0368-4",
    "openalex_id": "W2910583853",
+   "pushed_at": "2026-12-30T10:52:11Z",
    "score": 5.7,
-   "status": "pool",
+   "status": "candidate",
    "title": "Graduate Students Using Concept Mapping to Visualize Instructional Design Processes",
    "venue": "TechTrends",
    "why": {
@@ -1001,7 +1010,8 @@
     ]
    },
    "work_type": "article",
-   "year": 2019
+   "year": 2019,
+   "zotero_key": "G9S7E88P"
   },
   "doi:10.1007/s11528-020-00539-8": {
    "added_at": "2026-12-30T10:32:42Z",
@@ -1012,8 +1022,9 @@
    "cited_by_count": 79,
    "doi": "10.1007/s11528-020-00539-8",
    "openalex_id": "W3047629247",
+   "pushed_at": "2026-12-30T10:52:11Z",
    "score": 6.3,
-   "status": "pool",
+   "status": "candidate",
    "title": "An Examination of the Systemic Reach of Instructional Design Models: a Systematic Review",
    "venue": "TechTrends",
    "why": {
@@ -1025,17 +1036,18 @@
     ]
    },
    "work_type": "review",
-   "year": 2020
+   "year": 2020,
+   "zotero_key": "MEW6426C"
   },
   "doi:10.1007/s11528-022-00830-w": {
    "added_at": "2026-12-30T10:32:40Z",
    "authors": [
-    "Xu Meimei",
-    "Stefaniak Jill"
+    "Meimei Xu",
+    "Jill Stefaniak"
    ],
    "cited_by_count": 15,
    "doi": "10.1007/s11528-022-00830-w",
-   "note_hash": "bb422a02977029f36ade72d276ee6041828ccf19",
+   "note_hash": "3b60cfa009ce3dc2eded03423852ecf61b5c024c",
    "oa_checked": true,
    "oa_refs": [
     "W21191411",
@@ -1115,8 +1127,9 @@
    "cited_by_count": 54,
    "doi": "10.1007/s12528-018-9170-8",
    "openalex_id": "W2791923055",
+   "pushed_at": "2026-12-30T10:52:11Z",
    "score": 6.2,
-   "status": "pool",
+   "status": "candidate",
    "title": "Supporting the development of collaboration and feedback skills in instructional designers",
    "venue": "Journal of Computing in Higher Education",
    "why": {
@@ -1128,7 +1141,8 @@
     ]
    },
    "work_type": "article",
-   "year": 2018
+   "year": 2018,
+   "zotero_key": "B3QQ85F7"
   },
   "doi:10.1016/j.cogpsych.2013.12.004": {
    "added_at": "2026-12-30T10:32:42Z",
@@ -1534,8 +1548,9 @@
    "cited_by_count": 8850,
    "doi": "10.1093/oso/9780195059731.001.0001",
    "openalex_id": "W4388250340",
+   "pushed_at": "2026-12-30T10:52:11Z",
    "score": 5.0,
-   "status": "pool",
+   "status": "candidate",
    "title": "Apprenticeship in Thinking: Cognitive Development in Social Context",
    "why": {
     "cited_by": [
@@ -1544,7 +1559,8 @@
     "keywords": []
    },
    "work_type": "book",
-   "year": 1990
+   "year": 1990,
+   "zotero_key": "SSVQQS5T"
   },
   "doi:10.1097/00006199-196807000-00014": {
    "abstract": "Most writing on sociological method has been concerned with how accurate facts can be obtained and how theory can thereby be more rigorously tested. In The Discovery of Grounded Theory, Barney Glaser and Anselm Strauss address the equally Important enterprise of how the discovery of theory from data--systematically obtained and analyzed in social research--can be furthered. The discovery of theory from data--grounded theory--is a major task confronting sociology, for such a theory fits empirical situations, and is understandable to sociologists and laymen alike. Most important, it provides relevant predictions, explanations, interpretations, and applications. In Part I of the book, Generation Theory by Comparative Analysis, the authors present a strategy whereby sociologists can facilitate the discovery of grounded theory, both substantive and formal. This strategy involves the systematic choice and study of several comparison groups. In Part II, The Flexible Use of Data, the generation of theory from qualitative, especially documentary, and quantitative data Is considered. In Part III, Implications of Grounded Theory, Glaser and Strauss examine the credibility of grounded theory. The Discovery of Grounded Theory is directed toward improving social scientists' capacity for generating theory that will be relevant to their research. While aimed primarily at sociologists, it will be useful to anyone Interested In studying social phenomena--political, educational, economic, indus",
@@ -1557,8 +1573,9 @@
    "cited_by_count": 18581,
    "doi": "10.1097/00006199-196807000-00014",
    "openalex_id": "W2146691185",
+   "pushed_at": "2026-12-30T10:52:11Z",
    "score": 5.0,
-   "status": "pool",
+   "status": "candidate",
    "title": "The Discovery of Grounded Theory; Strategies for Qualitative Research",
    "venue": "Nursing Research",
    "why": {
@@ -1568,7 +1585,8 @@
     "keywords": []
    },
    "work_type": "article",
-   "year": 1968
+   "year": 1968,
+   "zotero_key": "GI957FGW"
   },
   "doi:10.1108/ijilt-09-2017-0084": {
    "abstract": "Purpose The purpose of this paper is to advance the understanding of teachers’ reframing of practice in digital contexts by analysing teachers’ pedagogical reasoning processes as they explore ways of using information and communication technologies (ICT) to create added pedagogical value. Design/methodology/approach A design-based research (DBR) approach is employed, in which the on-site researcher collaborates with eight teachers of English as a foreign language in four Swedish schools over a period of two years. Multiple data sources are included for thematic coding and analysis. The technological pedagogical content knowledge (TPACK) framework is used as a conceptual construct in the analysis. Findings The findings show that teachers’ pedagogical reasoning is a complex and multidimensional process and is closely integrated with teachers’ reframing of practice. Common characteristics in the teachers’ reframing of practice are identified. The results highlight the reciprocal relationship between developments in teachers’ pedagogical reasoning and TPACK development and the need for a distinction between general and specific, theoretical and practical TPACK. Research limitations/implications An increased focus on TPACK research on teachers’ pedagogical reasoning is required. DBR is a relevant approach for this. Practical implications The pedagogical uses of ICT identified as adding value could benefit teachers in other contexts. Originality/value Rich data from multiple design",
@@ -1652,8 +1670,9 @@
    "cited_by_count": 67,
    "doi": "10.1177/003172170308400814",
    "openalex_id": "W2012098241",
+   "pushed_at": "2026-12-30T10:52:11Z",
    "score": 6.2,
-   "status": "pool",
+   "status": "candidate",
    "title": "Altering the Structure and Culture of American Public Schools",
    "venue": "Phi Delta Kappan",
    "why": {
@@ -1665,7 +1684,8 @@
     ]
    },
    "work_type": "article",
-   "year": 2003
+   "year": 2003,
+   "zotero_key": "HI9HDHTE"
   },
   "doi:10.1177/003172170408500710": {
    "abstract": "Lesson study is no longer foreign to teachers in the U.S., who are increasingly adopting the practice themselves. But, Ms. Chokshi and Ms. Fernandez are finding, they may lack the nuanced understanding that is necessary to use lesson study in the way that it was intended. RECENTLY, there has been a rapid proliferation of lesson study groups in the United States.1 Since deep knowledge about lesson study is rare in the U.S., it is likely that some of these groups have an incomplete understanding of this Japanese practice. Some may focus on structural aspects of the process of lesson study or may mimic its superficial features, while ignoring the underlying rationale for them.2 Our purpose here is to clarify some of the guiding principles behind the process of lesson study by identifying three categories of challenges that U.S. practitioners of lesson study may encounter at different developmental stages in their learning about the process. We wish to help lesson study practitioners focus on core principles and more coherently define the purpose of their lesson study work, so that they can move beyond its procedural aspects toward richer, more sustainable practice. Challenges to Launching Lesson Study: Common Concerns and Assumptions In this section, we describe cultural and logistical roadblocks that some individuals perceive when they first encounter lesson study. By addressing these concerns and false assumptions here, we hope to offer both a justification and a rationale for",
@@ -1754,8 +1774,9 @@
    "cited_by_count": 29417,
    "doi": "10.1177/1609406917733847",
    "openalex_id": "W2763766763",
+   "pushed_at": "2026-12-30T10:52:11Z",
    "score": 5.0,
-   "status": "pool",
+   "status": "candidate",
    "title": "Thematic Analysis: Striving to Meet the Trustworthiness Criteria",
    "venue": "International Journal of Qualitative Methods",
    "why": {
@@ -1765,7 +1786,8 @@
     "keywords": []
    },
    "work_type": "article",
-   "year": 2017
+   "year": 2017,
+   "zotero_key": "24ICJ27M"
   },
   "doi:10.1191/1478088706qp063oa": {
    "abstract": "Thematic analysis is a poorly demarcated, rarely acknowledged, yet widely used qualitative analytic method within psychology. In this paper, we argue that it offers an accessible and theoretically flexible approach to analysing qualitative data. We outline what thematic analysis is, locating it in relation to other qualitative analytic methods that search for themes or patterns, and in relation to different epistemological and ontological positions. We then provide clear guidelines to those wanting to start thematic analysis, or conduct it in a more deliberate and rigorous way, and consider potential pitfalls in conducting thematic analysis. Finally, we outline the disadvantages and advantages of thematic analysis. We conclude by advocating thematic analysis as a useful and flexible method for qualitative research in and beyond psychology.",
@@ -1777,8 +1799,9 @@
    "cited_by_count": 324792,
    "doi": "10.1191/1478088706qp063oa",
    "openalex_id": "W1979290264",
+   "pushed_at": "2026-12-30T10:52:11Z",
    "score": 5.0,
-   "status": "pool",
+   "status": "candidate",
    "title": "Using thematic analysis in psychology",
    "venue": "Qualitative Research in Psychology",
    "why": {
@@ -1788,7 +1811,8 @@
     "keywords": []
    },
    "work_type": "article",
-   "year": 2006
+   "year": 2006,
+   "zotero_key": "RT6UUMRN"
   },
   "doi:10.1207/s1532690xci1802_01": {
    "abstract": "Using a cognitive lens, this article explores school districts' response to recent mathematics reforms. Analyzing the ideas about instruction that district leaders construct from the mathematics reforms, I identify dominant patterns in their understandings. Whereas district leaders in the study understood the mathematics reforms as representing change for their mathematics policies and programs, their understandings tended to miss the full import of the reforms. Focusing on the forms of the mathematics reforms rather than their epistemological and pedagogical functions, district leaders' understandings tended to focus on piecemeal changes that often missed the disciplinary particulars of the reforms. Based on this analysis, I argue for the inclusion of implementers' interpretation of the reform message, along with the more conventional variables such as local resistance to reform and limited local capacity to carry out reform proposals that dominate in the literature in models of the implementation process.",
@@ -1865,8 +1889,9 @@
    "cited_by_count": 6061,
    "doi": "10.1207/s15327809jls0202_2",
    "openalex_id": "W2135503425",
+   "pushed_at": "2026-12-30T10:52:11Z",
    "score": 5.0,
-   "status": "pool",
+   "status": "candidate",
    "title": "Design Experiments: Theoretical and Methodological Challenges in Creating Complex Interventions in Classroom Settings",
    "venue": "Journal of the Learning Sciences",
    "why": {
@@ -1876,7 +1901,8 @@
     "keywords": []
    },
    "work_type": "article",
-   "year": 1992
+   "year": 1992,
+   "zotero_key": "DQJNK22R"
   },
   "doi:10.1207/s15327809jls1301_1": {
    "abstract": "The emerging field of the learning sciences is one that is interdisciplinary, drawing on multiple theoretical perspectives and research paradigms so as to build understandings of the nature and conditions of learning, cognition, and development. Learning sciences researchers investigate cognition in context, at times emphasizing one more than the other but with the broad goal of developing evidence-based claims derived from both laboratory-based and naturalistic investigations that result in knowledge about how people learn. This work can involve the development of technological tools, curriculum, and especially theory that can be used to understand and support learning. A fundamental assumption of many learning scientists is that cognition is not a thing located within the individual thinker but is a process that is distributed across the knower, the environment in which knowing occurs, and the activity in which the learner participates. In other words, learning, cognition, knowing, and context are irreducibly co-constituted and cannot be treated as isolated entities or processes. If one believes that context matters in terms of learning and cognition, research paradigms that simply examine these processes as isolated variables within laboratory or other impoverished contexts of participation will necessarily lead to an incomplete understanding of their relevance in more naturalistic settings (Brown, 1992). Alternatively, simply observing learning and cognition as they natur",
@@ -1934,7 +1960,7 @@
    ],
    "cited_by_count": 1,
    "doi": "10.15077/jjet.43025",
-   "note_hash": "bb422a02977029f36ade72d276ee6041828ccf19",
+   "note_hash": "3b60cfa009ce3dc2eded03423852ecf61b5c024c",
    "oa_checked": true,
    "oa_refs": [],
    "openalex_id": "W3005726535",
@@ -1962,7 +1988,7 @@
     "高橋 暁子"
    ],
    "doi": "10.15077/jsetstudy.2023.4_92",
-   "note_hash": "bb422a02977029f36ade72d276ee6041828ccf19",
+   "note_hash": "3b60cfa009ce3dc2eded03423852ecf61b5c024c",
    "oa_checked": true,
    "refs_count": 0,
    "refs_fetched": true,
@@ -2355,8 +2381,9 @@
    "cited_by_count": 5428,
    "doi": "10.3102/0013189x032001009",
    "openalex_id": "W2131601454",
+   "pushed_at": "2026-12-30T10:52:11Z",
    "score": 5.0,
-   "status": "pool",
+   "status": "candidate",
    "title": "Design Experiments in Educational Research",
    "venue": "Educational Researcher",
    "why": {
@@ -2366,7 +2393,8 @@
     "keywords": []
    },
    "work_type": "article",
-   "year": 2003
+   "year": 2003,
+   "zotero_key": "R6BQ9GN2"
   },
   "doi:10.3102/0013189x032001021": {
    "abstract": "In this article, a general model is proposed for design research in education that grows out of the author’s research and work in related design fields. The model emphasizes the stage sensitivity of (a) research questions, (b) data and methods, and (c) the need for researchers to design artifacts, processes, and analyses at earlier stages in their research that can then be profitably used (perhaps by different researchers) in later stages.",
@@ -2467,13 +2495,13 @@
    "abstract": "Lesson study, a Japanese form of professional development that centers on collaborative study of live classroom lessons, has spread rapidly in the United States since 1999. Drawing on examples of Japanese and U.S. lesson study, we propose that three types of research are needed if lesson study is to avoid the fate of so many other once-promising reforms that were discarded before being fully understood or well implemented. The proposed research includes development of a descriptive knowledge base; explication of the innovation’s mechanism; and iterative cycles of improvement research. We identify six changes in the structure and norms of educational research that would enhance the field’s capacity to study emerging innovations such as lesson study. These changes include rethinking the routes from educational research to educational improvement and recognizing a “local proof route”; building research methods and norms that will better enable us to learn from innovation practitioners; and increasing our capacity to learn across cultural boundaries.",
    "added_at": "2026-12-30T10:32:40Z",
    "authors": [
-    "Lewis Catherine",
-    "Perry Rebecca",
-    "Murata Aki"
+    "Catherine Lewis",
+    "Rebecca Perry",
+    "Aki Murata"
    ],
    "cited_by_count": 1325,
    "doi": "10.3102/0013189x035003003",
-   "note_hash": "bb422a02977029f36ade72d276ee6041828ccf19",
+   "note_hash": "3b60cfa009ce3dc2eded03423852ecf61b5c024c",
    "oa_checked": true,
    "oa_refs": [
     "W107967370",
@@ -2648,8 +2676,9 @@
    "cited_by_count": 20,
    "doi": "10.6018/red.412171",
    "openalex_id": "W3091989843",
+   "pushed_at": "2026-12-30T10:52:11Z",
    "score": 5.9,
-   "status": "pool",
+   "status": "candidate",
    "title": "Leveraging dynamic decision-making and environmental analysis to support authentic learning experiences in digital environments",
    "venue": "Revista de Educación a Distancia (RED)",
    "why": {
@@ -2661,7 +2690,8 @@
     ]
    },
    "work_type": "article",
-   "year": 2020
+   "year": 2020,
+   "zotero_key": "RTPN2BRS"
   },
   "doi:10.61468/jofdl.v21i2.311": {
    "abstract": "Educational design is an area of growing significance in tertiary education. However, the career pathway to educational design is varied. Because few specific qualifications are available, educational designers (EDs) tend to take up their roles with little experience or indepth knowledge. The purpose of this study is to investigate one new ED’s development from new-to-role to experienced practitioner, in order to identify what new EDs might expect as they develop. In the early stages of her role Nicky Meuleman, ED at the Open Polytechnic of New Zealand, captured significant encounters and recorded ongoing reflection. This paper summarises and discusses the key themes from those reflections, providing insight into one ED’s journey from beginner to proficient practitioner.",
